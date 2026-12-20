@@ -9,7 +9,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['apple-touch-icon.png'],
+      includeAssets: ['apple-touch-icon.png', 'favicon.png', 'lista-vacia.webp', 'portada.webp'],
       manifest: {
         name: 'Canasta Justa',
         short_name: 'Canasta Justa',

@@ -28,7 +28,8 @@ export default function MiLista({ texto, setTexto, onCotizar, cotizando }) {
 
       {vacia ? (
         <div className="estado estado-vacio">
-          <p><strong>Tu lista está vacía.</strong> Escribe lo que necesitas o prueba con una lista de ejemplo.</p>
+          <img src="/lista-vacia.webp" alt="" width="160" height="160" className="ilustracion" />
+          <p><strong>Tu lista está vacía.</strong> Escríbela, sácale una foto a tu lista de papel o prueba con una de ejemplo.</p>
           <button className="boton secundario" onClick={() => setTexto(LISTA_EJEMPLO)}>Cargar lista de ejemplo (40 productos)</button>
         </div>
       ) : (

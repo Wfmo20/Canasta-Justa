@@ -1,0 +1,65 @@
+[
+ {
+  "archivo": "portada.png",
+  "tamano": "1536x1024",
+  "prompt": "Una bolsa reutilizable de supermercado con pan marraqueta, leche en caja, paltas, tomates y una botella de aceite, junto a un teléfono que muestra tres barras de precios donde la más baja tiene un check verde. Ambiente de Santiago de Chile: la cordillera nevada se ve suave al fondo. Ilustración plana y amable, formas redondeadas, sin texto ni letras, sin logos de marcas reales. Paleta: verde #15803d, verde claro #dcfce7, crema #f7faf8, acentos ámbar #b45309. Fondo limpio.",
+  "modelo": "gpt-image-2",
+  "calidad": "medium",
+  "uso": {
+   "input_tokens": 129,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 129
+   },
+   "output_tokens": 1372,
+   "output_tokens_details": {
+    "image_tokens": 1372,
+    "text_tokens": 0
+   },
+   "total_tokens": 1501
+  },
+  "costo_usd": 0.0418
+ },
+ {
+  "archivo": "lista-vacia.png",
+  "tamano": "1024x1024",
+  "prompt": "Una libreta con una lista de compras escrita a mano (renglones sin texto legible) y un lápiz, y un teléfono sacándole una foto con un marco de enfoque. Sirve para la pantalla de lista vacía. Ilustración plana y amable, formas redondeadas, sin texto ni letras, sin logos de marcas reales. Paleta: verde #15803d, verde claro #dcfce7, crema #f7faf8, acentos ámbar #b45309. Fondo limpio.",
+  "modelo": "gpt-image-2",
+  "calidad": "medium",
+  "uso": {
+   "input_tokens": 114,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 114
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 1870
+  },
+  "costo_usd": 0.0532
+ },
+ {
+  "archivo": "logo-concepto.png",
+  "tamano": "1024x1024",
+  "prompt": "Ícono de app: una canasta de supermercado simple y geométrica, de frente, con un pequeño check dentro de un círculo. Centrado, mucho espacio alrededor, se debe reconocer en 48 píxeles. Ilustración plana y amable, formas redondeadas, sin texto ni letras, sin logos de marcas reales. Paleta: verde #15803d, verde claro #dcfce7, crema #f7faf8, acentos ámbar #b45309. Fondo limpio.",
+  "modelo": "gpt-image-2",
+  "calidad": "medium",
+  "uso": {
+   "input_tokens": 110,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 110
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 1866
+  },
+  "costo_usd": 0.0532
+ }
+]

@@ -1,4 +1,4 @@
-/* ---------- Design tokens (provisorios hasta el kit de marca) ---------- */
+/* ---------- Design tokens: ver docs/identidad.md ---------- */
 :root {
   --color-marca: #15803d;
   --color-marca-oscuro: #166534;
@@ -159,3 +159,5 @@ details ul { padding-left: var(--espacio-4); }
 .enviar { display: flex; gap: var(--espacio-2); position: sticky; bottom: 0; background: var(--color-fondo); padding: var(--espacio-2) 0; }
 .enviar .campo { flex: 1; }
 .foto-lista { margin-bottom: var(--espacio-3); }
+.ilustracion { display: block; margin: 0 auto var(--espacio-3); height: auto; max-width: 160px; }
+.ilustracion.ancha { max-width: 100%; border-radius: var(--radio); }
