@@ -1,0 +1,11 @@
+{
+  "jumbo_prime": false,
+  "ahorro_minimo_para_repartir": 2000,
+  "nota": "Valores de ejemplo, no verificados. Revisa en el carro de cada tienda, con tu dirección, el costo de despacho, el monto desde el que es gratis y el costo de retiro en tienda, y reemplázalos. null = desconocido. La comuna y la dirección NO van aquí: van en ubicacion.local.json o las ingresa cada usuario en la página.",
+  "tiendas": {
+    "jumbo":       {"despacho": {"costo_estimado": 3990, "gratis_desde": null, "compra_minima": null}, "retiro": {"disponible": true, "costo": null, "nota": "por confirmar"}},
+    "santaisabel": {"despacho": {"costo_estimado": 3990, "gratis_desde": null, "compra_minima": null}, "retiro": {"disponible": true, "costo": null, "nota": "por confirmar"}},
+    "tottus":      {"despacho": {"costo_estimado": 3990, "gratis_desde": null, "compra_minima": null}, "retiro": {"disponible": true, "costo": null, "nota": "por confirmar"}},
+    "acuenta":     {"despacho": {"costo_estimado": 3990, "gratis_desde": null, "compra_minima": null}, "retiro": {"disponible": true, "costo": null, "nota": "por confirmar"}}
+  }
+}

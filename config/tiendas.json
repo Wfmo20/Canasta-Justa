@@ -1,0 +1,14 @@
+{
+  "region": "Santiago (Región Metropolitana)",
+  "tiendas": [
+    {"id": "jumbo", "nombre": "Jumbo", "sitio": "https://www.jumbo.cl", "busqueda": "https://www.jumbo.cl/busqueda?ft={consulta}", "metodo": "html", "activa": true},
+    {"id": "santaisabel", "nombre": "Santa Isabel", "sitio": "https://www.santaisabel.cl", "busqueda": "https://www.santaisabel.cl/busqueda?ft={consulta}", "metodo": "html", "activa": true},
+    {"id": "tottus", "nombre": "Tottus", "sitio": "https://www.tottus.cl", "busqueda": "por definir: Claude Code revisa la búsqueda pública de tottus.cl", "metodo": "html", "activa": true},
+    {"id": "acuenta", "nombre": "aCuenta", "sitio": "https://www.acuenta.cl", "busqueda": "por definir: Claude Code revisa la búsqueda pública de acuenta.cl", "metodo": "navegador", "activa": true},
+    {"id": "lider", "nombre": "Lider", "activa": false, "motivo": "robots.txt lo prohíbe y usa fila virtual"},
+    {"id": "unimarc", "nombre": "Unimarc", "activa": false, "motivo": "rechazó la lectura el 19-12-2026"},
+    {"id": "alvi", "nombre": "Alvi", "activa": false, "motivo": "rechazó la lectura el 19-12-2026"},
+    {"id": "mercadolibre", "nombre": "Mercado Libre", "activa": false, "motivo": "rechazó la lectura el 19-12-2026"}
+  ],
+  "lectura": {"segundos_entre_peticiones": 2, "cache_horas": 12, "resultados_por_busqueda": 10}
+}

@@ -1,0 +1,5900 @@
+[
+ {
+  "linea": "pan blanco",
+  "tamano_referencia": {
+   "cantidad": 0.57,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Pan Molde Pierre Blanco XL 700 g",
+     "marca": "Pierre",
+     "precio": 1890,
+     "precio_normal": null,
+     "cantidad": 0.7,
+     "unidad": "kg",
+     "precio_por_unidad": 2700,
+     "url": "https://www.jumbo.cl/pan-pierre-b700g-2055103/p",
+     "sku": null
+    },
+    "costo_comparable": 1539,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.57 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Pan Molde Ideal Blanco Artesano Masa Madre 550 g",
+      "marca": "Ideal",
+      "precio": 1890,
+      "precio_normal": null,
+      "cantidad": 0.55,
+      "unidad": "kg",
+      "precio_por_unidad": 3436,
+      "url": "https://www.jumbo.cl/pan-blan-arte-550g/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Pan Molde Ideal Cero Cero Blanco 580 g",
+      "marca": "Ideal",
+      "precio": 2590,
+      "precio_normal": null,
+      "cantidad": 0.58,
+      "unidad": "kg",
+      "precio_por_unidad": 4466,
+      "url": "https://www.jumbo.cl/pan-molde-ideal-cero-cero-blanco-580g-1940567/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Pan Molde Pierre Blanco XL 700 g",
+     "marca": "Pierre",
+     "precio": 1790,
+     "precio_normal": null,
+     "cantidad": 0.7,
+     "unidad": "kg",
+     "precio_por_unidad": 2557,
+     "url": "https://www.santaisabel.cl/pan-pierre-b700g-2055103/p",
+     "sku": null
+    },
+    "costo_comparable": 1458,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.57 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Pan Molde Cuisine & Co Familiar Blanco 580 g",
+      "marca": "Cuisine & Co",
+      "precio": 2190,
+      "precio_normal": null,
+      "cantidad": 0.58,
+      "unidad": "kg",
+      "precio_por_unidad": 3776,
+      "url": "https://www.santaisabel.cl/molde-familiar-blanco-580gr-cuisine-and-co-2008361/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Pan Molde Castaño Blanco Sin Lactosa 570 g",
+      "marca": "Castaño",
+      "precio": 2660,
+      "precio_normal": null,
+      "cantidad": 0.57,
+      "unidad": "kg",
+      "precio_por_unidad": 4667,
+      "url": "https://www.santaisabel.cl/pan-de-molde-blanco-sin-lactosa-570-g-1903238/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Pan Molde Ideal Blanco Artesano Masa Madre 550 g",
+      "marca": "Ideal",
+      "precio": 2890,
+      "precio_normal": null,
+      "cantidad": 0.55,
+      "unidad": "kg",
+      "precio_por_unidad": 5255,
+      "url": "https://www.santaisabel.cl/pan-blan-arte-550g-1960061/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Pan de Molde Blanco Cena 500 g",
+     "marca": "CENA",
+     "precio": 1490,
+     "precio_normal": 1590,
+     "cantidad": 0.5,
+     "unidad": "kg",
+     "precio_por_unidad": 2980,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/124671002/pan-blanco-cena-500-gr",
+     "sku": "124671003"
+    },
+    "costo_comparable": 1699,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.57 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Pan de Molde Blanco Ideal 580 gr",
+      "marca": "IDEAL",
+      "precio": 2490,
+      "precio_normal": null,
+      "cantidad": 0.58,
+      "unidad": "kg",
+      "precio_por_unidad": 4293,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/136646391/pan-blanco-580g-ideal",
+      "sku": "136646392"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "PAN BLANCO ARTESANO 550G IDEAL",
+      "marca": "IDEAL",
+      "precio": 2950,
+      "precio_normal": null,
+      "cantidad": 0.55,
+      "unidad": "kg",
+      "precio_por_unidad": 5364,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/120270845/pan-blanco-artesano-550g-ideal",
+      "sku": "120270846"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "PAN BLANCO CERO CERO 580G IDEAL",
+      "marca": "IDEAL",
+      "precio": 3150,
+      "precio_normal": null,
+      "cantidad": 0.58,
+      "unidad": "kg",
+      "precio_por_unidad": 5431,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/119787048/pan-blanco-cero-cero-580g-ideal",
+      "sku": "119787049"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Pan de Molde Blanco XL 700 g Castaño",
+     "marca": "Castano",
+     "precio": 2000,
+     "precio_normal": null,
+     "cantidad": 0.7,
+     "unidad": "kg",
+     "precio_por_unidad": 2857,
+     "url": "https://www.acuenta.cl/p/pan-de-molde-blanco-xl-700-g-castano-4738283",
+     "sku": "4738283"
+    },
+    "costo_comparable": 1629,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.57 kg",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Pan de Molde Blanco XL 700 g Cena",
+      "marca": "Cena",
+      "precio": 2000,
+      "precio_normal": null,
+      "cantidad": 0.7,
+      "unidad": "kg",
+      "precio_por_unidad": 2857,
+      "url": "https://www.acuenta.cl/p/pan-de-molde-blanco-xl-700-g-cena-4804040",
+      "sku": "4804040"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Pan de Molde Blanco 580 g Ideal",
+      "marca": "Ideal",
+      "precio": 2000,
+      "precio_normal": null,
+      "cantidad": 0.56,
+      "unidad": "kg",
+      "precio_por_unidad": 3571,
+      "url": "https://www.acuenta.cl/p/pan-de-molde-blanco-580-g-ideal-902389",
+      "sku": "902389"
+     }
+    ]
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "pan de molde 620 g",
+  "tamano_referencia": {
+   "cantidad": 0.62,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Pan Molde Ideal Blanco XL 750 g",
+     "marca": "Ideal",
+     "precio": 2590,
+     "precio_normal": null,
+     "cantidad": 0.75,
+     "unidad": "kg",
+     "precio_por_unidad": 3453,
+     "url": "https://www.jumbo.cl/m-ideal-bco-xl-750/p",
+     "sku": null
+    },
+    "costo_comparable": 2141,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.62 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Pan Molde Cuisine & Co Blanco XL 750 g",
+      "marca": "Cuisine & Co",
+      "precio": 2690,
+      "precio_normal": null,
+      "cantidad": 0.75,
+      "unidad": "kg",
+      "precio_por_unidad": 3587,
+      "url": "https://www.jumbo.cl/pan-de-molde-blanco-xl-750gr-cuisine-and-co-2009530/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Pan Molde Integral Multigrano Proteína 620 g",
+      "marca": "Castaño",
+      "precio": 2290,
+      "precio_normal": null,
+      "cantidad": 0.62,
+      "unidad": "kg",
+      "precio_por_unidad": 3694,
+      "url": "https://www.jumbo.cl/molde-multigrano-proteina-620g-2049375/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Pan Molde Cuisine & Co Familiar Blanco 580 g",
+      "marca": "Cuisine & Co",
+      "precio": 2290,
+      "precio_normal": null,
+      "cantidad": 0.58,
+      "unidad": "kg",
+      "precio_por_unidad": 3948,
+      "url": "https://www.jumbo.cl/molde-familiar-blanco-580gr-cuisine-and-co-2008361/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Pan Molde Integral Multigrano Proteína 620 g",
+     "marca": "Castaño",
+     "precio": 2190,
+     "precio_normal": null,
+     "cantidad": 0.62,
+     "unidad": "kg",
+     "precio_por_unidad": 3532,
+     "url": "https://www.santaisabel.cl/molde-multigrano-proteina-620g-2049375/p",
+     "sku": null
+    },
+    "costo_comparable": 2190,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.62 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Pan Molde Castaño Integral XL 770 g",
+      "marca": "Castaño",
+      "precio": 2990,
+      "precio_normal": null,
+      "cantidad": 0.77,
+      "unidad": "kg",
+      "precio_por_unidad": 3883,
+      "url": "https://www.santaisabel.cl/molde-castano-integral-xl-770g-1992834/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Pan Molde Cuisine & Co Multigrano 620 g",
+      "marca": "Cuisine & Co",
+      "precio": 2590,
+      "precio_normal": null,
+      "cantidad": 0.62,
+      "unidad": "kg",
+      "precio_por_unidad": 4177,
+      "url": "https://www.santaisabel.cl/pan-de-molde-multigrano-620g-cuisine-and-co-2009528/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Pan Molde Familiar Integral 580 g",
+      "marca": "La Selecta",
+      "precio": 2430,
+      "precio_normal": null,
+      "cantidad": 0.58,
+      "unidad": "kg",
+      "precio_por_unidad": 4190,
+      "url": "https://www.santaisabel.cl/pan-de-molde-fam-int-la-selecta-650g/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Pan de Molde Blanco XL Ideal 750 gr",
+     "marca": "IDEAL",
+     "precio": 2490,
+     "precio_normal": 2890,
+     "cantidad": 0.75,
+     "unidad": "kg",
+     "precio_por_unidad": 3320,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110622848/pan-blanco-xl-ideal-750-gr",
+     "sku": "110622849"
+    },
+    "costo_comparable": 2058,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.62 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Pan de Molde Blanco Tottus 750 g",
+      "marca": "TOTTUS",
+      "precio": 2490,
+      "precio_normal": null,
+      "cantidad": 0.75,
+      "unidad": "kg",
+      "precio_por_unidad": 3320,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/141556801/pan-molde-blanco-750-gr-tottus",
+      "sku": "141556802"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Pan de Molde Integral Multigranos Fuchs 620 g",
+      "marca": "FUCHS",
+      "precio": 2490,
+      "precio_normal": 2890,
+      "cantidad": 0.62,
+      "unidad": "kg",
+      "precio_por_unidad": 4016,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/133309099/pan-multigrano-fuchs-620g",
+      "sku": "133309100"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Pan de Molde Blanco Ideal 580 gr",
+      "marca": "IDEAL",
+      "precio": 2490,
+      "precio_normal": null,
+      "cantidad": 0.58,
+      "unidad": "kg",
+      "precio_por_unidad": 4293,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/136646391/pan-blanco-580g-ideal",
+      "sku": "136646392"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Pan De Molde Light Multigrano 620 g Fuchs",
+     "marca": "fuchs",
+     "precio": 2790,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "un",
+     "precio_por_unidad": 2790,
+     "url": "https://www.acuenta.cl/p/pan-de-molde-light-multigrano-620-g-fuchs-4663005",
+     "sku": "4663005"
+    },
+    "costo_comparable": 2790,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 0.62 kg",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "pan de linaza 600 g",
+  "tamano_referencia": {
+   "cantidad": 0.6,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Pan Molde Integral Linaza y Chía Prebiótico 600 g",
+     "marca": "Castaño",
+     "precio": 2290,
+     "precio_normal": null,
+     "cantidad": 0.6,
+     "unidad": "kg",
+     "precio_por_unidad": 3817,
+     "url": "https://www.jumbo.cl/molde-linaza-chia-prebiotico-600g-2049374/p",
+     "sku": null
+    },
+    "costo_comparable": 2290,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.6 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Pan Molde Cuisine & Co Linaza y Chía 600 g",
+      "marca": "Cuisine & Co",
+      "precio": 2690,
+      "precio_normal": null,
+      "cantidad": 0.6,
+      "unidad": "kg",
+      "precio_por_unidad": 4483,
+      "url": "https://www.jumbo.cl/pan-de-molde-linaza-chia-600g-cuisine-and-co-2009527/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Pan Molde Fuchs Linaza Chia 600 g",
+      "marca": "Fuchs",
+      "precio": 2690,
+      "precio_normal": null,
+      "cantidad": 0.6,
+      "unidad": "kg",
+      "precio_por_unidad": 4483,
+      "url": "https://www.jumbo.cl/pan-molde-fuchs-linaza-chia-600g-2003313/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Pan Molde Vollkorn Centeno con Linaza 500 g",
+      "marca": "Vollkorn",
+      "precio": 3590,
+      "precio_normal": null,
+      "cantidad": 0.5,
+      "unidad": "kg",
+      "precio_por_unidad": 7180,
+      "url": "https://www.jumbo.cl/pan-de-molde-centeno-vollkorn-bolsa-500-g-con/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Pan Molde Integral Linaza y Chía Prebiótico 600 g",
+     "marca": "Castaño",
+     "precio": 2190,
+     "precio_normal": null,
+     "cantidad": 0.6,
+     "unidad": "kg",
+     "precio_por_unidad": 3650,
+     "url": "https://www.santaisabel.cl/molde-linaza-chia-prebiotico-600g-2049374/p",
+     "sku": null
+    },
+    "costo_comparable": 2190,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.6 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Pan Molde Fuchs Linaza Chia 600 g",
+      "marca": "Fuchs",
+      "precio": 2550,
+      "precio_normal": null,
+      "cantidad": 0.6,
+      "unidad": "kg",
+      "precio_por_unidad": 4250,
+      "url": "https://www.santaisabel.cl/pan-molde-fuchs-linaza-chia-600-g-2003313/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Pan Molde Cuisine & Co Linaza y Chía 600 g",
+      "marca": "Cuisine & Co",
+      "precio": 2590,
+      "precio_normal": null,
+      "cantidad": 0.6,
+      "unidad": "kg",
+      "precio_por_unidad": 4317,
+      "url": "https://www.santaisabel.cl/pan-de-molde-linaza-chia-600g-cuisine-and-co-2009527/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Pan de Molde Integral Linaza y Chía Fuchs 600 g",
+     "marca": "FUCHS",
+     "precio": 2490,
+     "precio_normal": 2890,
+     "cantidad": 0.6,
+     "unidad": "kg",
+     "precio_por_unidad": 4150,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/133309093/pan-linaza-chia-fuchs-600g",
+     "sku": "133309094"
+    },
+    "costo_comparable": 2490,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.6 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Pan de Molde Integral Prebiótico Linaza y Chía Castaño 600 g",
+      "marca": "CASTAÑO",
+      "precio": 2790,
+      "precio_normal": null,
+      "cantidad": 0.6,
+      "unidad": "kg",
+      "precio_por_unidad": 4650,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/148177085/molde-linaza-chia-prebiotico-600-gr",
+      "sku": "148177087"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Pan De Molde Linaza Chía 600 g Fuchs",
+     "marca": "fuchs",
+     "precio": 2790,
+     "precio_normal": null,
+     "cantidad": 0.6,
+     "unidad": "kg",
+     "precio_por_unidad": 4650,
+     "url": "https://www.acuenta.cl/p/pan-de-molde-linaza-chia-600-g-fuchs-4663011",
+     "sku": "4663011"
+    },
+    "costo_comparable": 2790,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.6 kg",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "pan hot dog",
+  "tamano_referencia": {
+   "cantidad": 0.48,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Pan Hot Dog Castaño 480 g 8 un.",
+     "marca": "Castaño",
+     "precio": 1990,
+     "precio_normal": null,
+     "cantidad": 0.48,
+     "unidad": "kg",
+     "precio_por_unidad": 4146,
+     "url": "https://www.jumbo.cl/pan-hot-dog-castano-480-gr-8-un/p",
+     "sku": null
+    },
+    "costo_comparable": 1990,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.48 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Pan Hot Dog Cuisine & Co Papa Flowpack 540 g 6 un.",
+      "marca": "Cuisine & Co",
+      "precio": 2290,
+      "precio_normal": null,
+      "cantidad": 0.54,
+      "unidad": "kg",
+      "precio_por_unidad": 4241,
+      "url": "https://www.jumbo.cl/pan-hot-dog-papa-2079035/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Pan Hot Dog Cuisine & Co 480 g 8 un.",
+      "marca": "Cuisine & Co",
+      "precio": 2090,
+      "precio_normal": null,
+      "cantidad": 0.48,
+      "unidad": "kg",
+      "precio_por_unidad": 4354,
+      "url": "https://www.jumbo.cl/pan-hot-dog-8un-480g-cuisine-and-co-2009556/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Pan de Completo Ideal XL 528 g 6 un.",
+      "marca": "Ideal",
+      "precio": 2490,
+      "precio_normal": null,
+      "cantidad": 0.528,
+      "unidad": "kg",
+      "precio_por_unidad": 4716,
+      "url": "https://www.jumbo.cl/pan-completo-ideal-xl-8-unid-528-gr/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Pan de Completo XL Cuisine & Co 528 g 6 un.",
+     "marca": "Cuisine & Co",
+     "precio": 2130,
+     "precio_normal": null,
+     "cantidad": 0.528,
+     "unidad": "kg",
+     "precio_por_unidad": 4034,
+     "url": "https://www.santaisabel.cl/pan-completo-xl-6-un-528g-cuisine-and-co-2009553/p",
+     "sku": null
+    },
+    "costo_comparable": 1936,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.48 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Pan de Completo Ideal XL 528 g 6 un.",
+      "marca": "Ideal",
+      "precio": 2290,
+      "precio_normal": null,
+      "cantidad": 0.528,
+      "unidad": "kg",
+      "precio_por_unidad": 4337,
+      "url": "https://www.santaisabel.cl/pan-completo-ideal-xl-8-unid-528-gr/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Pan Hot Dog Ideal 480 g",
+      "marca": "Ideal",
+      "precio": 2360,
+      "precio_normal": null,
+      "cantidad": 0.48,
+      "unidad": "kg",
+      "precio_por_unidad": 4917,
+      "url": "https://www.santaisabel.cl/pan-hot-dog-ideal-8-un-480-gr/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Pan Hot Dog Castaño 480 g 8 un.",
+      "marca": "Castaño",
+      "precio": 2430,
+      "precio_normal": null,
+      "cantidad": 0.48,
+      "unidad": "kg",
+      "precio_por_unidad": 5062,
+      "url": "https://www.santaisabel.cl/pan-hot-dog-castano-480-gr-8-un/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Pan de Hot Dog Proximo 5 Un",
+     "marca": "PROXIMO",
+     "precio": 890,
+     "precio_normal": 1590,
+     "cantidad": 5.0,
+     "unidad": "un",
+     "precio_por_unidad": 178,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/130268688/pan-hot-dog-5-u-275-gr",
+     "sku": "130268689"
+    },
+    "costo_comparable": 890,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 0.48 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Pan de Hot Dog XL Tottus 8 Un 640 g",
+      "marca": "TOTTUS",
+      "precio": 2790,
+      "precio_normal": null,
+      "cantidad": 8.0,
+      "unidad": "un",
+      "precio_por_unidad": 349,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/115855479/pan-hot-dog-bolsa-8-un-640-grs-tottus",
+      "sku": "115855480"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Pan Hot Dog Castaño 300 g",
+      "marca": "CASTAÑO",
+      "precio": 1000,
+      "precio_normal": 1690,
+      "cantidad": 0.3,
+      "unidad": "kg",
+      "precio_por_unidad": 3333,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/129501506/pan-hot-dog-5-un-300-gr",
+      "sku": "129501507"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Pan Hot Dog Fiesta",
+      "marca": "CASTAÑO",
+      "precio": 2350,
+      "precio_normal": null,
+      "cantidad": null,
+      "unidad": null,
+      "precio_por_unidad": null,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110624709/hot-dog-fiesta-18-cm-castano-480gr",
+      "sku": "110624710"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Pan De Completo Hot Dog Xl 6 Un 528 g Ideal",
+     "marca": "Ideal",
+     "precio": 2390,
+     "precio_normal": null,
+     "cantidad": 0.528,
+     "unidad": "kg",
+     "precio_por_unidad": 4527,
+     "url": "https://www.acuenta.cl/p/pan-de-completo-hot-dog-xl-6-un-528-g-ideal-966403",
+     "sku": "966403"
+    },
+    "costo_comparable": 2173,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.48 kg",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "pan ciabatta",
+  "tamano_referencia": {
+   "cantidad": 6.0,
+   "unidad": "un"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Pan Ciabatta Rústica Cuisine & Co Precocido 6 un.",
+     "marca": "Cuisine & Co",
+     "precio": 3590,
+     "precio_normal": null,
+     "cantidad": 6.0,
+     "unidad": "un",
+     "precio_por_unidad": 598,
+     "url": "https://www.jumbo.cl/pan-rustico-precocido-6-un-cuisine-and-co-1864599/p",
+     "sku": null
+    },
+    "costo_comparable": 3590,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 6 un",
+    "alternativas": []
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Pan Ciabatta Rústica Cuisine & Co Precocido 6 un.",
+     "marca": "Cuisine & Co",
+     "precio": 3590,
+     "precio_normal": null,
+     "cantidad": 6.0,
+     "unidad": "un",
+     "precio_por_unidad": 598,
+     "url": "https://www.santaisabel.cl/pan-rustico-precocido-6-un-cuisine-and-co-1864599/p",
+     "sku": null
+    },
+    "costo_comparable": 3590,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 6 un",
+    "alternativas": []
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Pan Ciabatta Granel",
+     "marca": "TOTTUS",
+     "precio": 2990,
+     "precio_normal": null,
+     "cantidad": null,
+     "unidad": null,
+     "precio_por_unidad": null,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/118421975/ciabatta-granel",
+     "sku": "118421976"
+    },
+    "costo_comparable": 2990,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 6 un",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Pan Ciabatta Rústica a Granel",
+      "marca": "TOTTUS",
+      "precio": 2990,
+      "precio_normal": null,
+      "cantidad": null,
+      "unidad": null,
+      "precio_por_unidad": null,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/137175068/ciabatta-rustica-cp",
+      "sku": "137175069"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Pan Ciabatta Cebolla a Granel",
+      "marca": "TOTTUS",
+      "precio": 4790,
+      "precio_normal": null,
+      "cantidad": null,
+      "unidad": null,
+      "precio_por_unidad": null,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/144490452/focamlia-cebolla-kg",
+      "sku": "144490453"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": null,
+    "confianza": "no encontrado",
+    "motivo": "ningún resultado se parece a lo pedido",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "huevos extra 30 unidades",
+  "tamano_referencia": {
+   "cantidad": 30.0,
+   "unidad": "un"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Huevos Cuisine & Co Extra Grandes Blanco 20 un.",
+     "marca": "Cuisine & Co",
+     "precio": 6990,
+     "precio_normal": null,
+     "cantidad": 20.0,
+     "unidad": "un",
+     "precio_por_unidad": 350,
+     "url": "https://www.jumbo.cl/hue-exg-b-20u-c-y-co/p",
+     "sku": null
+    },
+    "costo_comparable": 10485,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 30 un",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Huevos Cuisine & Co Extra Grandes Color 20 un.",
+      "marca": "Cuisine & Co",
+      "precio": 7290,
+      "precio_normal": null,
+      "cantidad": 20.0,
+      "unidad": "un",
+      "precio_por_unidad": 364,
+      "url": "https://www.jumbo.cl/huevo-ext-grande-color-20-u-cuisine-and-co-1991097/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Huevos Yemita Extra Blancos 20 un.",
+      "marca": "Yemita",
+      "precio": 7950,
+      "precio_normal": null,
+      "cantidad": 20.0,
+      "unidad": "un",
+      "precio_por_unidad": 398,
+      "url": "https://www.jumbo.cl/huevo-extra-blanco-20-un-yemita-2/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Huevos Blancos Cuisine & Co Gallinas Libres Extra Grandes 20 un.",
+      "marca": "Cuisine & Co",
+      "precio": 8130,
+      "precio_normal": null,
+      "cantidad": 20.0,
+      "unidad": "un",
+      "precio_por_unidad": 406,
+      "url": "https://www.jumbo.cl/huevo-ex-gran-blanco-20u-gall-libre-c-and-co-2045695/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Huevos Blancos Cuisine & Co Gallinas Libres Extra Grandes 20 un.",
+     "marca": "Cuisine & Co",
+     "precio": 7790,
+     "precio_normal": null,
+     "cantidad": 20.0,
+     "unidad": "un",
+     "precio_por_unidad": 390,
+     "url": "https://www.santaisabel.cl/huevo-ex-gran-blanco-20u-gall-libre-c-and-co-2045695/p",
+     "sku": null
+    },
+    "costo_comparable": 11685,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 30 un",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Huevos Cuisine & Co Gallinas Libres Extra Color 20 un.",
+      "marca": "Cuisine & Co",
+      "precio": 8290,
+      "precio_normal": null,
+      "cantidad": 20.0,
+      "unidad": "un",
+      "precio_por_unidad": 414,
+      "url": "https://www.santaisabel.cl/huevo-ext-col-gall-libre-20-u-cuisine-and-co-1991096/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Huevo Color Extra Grande Yemita 18 un",
+     "marca": "YEMITA",
+     "precio": 6290,
+     "precio_normal": 6590,
+     "cantidad": 18.0,
+     "unidad": "un",
+     "precio_por_unidad": 349,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/150229203/huevo-color-extra-yemita-18-un",
+     "sku": "150229204"
+    },
+    "costo_comparable": 10483,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 30 un",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Huevo Color Extra Grande Gallina Libre La Granja 18 un",
+      "marca": "LA GRANJA",
+      "precio": 6990,
+      "precio_normal": 7690,
+      "cantidad": 18.0,
+      "unidad": "un",
+      "precio_por_unidad": 388,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/150229193/huevo-gallina-libre-ext-la-granja-18-un",
+      "sku": "150229196"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Huevo Extra Color",
+      "marca": "TOTTUS",
+      "precio": 6190,
+      "precio_normal": null,
+      "cantidad": null,
+      "unidad": null,
+      "precio_por_unidad": null,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/115855692/huevo-extra-color-20u-tottus",
+      "sku": "115855693"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": null,
+    "confianza": "no encontrado",
+    "motivo": "ningún resultado se parece a lo pedido",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "queso chanco laminado",
+  "tamano_referencia": {
+   "cantidad": 0.25,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Queso Chanco Las Parcelas de Valdivia Envasado Laminado 233 g",
+     "marca": "Las Parcelas de Valdivia",
+     "precio": 2843,
+     "precio_normal": null,
+     "cantidad": 0.233,
+     "unidad": "kg",
+     "precio_por_unidad": 12202,
+     "url": "https://www.jumbo.cl/las-parcelas-valdivia-chanco-lam-233gr-1996549/p",
+     "sku": null
+    },
+    "costo_comparable": 3050,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.25 kg",
+    "alternativas": []
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Queso Chanco Quillayes Envasado Laminado 250 g",
+     "marca": "Quillayes",
+     "precio": 2790,
+     "precio_normal": null,
+     "cantidad": 0.25,
+     "unidad": "kg",
+     "precio_por_unidad": 11160,
+     "url": "https://www.santaisabel.cl/queso-chanco-laminado-quillayes-250-g/p",
+     "sku": null
+    },
+    "costo_comparable": 2790,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.25 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Queso Chanco Las Parcelas de Valdivia Envasado Laminado 233 g",
+      "marca": "Las Parcelas de Valdivia",
+      "precio": 3190,
+      "precio_normal": null,
+      "cantidad": 0.233,
+      "unidad": "kg",
+      "precio_por_unidad": 13691,
+      "url": "https://www.santaisabel.cl/las-parcelas-valdivia-chanco-lam-233gr-1996549/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Queso Chanco Laminado Quillayes 225 gr",
+     "marca": "QUILLAYES",
+     "precio": 3290,
+     "precio_normal": null,
+     "cantidad": 0.225,
+     "unidad": "kg",
+     "precio_por_unidad": 14622,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/158989260/queso-chanco-laminado-quillayes-225-g",
+     "sku": "158989261"
+    },
+    "costo_comparable": 3656,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.25 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Queso Chanco Laminado Las Parcelas de Valdivia 233 g",
+      "marca": "LAS PARCELAS DE VALDIVIA",
+      "precio": 3690,
+      "precio_normal": null,
+      "cantidad": 0.233,
+      "unidad": "kg",
+      "precio_por_unidad": 15837,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/128763454/queso-chanco-lam-las-parcelas-233-gr",
+      "sku": "128763455"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Queso Chanco Laminado Las Parcelas de Valdivia 233 g",
+      "marca": "LAS PARCELAS DE VALDIVIA",
+      "precio": 3690,
+      "precio_normal": null,
+      "cantidad": 0.233,
+      "unidad": "kg",
+      "precio_por_unidad": 15837,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/128763454/queso-chanco-lam-las-parcelas-233-gr",
+      "sku": "128763455"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Queso Chanco Laminado 250 g Lider",
+     "marca": "Lider",
+     "precio": 2990,
+     "precio_normal": null,
+     "cantidad": 0.25,
+     "unidad": "kg",
+     "precio_por_unidad": 11960,
+     "url": "https://www.acuenta.cl/p/queso-chanco-laminado-250-g-lider-531427",
+     "sku": "531427"
+    },
+    "costo_comparable": 2990,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.25 kg",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "queso mantecoso laminado",
+  "tamano_referencia": {
+   "cantidad": 0.375,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Queso Mantecoso Los Tilos Envasado Laminado 450 g",
+     "marca": "Los Tilos",
+     "precio": 6790,
+     "precio_normal": null,
+     "cantidad": 0.45,
+     "unidad": "kg",
+     "precio_por_unidad": 15089,
+     "url": "https://www.jumbo.cl/queso-laminado-los-tilos-450g-1959215/p",
+     "sku": null
+    },
+    "costo_comparable": 5658,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.375 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Queso Mantecoso Las Parcelas de Valdivia Envasado Laminado 350 g",
+      "marca": "Las Parcelas de Valdivia",
+      "precio": 5318,
+      "precio_normal": null,
+      "cantidad": 0.35,
+      "unidad": "kg",
+      "precio_por_unidad": 15194,
+      "url": "https://www.jumbo.cl/queso-mantecoso-valdivia-350-g-2/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Queso Mantecoso La Vaquita Laminado 400 g",
+     "marca": "La Vaquita",
+     "precio": 4440,
+     "precio_normal": null,
+     "cantidad": 0.4,
+     "unidad": "kg",
+     "precio_por_unidad": 11100,
+     "url": "https://www.santaisabel.cl/queso-mantecoso-lam-la-vaquita-400-gr-1825050/p",
+     "sku": null
+    },
+    "costo_comparable": 4162,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.375 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Queso Mantecoso Las Parcelas de Valdivia Envasado Laminado 350 g",
+      "marca": "Las Parcelas de Valdivia",
+      "precio": 5990,
+      "precio_normal": null,
+      "cantidad": 0.35,
+      "unidad": "kg",
+      "precio_por_unidad": 17114,
+      "url": "https://www.santaisabel.cl/queso-mantecoso-valdivia-350-g-2/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Queso Mantecoso Laminado Huilco 400 g",
+     "marca": "HUILCO",
+     "precio": 4990,
+     "precio_normal": null,
+     "cantidad": 0.4,
+     "unidad": "kg",
+     "precio_por_unidad": 12475,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/119396940/queso-mantecoso-lamin-huilco-400gr",
+     "sku": "119396941"
+    },
+    "costo_comparable": 4678,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.375 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Queso Mantecoso Artesanal Laminado Huilco 400 g",
+      "marca": "HUILCO",
+      "precio": 5590,
+      "precio_normal": null,
+      "cantidad": 0.4,
+      "unidad": "kg",
+      "precio_por_unidad": 13975,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/128935825/queso-mantecoso-artesanal-huilco-400-gr",
+      "sku": "128935826"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Queso Mantecoso Laminado Las Parcelas de Valdivia 350 g",
+      "marca": "LAS PARCELAS DE VALDIVIA",
+      "precio": 6590,
+      "precio_normal": null,
+      "cantidad": 0.35,
+      "unidad": "kg",
+      "precio_por_unidad": 18829,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110611194/queso-mantecoso-laminado-350-gr-las-parcelas",
+      "sku": "110611196"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Queso Mantecoso Laminado 500 g Lider",
+     "marca": "Lider",
+     "precio": 5590,
+     "precio_normal": null,
+     "cantidad": 0.5,
+     "unidad": "kg",
+     "precio_por_unidad": 11180,
+     "url": "https://www.acuenta.cl/p/queso-mantecoso-laminado-500-g-lider-628238",
+     "sku": "628238"
+    },
+    "costo_comparable": 4192,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 0.375 kg",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Queso Mantecoso Quilque Laminado 500 g Soprole",
+      "marca": "Soprole",
+      "precio": 5690,
+      "precio_normal": null,
+      "cantidad": 0.5,
+      "unidad": "kg",
+      "precio_por_unidad": 11380,
+      "url": "https://www.acuenta.cl/p/queso-mantecoso-quilque-laminado-500-g-soprole-937347",
+      "sku": "937347"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Queso Mantecoso Laminado 250 g Lider",
+      "marca": "Lider",
+      "precio": 3290,
+      "precio_normal": null,
+      "cantidad": 0.25,
+      "unidad": "kg",
+      "precio_por_unidad": 13160,
+      "url": "https://www.acuenta.cl/p/queso-mantecoso-laminado-250-g-lider-802530",
+      "sku": "802530"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Queso Mantecoso Laminado 75 g Lider",
+      "marca": "Lider",
+      "precio": 990,
+      "precio_normal": null,
+      "cantidad": 0.075,
+      "unidad": "kg",
+      "precio_por_unidad": 13200,
+      "url": "https://www.acuenta.cl/p/queso-mantecoso-laminado-75-g-lider-4696262",
+      "sku": "4696262"
+     }
+    ]
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "queso mozzarella",
+  "tamano_referencia": {
+   "cantidad": 0.22,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Queso Mozzarella Santa Rosa Envasado Trozo 200 g",
+     "marca": "Santa Rosa",
+     "precio": 3290,
+     "precio_normal": null,
+     "cantidad": 0.2,
+     "unidad": "kg",
+     "precio_por_unidad": 16450,
+     "url": "https://www.jumbo.cl/queso-mozzarella-santa-rosa-200-g/p",
+     "sku": null
+    },
+    "costo_comparable": 3619,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.22 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Queso Mozzarella Quillayes Envasado Granulado 200 g",
+      "marca": "Quillayes",
+      "precio": 3990,
+      "precio_normal": null,
+      "cantidad": 0.2,
+      "unidad": "kg",
+      "precio_por_unidad": 19950,
+      "url": "https://www.jumbo.cl/queso-granulado-quillayes-mozzar-200-gr/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Queso Mozzarella Margherita Envasado Esferas 240 g",
+      "marca": "Margherita",
+      "precio": 4790,
+      "precio_normal": null,
+      "cantidad": 0.24,
+      "unidad": "kg",
+      "precio_por_unidad": 19958,
+      "url": "https://www.jumbo.cl/queso-mozzarella-bocconcini-240-g/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Queso Mozzarella Bocconcini Los Tilos 200 g",
+      "marca": "Los Tilos",
+      "precio": 5290,
+      "precio_normal": null,
+      "cantidad": 0.2,
+      "unidad": "kg",
+      "precio_por_unidad": 26450,
+      "url": "https://www.jumbo.cl/queso-mozzare-200g-2097170/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Queso Mozzarella Quillayes Envasado Granulado 200 g",
+     "marca": "Quillayes",
+     "precio": 3730,
+     "precio_normal": null,
+     "cantidad": 0.2,
+     "unidad": "kg",
+     "precio_por_unidad": 18650,
+     "url": "https://www.santaisabel.cl/queso-granulado-quillayes-mozzar-200-gr/p",
+     "sku": null
+    },
+    "costo_comparable": 4103,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.22 kg",
+    "alternativas": []
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "QUESO MOZZARELLA GRANULADA 200G QUILLAYE",
+     "marca": "QUILLAYES",
+     "precio": 3650,
+     "precio_normal": null,
+     "cantidad": 0.2,
+     "unidad": "kg",
+     "precio_por_unidad": 18250,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/119648148/queso-mozzarella-granulada-200g-quillaye",
+     "sku": "119648149"
+    },
+    "costo_comparable": 4015,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.22 kg",
+    "alternativas": []
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Queso Granulado Mozzarella 400 g Lider",
+     "marca": "Lider",
+     "precio": 5390,
+     "precio_normal": null,
+     "cantidad": 0.4,
+     "unidad": "kg",
+     "precio_por_unidad": 13475,
+     "url": "https://www.acuenta.cl/p/queso-granulado-mozzarella-400-g-lider-4491861",
+     "sku": "4491861"
+    },
+    "costo_comparable": 2964,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 0.22 kg",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "queso rallado",
+  "tamano_referencia": {
+   "cantidad": 0.08,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Queso Parmesano Cuisine & Co Envasado Rallado 80 g",
+     "marca": "Cuisine & Co",
+     "precio": 1590,
+     "precio_normal": null,
+     "cantidad": 0.08,
+     "unidad": "kg",
+     "precio_por_unidad": 19875,
+     "url": "https://www.jumbo.cl/queso-parmesano-rallado-80-g-cuisine-and-co-1820588/p",
+     "sku": null
+    },
+    "costo_comparable": 1590,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.08 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Queso Reggianito Colun Rallado 80 g",
+      "marca": "Colun",
+      "precio": 2230,
+      "precio_normal": null,
+      "cantidad": 0.08,
+      "unidad": "kg",
+      "precio_por_unidad": 27875,
+      "url": "https://www.jumbo.cl/queso-reggianito-colun-rallado-80-g-2/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Queso Parmesano Colun Envasado Rallado 80 g",
+      "marca": "Colun",
+      "precio": 2240,
+      "precio_normal": null,
+      "cantidad": 0.08,
+      "unidad": "kg",
+      "precio_por_unidad": 28000,
+      "url": "https://www.jumbo.cl/queso-parmesano-colun-80-g-2/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Queso Rallado Kraft Shaker 85 g",
+      "marca": "Kraft",
+      "precio": 3150,
+      "precio_normal": null,
+      "cantidad": 0.085,
+      "unidad": "kg",
+      "precio_por_unidad": 37059,
+      "url": "https://www.jumbo.cl/queso-rallado-kraft-shaker-85gr-2008272/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Queso Parmesano Cuisine & Co Envasado Rallado 80 g",
+     "marca": "Cuisine & Co",
+     "precio": 1590,
+     "precio_normal": null,
+     "cantidad": 0.08,
+     "unidad": "kg",
+     "precio_por_unidad": 19875,
+     "url": "https://www.santaisabel.cl/queso-parmesano-rallado-80-g-cuisine-and-co-1820588/p",
+     "sku": null
+    },
+    "costo_comparable": 1590,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.08 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Queso Parmesano Kraft Rallado 80 g",
+      "marca": "Kraft",
+      "precio": 1790,
+      "precio_normal": null,
+      "cantidad": 0.08,
+      "unidad": "kg",
+      "precio_por_unidad": 22375,
+      "url": "https://www.santaisabel.cl/queso-raft-80gr-2081212/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Queso Parmesano Soprole Envasado Rallado 80 g",
+      "marca": "Soprole",
+      "precio": 1890,
+      "precio_normal": null,
+      "cantidad": 0.08,
+      "unidad": "kg",
+      "precio_por_unidad": 23625,
+      "url": "https://www.santaisabel.cl/queso-parmesano-soprole-80-g-2/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Queso Parmesano Colun Envasado Rallado 80 g",
+      "marca": "Colun",
+      "precio": 2200,
+      "precio_normal": null,
+      "cantidad": 0.08,
+      "unidad": "kg",
+      "precio_por_unidad": 27500,
+      "url": "https://www.santaisabel.cl/queso-parmesano-colun-80-g-2/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Queso Parmesano Rallado Colun 80 g",
+     "marca": "COLUN",
+     "precio": 2090,
+     "precio_normal": null,
+     "cantidad": 0.08,
+     "unidad": "kg",
+     "precio_por_unidad": 26125,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110623223/queso-rallado-parmesano-80-g",
+     "sku": "110623224"
+    },
+    "costo_comparable": 2090,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.08 kg",
+    "alternativas": []
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Queso Parmesano Rallado 80 g Lider",
+     "marca": "Lider",
+     "precio": 1750,
+     "precio_normal": null,
+     "cantidad": 0.08,
+     "unidad": "kg",
+     "precio_por_unidad": 21875,
+     "url": "https://www.acuenta.cl/p/queso-parmesano-rallado-80-g-lider-266038",
+     "sku": "266038"
+    },
+    "costo_comparable": 1750,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.08 kg",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Queso Rallado Reggianito 80 g Colun",
+      "marca": "Colun",
+      "precio": 2050,
+      "precio_normal": null,
+      "cantidad": 0.08,
+      "unidad": "kg",
+      "precio_por_unidad": 25625,
+      "url": "https://www.acuenta.cl/p/queso-rallado-reggianito-80-g-colun-316395",
+      "sku": "316395"
+     }
+    ]
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "queso romano 80 g",
+  "tamano_referencia": {
+   "cantidad": 0.08,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": null,
+    "confianza": "no encontrado",
+    "motivo": "ningún resultado se parece a lo pedido",
+    "alternativas": []
+   },
+   "santaisabel": {
+    "elegido": null,
+    "confianza": "no encontrado",
+    "motivo": "ningún resultado se parece a lo pedido",
+    "alternativas": []
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Queso Pecorino Romano Trozo",
+     "marca": "GRANAROLO",
+     "precio": 7250,
+     "precio_normal": null,
+     "cantidad": null,
+     "unidad": null,
+     "precio_por_unidad": null,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/119827759/queso-pecorino-romano-granarolo-150-grs",
+     "sku": "119827760"
+    },
+    "costo_comparable": 7250,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 0.08 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Queso Pecorino Romano",
+      "marca": "FERRARI",
+      "precio": 10850,
+      "precio_normal": null,
+      "cantidad": null,
+      "unidad": null,
+      "precio_por_unidad": null,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/115807653/queso-pecorino-romano-ferrari-200-gr",
+      "sku": "115807654"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": null,
+    "confianza": "no encontrado",
+    "motivo": "ningún resultado se parece a lo pedido",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "leche entera 200 ml",
+  "tamano_referencia": {
+   "cantidad": 0.2,
+   "unidad": "L"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Leche Soprole Entera Natural 200 ml",
+     "marca": "Soprole",
+     "precio": 630,
+     "precio_normal": null,
+     "cantidad": 0.2,
+     "unidad": "L",
+     "precio_por_unidad": 3150,
+     "url": "https://www.jumbo.cl/leche-entera-soprole-200-ml/p",
+     "sku": null
+    },
+    "costo_comparable": 630,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.2 L",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Leche Colun Entera 200 ml",
+      "marca": "Colun",
+      "precio": 680,
+      "precio_normal": null,
+      "cantidad": 0.2,
+      "unidad": "L",
+      "precio_por_unidad": 3400,
+      "url": "https://www.jumbo.cl/leche-entera-colun-caja-200cc-natural/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Leche Entera Loncoleche 200 ml",
+     "marca": "Loncoleche",
+     "precio": 610,
+     "precio_normal": null,
+     "cantidad": 0.2,
+     "unidad": "L",
+     "precio_por_unidad": 3050,
+     "url": "https://www.santaisabel.cl/leche-entera-200ml-2076043/p",
+     "sku": null
+    },
+    "costo_comparable": 610,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.2 L",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Leche Entera Surlat 200 ml.",
+      "marca": "Surlat",
+      "precio": 630,
+      "precio_normal": null,
+      "cantidad": 0.2,
+      "unidad": "L",
+      "precio_por_unidad": 3150,
+      "url": "https://www.santaisabel.cl/leche-enter-200ml-2037784/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Leche Soprole Entera Natural 200 ml",
+      "marca": "Soprole",
+      "precio": 630,
+      "precio_normal": null,
+      "cantidad": 0.2,
+      "unidad": "L",
+      "precio_por_unidad": 3150,
+      "url": "https://www.santaisabel.cl/leche-entera-soprole-200-ml-1843490/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Leche Colun Entera 200 ml",
+      "marca": "Colun",
+      "precio": 670,
+      "precio_normal": null,
+      "cantidad": 0.2,
+      "unidad": "L",
+      "precio_por_unidad": 3350,
+      "url": "https://www.santaisabel.cl/leche-entera-colun-caja-200cc-natural/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Leche Entera Natural Soprole 1 lt",
+     "marca": "SOPROLE",
+     "precio": 1090,
+     "precio_normal": 1350,
+     "cantidad": 1.0,
+     "unidad": "L",
+     "precio_por_unidad": 1090,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/112737942/leche-entera-uht-c-tapa-soprole-1-lt",
+     "sku": "112737943"
+    },
+    "costo_comparable": 218,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 0.2 L",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Leche Entera Natural Cremosa Soprole 1 lt",
+      "marca": "SOPROLE",
+      "precio": 1610,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 1610,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110609523/leche-blanca-4.5mg-soprole-1-lt",
+      "sku": "110609524"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Leche Entera Vacas Libres a Pastoreo Ecoterra 1 lt",
+      "marca": "ECOTERRA",
+      "precio": 2690,
+      "precio_normal": 3250,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 2690,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/116081783/leche-entera-pastoreo-ecoterra-1-lt",
+      "sku": "116081784"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Pack Leche Entera Natural Loncoleche 6 x 200 ml",
+      "marca": "LONCOLECHE",
+      "precio": 3390,
+      "precio_normal": null,
+      "cantidad": 1.2,
+      "unidad": "L",
+      "precio_por_unidad": 2825,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/155253424/pack-leche-entera-loncoleche-6x-200ml",
+      "sku": "155253426"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Leche Entera Natural 200 ml Soprole",
+     "marca": "Soprole",
+     "precio": 570,
+     "precio_normal": null,
+     "cantidad": 0.2,
+     "unidad": "L",
+     "precio_por_unidad": 2850,
+     "url": "https://www.acuenta.cl/p/leche-entera-natural-200-ml-soprole-4512350",
+     "sku": "4512350"
+    },
+    "costo_comparable": 570,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.2 L",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Leche Entera Natural Caja 200 ml Colun",
+      "marca": "Colun",
+      "precio": 630,
+      "precio_normal": null,
+      "cantidad": 0.2,
+      "unidad": "L",
+      "precio_por_unidad": 3150,
+      "url": "https://www.acuenta.cl/p/leche-entera-natural-caja-200-ml-colun-291971",
+      "sku": "291971"
+     }
+    ]
+   }
+  },
+  "cantidad": 2
+ },
+ {
+  "linea": "arroz con leche",
+  "tamano_referencia": {
+   "cantidad": 0.13,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Postre Soprole Arroz con Leche 130 g",
+     "marca": "Soprole",
+     "precio": 810,
+     "precio_normal": null,
+     "cantidad": 0.13,
+     "unidad": "kg",
+     "precio_por_unidad": 6231,
+     "url": "https://www.jumbo.cl/arroz-con-leche-soprole-pote-130-g-2/p",
+     "sku": null
+    },
+    "costo_comparable": 810,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.13 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Galleta de Arroz Deluxe & Bla Bla con Dulce de Leche 115 g",
+      "marca": "Deluxe & Bla Bla",
+      "precio": 2850,
+      "precio_normal": null,
+      "cantidad": 0.115,
+      "unidad": "kg",
+      "precio_por_unidad": 24783,
+      "url": "https://www.jumbo.cl/gall-arroz-c-dulce-leche-deluxe-115g-1968831/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Postre Soprole Arroz con Leche 130 g",
+     "marca": "Soprole",
+     "precio": 830,
+     "precio_normal": null,
+     "cantidad": 0.13,
+     "unidad": "kg",
+     "precio_por_unidad": 6385,
+     "url": "https://www.santaisabel.cl/arroz-con-leche-soprole-pote-130-g-2/p",
+     "sku": null
+    },
+    "costo_comparable": 830,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.13 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Galleta de Arroz Deluxe & Bla Bla con Dulce de Leche 115 g",
+      "marca": "Deluxe & Bla Bla",
+      "precio": 2850,
+      "precio_normal": null,
+      "cantidad": 0.115,
+      "unidad": "kg",
+      "precio_por_unidad": 24783,
+      "url": "https://www.santaisabel.cl/gall-arroz-c-dulce-leche-deluxe-115g-1968831/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Postre Arroz con Leche Zero Lacto Sin Lactosa Soprole 130 g",
+     "marca": "SOPROLE",
+     "precio": 830,
+     "precio_normal": null,
+     "cantidad": 0.13,
+     "unidad": "kg",
+     "precio_por_unidad": 6385,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/146042031/postre-arroz-con-leche-zl-soprole-130-gr",
+     "sku": "146042032"
+    },
+    "costo_comparable": 830,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.13 kg",
+    "alternativas": []
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Arroz con Leche Postre Tradicional 130 g Soprole",
+     "marca": "Soprole",
+     "precio": 740,
+     "precio_normal": null,
+     "cantidad": 0.13,
+     "unidad": "kg",
+     "precio_por_unidad": 5692,
+     "url": "https://www.acuenta.cl/p/arroz-con-leche-postre-tradicional-130-g-soprole-5955",
+     "sku": "5955"
+    },
+    "costo_comparable": 740,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.13 kg",
+    "alternativas": []
+   }
+  },
+  "cantidad": 2
+ },
+ {
+  "linea": "jamon 500 g",
+  "tamano_referencia": {
+   "cantidad": 0.5,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Jamón Colonial PF 200 g",
+     "marca": "PF",
+     "precio": 2450,
+     "precio_normal": null,
+     "cantidad": 0.2,
+     "unidad": "kg",
+     "precio_por_unidad": 12250,
+     "url": "https://www.jumbo.cl/jamon-colonial-pf-200-gr/p",
+     "sku": null
+    },
+    "costo_comparable": 6125,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 0.5 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Jamón Pierna Receta del Abuelo 200 g",
+      "marca": "Receta del Abuelo",
+      "precio": 2650,
+      "precio_normal": null,
+      "cantidad": 0.2,
+      "unidad": "kg",
+      "precio_por_unidad": 13250,
+      "url": "https://www.jumbo.cl/jamon-pierna-200-g/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Jamón Pierna Artesanal Receta del Abuelo 200 g",
+      "marca": "Receta del Abuelo",
+      "precio": 2650,
+      "precio_normal": null,
+      "cantidad": 0.2,
+      "unidad": "kg",
+      "precio_por_unidad": 13250,
+      "url": "https://www.jumbo.cl/jamon-pierna-artesanal-200-g/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Jamón Pierna La Preferida 200 g",
+      "marca": "La Preferida",
+      "precio": 2690,
+      "precio_normal": null,
+      "cantidad": 0.2,
+      "unidad": "kg",
+      "precio_por_unidad": 13450,
+      "url": "https://www.jumbo.cl/jamon-pierna-la-preferida-200-g/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Jamón Colonial PF 200 g",
+     "marca": "PF",
+     "precio": 3070,
+     "precio_normal": null,
+     "cantidad": 0.2,
+     "unidad": "kg",
+     "precio_por_unidad": 15350,
+     "url": "https://www.santaisabel.cl/jamon-colonial-pf-200-gr/p",
+     "sku": null
+    },
+    "costo_comparable": 7675,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 0.5 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Jamón Acaramelado PF 200 g",
+      "marca": "PF",
+      "precio": 3070,
+      "precio_normal": null,
+      "cantidad": 0.2,
+      "unidad": "kg",
+      "precio_por_unidad": 15350,
+      "url": "https://www.santaisabel.cl/jamon-acaramelado-pf-200-gr/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Jamón Pierna La Preferida 200 g",
+      "marca": "La Preferida",
+      "precio": 3250,
+      "precio_normal": null,
+      "cantidad": 0.2,
+      "unidad": "kg",
+      "precio_por_unidad": 16250,
+      "url": "https://www.santaisabel.cl/jamon-pierna-la-preferida-200-g/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Jamón Pierna La Preferida Corte Pluma 250 g",
+      "marca": "La Preferida",
+      "precio": 4170,
+      "precio_normal": null,
+      "cantidad": 0.25,
+      "unidad": "kg",
+      "precio_por_unidad": 16680,
+      "url": "https://www.santaisabel.cl/jamon-pierna-corte-pluma-250-g/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Jamón Artesanal PF 75 gr",
+     "marca": "PF",
+     "precio": 1000,
+     "precio_normal": 1360,
+     "cantidad": 0.075,
+     "unidad": "kg",
+     "precio_por_unidad": 13333,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/153808429/jamon-artesanal-pf-75-g",
+     "sku": "153808430"
+    },
+    "costo_comparable": 6667,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 0.5 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Jamón Pierna G1 Receta del Abuelo 200 g",
+      "marca": "RECETA DEL ABUELO",
+      "precio": 3090,
+      "precio_normal": null,
+      "cantidad": 0.2,
+      "unidad": "kg",
+      "precio_por_unidad": 15450,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110623311/jamon-pierna-g1-rda-200-g",
+      "sku": "110623313"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Jamón Serrano Receta del Abuelo 65 g",
+      "marca": "RECETA DEL ABUELO",
+      "precio": 2350,
+      "precio_normal": null,
+      "cantidad": 0.065,
+      "unidad": "kg",
+      "precio_por_unidad": 36154,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/119216387/jamon-serran-amb-receta-abuelo-0-065-und",
+      "sku": "119216388"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Jamón Artesanal",
+      "marca": "SAN JORGE",
+      "precio": 2350,
+      "precio_normal": null,
+      "cantidad": null,
+      "unidad": null,
+      "precio_por_unidad": null,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110609841/jamon-artesanal-san-jorge-200-gr",
+      "sku": "110609844"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": null,
+    "confianza": "no encontrado",
+    "motivo": "ningún resultado se parece a lo pedido",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "tocino",
+  "tamano_referencia": {
+   "cantidad": 0.16499999999999998,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Tocino Parrilla Al Vacío 180 g",
+     "marca": "Jumbo Artesanal",
+     "precio": 3167,
+     "precio_normal": null,
+     "cantidad": 0.18,
+     "unidad": "kg",
+     "precio_por_unidad": 17594,
+     "url": "https://www.jumbo.cl/tocino-parrilla-jumbo-artesanal-granel-1997134-kg/p",
+     "sku": null
+    },
+    "costo_comparable": 2903,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.165 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Tocino Inglés Al Vacío 180 g",
+      "marca": "Jumbo Artesanal",
+      "precio": 3167,
+      "precio_normal": null,
+      "cantidad": 0.18,
+      "unidad": "kg",
+      "precio_por_unidad": 17594,
+      "url": "https://www.jumbo.cl/tocino-ingles-jumbo-artesanal-granel-1997133-kg/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Tocino Cortado La Preferida 180 g",
+      "marca": "La Preferida",
+      "precio": 3590,
+      "precio_normal": null,
+      "cantidad": 0.18,
+      "unidad": "kg",
+      "precio_por_unidad": 19944,
+      "url": "https://www.jumbo.cl/tocino-cortado-la-preferida-180-g/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Tocino Al Vacío 180 g",
+      "marca": "Jumbo Artesanal",
+      "precio": 3743,
+      "precio_normal": null,
+      "cantidad": 0.18,
+      "unidad": "kg",
+      "precio_por_unidad": 20794,
+      "url": "https://www.jumbo.cl/tocino-jumbo-artesanal-granel-1997135-kg/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Tocino Cortado La Preferida 180 g",
+     "marca": "La Preferida",
+     "precio": 4350,
+     "precio_normal": null,
+     "cantidad": 0.18,
+     "unidad": "kg",
+     "precio_por_unidad": 24167,
+     "url": "https://www.santaisabel.cl/tocino-cortado-la-preferida-180-g/p",
+     "sku": null
+    },
+    "costo_comparable": 3987,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.165 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Tocino Ahumado PF 150 g",
+      "marca": "PF",
+      "precio": 3930,
+      "precio_normal": null,
+      "cantidad": 0.15,
+      "unidad": "kg",
+      "precio_por_unidad": 26200,
+      "url": "https://www.santaisabel.cl/panceta-ahumada-pf-150-g/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Tocino Ahumado Receta del Abuelo 150 g",
+      "marca": "Receta del Abuelo",
+      "precio": 4450,
+      "precio_normal": null,
+      "cantidad": 0.15,
+      "unidad": "kg",
+      "precio_por_unidad": 29667,
+      "url": "https://www.santaisabel.cl/panceta-ahumada-recetal-del-abuelo-150-g/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Tocino Ahumado Llanquihue 150 g",
+      "marca": "Llanquihue",
+      "precio": 4890,
+      "precio_normal": null,
+      "cantidad": 0.15,
+      "unidad": "kg",
+      "precio_por_unidad": 32600,
+      "url": "https://www.santaisabel.cl/tocino-ahumado-llanquihue-150-gr-1982568/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Tocino Laminado al Vacío La Preferida 180 g",
+     "marca": "LA PREFERIDA",
+     "precio": 3490,
+     "precio_normal": 3990,
+     "cantidad": 0.18,
+     "unidad": "kg",
+     "precio_por_unidad": 19389,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110609991/tocino-180-grs-la-preferida",
+     "sku": "110609998"
+    },
+    "costo_comparable": 3199,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.165 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Tocino Ahumado PF 150 g",
+      "marca": "PF",
+      "precio": 2990,
+      "precio_normal": 3850,
+      "cantidad": 0.15,
+      "unidad": "kg",
+      "precio_por_unidad": 19933,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/115807273/tocino-ahumado-pf-150-gr",
+      "sku": "115807274"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Tocino Ahumado Receta del Abuelo 150 g",
+      "marca": "RECETA DEL ABUELO",
+      "precio": 3290,
+      "precio_normal": 4290,
+      "cantidad": 0.15,
+      "unidad": "kg",
+      "precio_por_unidad": 21933,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110622700/panceta-ahumada-receta-del-abuelo-150-g",
+      "sku": "110622701"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Tocino Ahumado Llanquihue 150 g",
+      "marca": "LLANQUIHUE",
+      "precio": 4850,
+      "precio_normal": null,
+      "cantidad": 0.15,
+      "unidad": "kg",
+      "precio_por_unidad": 32333,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/125828105/tocino-ahumado-llanquihue-150-gr",
+      "sku": "125828106"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Tocino al Vacío Tradicional Bolsa 180 g La Preferida",
+     "marca": "La Preferida",
+     "precio": 3000,
+     "precio_normal": null,
+     "cantidad": 0.18,
+     "unidad": "kg",
+     "precio_por_unidad": 16667,
+     "url": "https://www.acuenta.cl/p/tocino-al-vacio-tradicional-bolsa-180-g-la-preferida-21489",
+     "sku": "21489"
+    },
+    "costo_comparable": 2750,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.165 kg",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "salame",
+  "tamano_referencia": {
+   "cantidad": 0.1,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Salame Italiano San Jorge 100 g",
+     "marca": "San Jorge",
+     "precio": 1890,
+     "precio_normal": null,
+     "cantidad": 0.1,
+     "unidad": "kg",
+     "precio_por_unidad": 18900,
+     "url": "https://www.jumbo.cl/salame-italiano-sj-100-g/p",
+     "sku": null
+    },
+    "costo_comparable": 1890,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.1 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Salame Italiano PF 100 g",
+      "marca": "PF",
+      "precio": 1990,
+      "precio_normal": null,
+      "cantidad": 0.1,
+      "unidad": "kg",
+      "precio_por_unidad": 19900,
+      "url": "https://www.jumbo.cl/salame-italiano-pf-100-g/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Salame Receta del Abuelo 100 g",
+      "marca": "Receta del Abuelo",
+      "precio": 2290,
+      "precio_normal": null,
+      "cantidad": 0.1,
+      "unidad": "kg",
+      "precio_por_unidad": 22900,
+      "url": "https://www.jumbo.cl/salame-receta-del-abuelo-100-g/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Salame La Preferida 100 g",
+      "marca": "La Preferida",
+      "precio": 2650,
+      "precio_normal": null,
+      "cantidad": 0.1,
+      "unidad": "kg",
+      "precio_por_unidad": 26500,
+      "url": "https://www.jumbo.cl/salame-la-preferida-100-g/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Salame Italiano San Jorge 100 g",
+     "marca": "San Jorge",
+     "precio": 1900,
+     "precio_normal": null,
+     "cantidad": 0.1,
+     "unidad": "kg",
+     "precio_por_unidad": 19000,
+     "url": "https://www.santaisabel.cl/salame-italiano-sj-100-g/p",
+     "sku": null
+    },
+    "costo_comparable": 1900,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.1 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Salame Ahumado San Jorge 100 g",
+      "marca": "San Jorge",
+      "precio": 1900,
+      "precio_normal": null,
+      "cantidad": 0.1,
+      "unidad": "kg",
+      "precio_por_unidad": 19000,
+      "url": "https://www.santaisabel.cl/salame-ahumado-sj-100-g/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Salame Italiano PF 100 g",
+      "marca": "PF",
+      "precio": 1950,
+      "precio_normal": null,
+      "cantidad": 0.1,
+      "unidad": "kg",
+      "precio_por_unidad": 19500,
+      "url": "https://www.santaisabel.cl/salame-italiano-pf-100-g/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Salame Ahumado PF 100 g",
+      "marca": "PF",
+      "precio": 1950,
+      "precio_normal": null,
+      "cantidad": 0.1,
+      "unidad": "kg",
+      "precio_por_unidad": 19500,
+      "url": "https://www.santaisabel.cl/salame-ahumado-pf-100-g/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Salame Italiano PF 100 g",
+     "marca": "PF",
+     "precio": 1920,
+     "precio_normal": null,
+     "cantidad": 0.1,
+     "unidad": "kg",
+     "precio_por_unidad": 19200,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110622576/salame-italiano-pf-100-g",
+     "sku": "110622578"
+    },
+    "costo_comparable": 1920,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.1 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Salame Envasado Llanquihue 100 g",
+      "marca": "LLANQUIHUE",
+      "precio": 3250,
+      "precio_normal": null,
+      "cantidad": 0.1,
+      "unidad": "kg",
+      "precio_por_unidad": 32500,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/125828097/salame-llanquihue-100-gr",
+      "sku": "125828101"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Salame Tipo Italiano 100 g Lider",
+     "marca": "Lider",
+     "precio": 1150,
+     "precio_normal": null,
+     "cantidad": 0.1,
+     "unidad": "kg",
+     "precio_por_unidad": 11500,
+     "url": "https://www.acuenta.cl/p/salame-tipo-italiano-100-g-lider-1085858",
+     "sku": "1085858"
+    },
+    "costo_comparable": 1150,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.1 kg",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Salame Ahumado 100 g Lider",
+      "marca": "Lider",
+      "precio": 1150,
+      "precio_normal": null,
+      "cantidad": 0.1,
+      "unidad": "kg",
+      "precio_por_unidad": 11500,
+      "url": "https://www.acuenta.cl/p/salame-ahumado-100-g-lider-1085856",
+      "sku": "1085856"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Salame Italiano 100 gr San Jorge",
+      "marca": "San Jorge",
+      "precio": 1390,
+      "precio_normal": null,
+      "cantidad": 0.1,
+      "unidad": "kg",
+      "precio_por_unidad": 13900,
+      "url": "https://www.acuenta.cl/p/salame-italiano-100-gr-san-jorge-884841",
+      "sku": "884841"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Salame Italiano sachet 100 g PF",
+      "marca": "PF",
+      "precio": 1890,
+      "precio_normal": null,
+      "cantidad": 0.1,
+      "unidad": "kg",
+      "precio_por_unidad": 18900,
+      "url": "https://www.acuenta.cl/p/salame-italiano-sachet-100-g-pf-977833",
+      "sku": "977833"
+     }
+    ]
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "salchichas de pollo",
+  "tamano_referencia": {
+   "cantidad": 1.0,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Salchichas Pollo Winter 1 kg",
+     "marca": "Winter",
+     "precio": 3850,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "kg",
+     "precio_por_unidad": 3850,
+     "url": "https://www.jumbo.cl/salchicha-pollo-winter-1kg-1898637/p",
+     "sku": null
+    },
+    "costo_comparable": 3850,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Salchicha de Pollo Montina 1 kg",
+      "marca": "Montina",
+      "precio": 4290,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "kg",
+      "precio_por_unidad": 4290,
+      "url": "https://www.jumbo.cl/salchicha-de-ave-la-montina-1-kg-20-2/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Salchicha Pollo Montina Sureña 1 kg",
+      "marca": "Montina",
+      "precio": 4590,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "kg",
+      "precio_por_unidad": 4590,
+      "url": "https://www.jumbo.cl/salchicha-surena-pollo-montina-1kg/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Salchicha Pollo Montina Sureña 800 g",
+      "marca": "Montina",
+      "precio": 4290,
+      "precio_normal": null,
+      "cantidad": 0.8,
+      "unidad": "kg",
+      "precio_por_unidad": 5362,
+      "url": "https://www.jumbo.cl/salchicha-surena-pollo-big-montina-800gr-1877236/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Salchichas Pollo Winter 1 kg",
+     "marca": "Winter",
+     "precio": 3250,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "kg",
+     "precio_por_unidad": 3250,
+     "url": "https://www.santaisabel.cl/salchichas-de-pollo-1-kg-1898637/p",
+     "sku": null
+    },
+    "costo_comparable": 3250,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Salchichas de Pollo San Jorge 1 kg 20 un.",
+      "marca": "San Jorge",
+      "precio": 3580,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "kg",
+      "precio_por_unidad": 3580,
+      "url": "https://www.santaisabel.cl/salchichas-de-pollo-san-jorge-1-kg-2/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Salchicha Pollo Montina Sureña 1 kg",
+      "marca": "La Montina",
+      "precio": 4490,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "kg",
+      "precio_por_unidad": 4490,
+      "url": "https://www.santaisabel.cl/salchicha-pollo-surena-1-kg-1846224/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Salchicha de Pollo Montina 1 kg",
+      "marca": "Montina",
+      "precio": 5090,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "kg",
+      "precio_por_unidad": 5090,
+      "url": "https://www.santaisabel.cl/salchicha-de-ave-la-montina-1-kg-20-2/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Salchicha de Pollo Montina 20 Un",
+     "marca": "MONTINA",
+     "precio": 4750,
+     "precio_normal": null,
+     "cantidad": 20.0,
+     "unidad": "un",
+     "precio_por_unidad": 238,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110623251/salchicha-ave-montina-20-un",
+     "sku": "110623252"
+    },
+    "costo_comparable": 4750,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 1 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Salchicha Sureñas de Pollo Montina 20 Un",
+      "marca": "MONTINA",
+      "precio": 5490,
+      "precio_normal": null,
+      "cantidad": 20.0,
+      "unidad": "un",
+      "precio_por_unidad": 274,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/115807853/salchicha-surena-pollo-montina-1-kl",
+      "sku": "115807854"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Salchichas Sureñas de Pollo PF 10 un",
+      "marca": "PF",
+      "precio": 3190,
+      "precio_normal": null,
+      "cantidad": 10.0,
+      "unidad": "un",
+      "precio_por_unidad": 319,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/158989591/vienesa-surena-pollo-pf-500-g",
+      "sku": "158989592"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Salchichas de Pollo Montina 5 Un",
+      "marca": "MONTINA",
+      "precio": 1610,
+      "precio_normal": null,
+      "cantidad": 5.0,
+      "unidad": "un",
+      "precio_por_unidad": 322,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/122189902/salchicha-ave-montina-5-un",
+      "sku": "122189903"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Salchichas de Pollo 20 Un 1 Kg Winter",
+     "marca": "Winter",
+     "precio": 3000,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "kg",
+     "precio_por_unidad": 3000,
+     "url": "https://www.acuenta.cl/p/salchichas-de-pollo-20-un-1-kg-winter-922745",
+     "sku": "922745"
+    },
+    "costo_comparable": 3000,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 kg",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Salchichas de Pollo Display (20 Un) 1 Kg Montina",
+      "marca": "Montina",
+      "precio": 4290,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "kg",
+      "precio_por_unidad": 4290,
+      "url": "https://www.acuenta.cl/p/salchichas-de-pollo-display-20-un-1-kg-montina-4131",
+      "sku": "4131"
+     }
+    ]
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "pollo entero",
+  "tamano_referencia": {
+   "cantidad": 1.0,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Pollo Entero con Menudencias Don Pollo Envasado",
+     "marca": "Don Pollo",
+     "precio": 7180,
+     "precio_normal": null,
+     "cantidad": null,
+     "unidad": null,
+     "precio_por_unidad": null,
+     "url": "https://www.jumbo.cl/pollo-entero-con-menudencias-don-pollo-granel/p",
+     "sku": null
+    },
+    "costo_comparable": 7180,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 1 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Pollo Entero Sin Marinar kg",
+      "marca": "Canto del Gallo",
+      "precio": 8985,
+      "precio_normal": null,
+      "cantidad": null,
+      "unidad": null,
+      "precio_por_unidad": null,
+      "url": "https://www.jumbo.cl/pollo-entero-sin-marinar-canto-del-gallo-granel/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Pollo Entero Ariztía kg",
+     "marca": "Ariztía",
+     "precio": 7180,
+     "precio_normal": null,
+     "cantidad": null,
+     "unidad": null,
+     "precio_por_unidad": null,
+     "url": "https://www.santaisabel.cl/pollo-entero-ariztia/p",
+     "sku": null
+    },
+    "costo_comparable": 7180,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 1 kg",
+    "alternativas": []
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Pollo Entero con Menudencias Peso Variable",
+     "marca": "SUPER POLLO",
+     "precio": 3390,
+     "precio_normal": 4090,
+     "cantidad": null,
+     "unidad": null,
+     "precio_por_unidad": null,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/115834455/pollos-1ra-super-cm",
+     "sku": "115834456"
+    },
+    "costo_comparable": 3390,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 1 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Pollo Entero con Menudencias Ariztía Peso Variable",
+      "marca": "ARIZTIA",
+      "precio": 3490,
+      "precio_normal": 4090,
+      "cantidad": null,
+      "unidad": null,
+      "precio_por_unidad": null,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/115835193/pollos-1ra-ariztia-cm",
+      "sku": "115835194"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Pollo Entero Supremo congelado 4,2 kg Sadia",
+     "marca": "Sadia",
+     "precio": 2890,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "kg",
+     "precio_por_unidad": 2890,
+     "url": "https://www.acuenta.cl/p/pollo-entero-supremo-congelado-42-kg-sadia-4852125",
+     "sku": "4852125"
+    },
+    "costo_comparable": 2890,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 kg",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Pollo entero con Menudencia 1900 Kg Super pollo",
+      "marca": "Super pollo",
+      "precio": 3490,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "kg",
+      "precio_por_unidad": 3490,
+      "url": "https://www.acuenta.cl/p/pollo-entero-con-menudencia-1900-kg-super-pollo-602535",
+      "sku": "602535"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Pollo Entero Con Menudencias Envasado 2,5 kg Ariztia",
+      "marca": "Ariztia",
+      "precio": 3490,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "kg",
+      "precio_por_unidad": 3490,
+      "url": "https://www.acuenta.cl/p/pollo-entero-con-menudencias-envasado-25-kg-ariztia-602411",
+      "sku": "602411"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Pollo Trutro Entero Envasado 2 Un 830 g Super Pollo",
+      "marca": "Super Pollo",
+      "precio": 3690,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "kg",
+      "precio_por_unidad": 3690,
+      "url": "https://www.acuenta.cl/p/pollo-trutro-entero-envasado-2-un-830-g-super-pollo-927333",
+      "sku": "927333"
+     }
+    ]
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "papa malla 2 kg",
+  "tamano_referencia": {
+   "cantidad": 2.0,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Papas Souflé Malla 2 kg",
+     "marca": "Frutas y Verduras Propias",
+     "precio": 3590,
+     "precio_normal": null,
+     "cantidad": 2.0,
+     "unidad": "kg",
+     "precio_por_unidad": 1795,
+     "url": "https://www.jumbo.cl/papas-soufle-jumbo-malla-2-kg/p",
+     "sku": null
+    },
+    "costo_comparable": 3590,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 2 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Papa Malla 2 kg",
+      "marca": "Frutas y Verduras Propias",
+      "precio": 3990,
+      "precio_normal": null,
+      "cantidad": 2.0,
+      "unidad": "kg",
+      "precio_por_unidad": 1995,
+      "url": "https://www.jumbo.cl/papas-jumbo-malla-2-kg/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Papa Ox Malla 1.5 kg",
+      "marca": "Huertos del Ranco",
+      "precio": 3190,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "kg",
+      "precio_por_unidad": 2127,
+      "url": "https://www.jumbo.cl/papa-ox-malla-1-5-kg-1960871/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Papa Malla 2 kg",
+     "marca": "Frutas y Verduras Propias",
+     "precio": 3950,
+     "precio_normal": null,
+     "cantidad": 2.0,
+     "unidad": "kg",
+     "precio_por_unidad": 1975,
+     "url": "https://www.santaisabel.cl/papas-malla-2-kg/p",
+     "sku": null
+    },
+    "costo_comparable": 3950,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 2 kg",
+    "alternativas": []
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Papa Souffle en Malla 2 Kg",
+     "marca": "TOTTUS",
+     "precio": 3550,
+     "precio_normal": null,
+     "cantidad": 2.0,
+     "unidad": "kg",
+     "precio_por_unidad": 1775,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110621679/papa-souffle-malla-2-kg",
+     "sku": "110621680"
+    },
+    "costo_comparable": 3550,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 2 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Papa en Malla 2 Kg",
+      "marca": "TOTTUS",
+      "precio": 3950,
+      "precio_normal": null,
+      "cantidad": 2.0,
+      "unidad": "kg",
+      "precio_por_unidad": 1975,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110624221/papa-malla-2kg",
+      "sku": "110624222"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Papa OX Malla 1.5 Kg",
+      "marca": "VERDURAS",
+      "precio": 3090,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "kg",
+      "precio_por_unidad": 2060,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/116162608/papa-ox",
+      "sku": "116162609"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Papa malla imperfecta 1.3 kg Multimarca",
+     "marca": "Multimarca",
+     "precio": 1290,
+     "precio_normal": null,
+     "cantidad": 1.3,
+     "unidad": "kg",
+     "precio_por_unidad": 992,
+     "url": "https://www.acuenta.cl/p/papa-malla-imperfecta-13-kg-multimarca-4939587",
+     "sku": "4939587"
+    },
+    "costo_comparable": 1985,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 2 kg",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "tomate malla",
+  "tamano_referencia": {
+   "cantidad": 1.0,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Tomate Larga Vida Malla 1 kg",
+     "marca": "Frutas y Verduras Propias",
+     "precio": 2090,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "kg",
+     "precio_por_unidad": 2090,
+     "url": "https://www.jumbo.cl/tomate-malla-1-kg/p",
+     "sku": null
+    },
+    "costo_comparable": 2090,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 kg",
+    "alternativas": []
+   },
+   "santaisabel": {
+    "elegido": null,
+    "confianza": "no encontrado",
+    "motivo": "ningún resultado se parece a lo pedido",
+    "alternativas": []
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Tomate en Malla 1 Kg",
+     "marca": "TOTTUS",
+     "precio": 2090,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "kg",
+     "precio_por_unidad": 2090,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/115917125/tomate-1kg",
+     "sku": "115917126"
+    },
+    "costo_comparable": 2090,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 kg",
+    "alternativas": []
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Tomate Larga Vida Malla 1 Kg Multi Marca",
+     "marca": "Multi Marca",
+     "precio": 1990,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "kg",
+     "precio_por_unidad": 1990,
+     "url": "https://www.acuenta.cl/p/tomate-larga-vida-malla-1-kg-multi-marca-325702",
+     "sku": "325702"
+    },
+    "costo_comparable": 1990,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 kg",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "cebollin",
+  "tamano_referencia": {
+   "cantidad": 3.0,
+   "unidad": "un"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Cebollín Feria 3 un.",
+     "marca": "Frutas y Verduras Propias",
+     "precio": 990,
+     "precio_normal": null,
+     "cantidad": 3.0,
+     "unidad": "un",
+     "precio_por_unidad": 330,
+     "url": "https://www.jumbo.cl/cebollin-feria-3un/p",
+     "sku": null
+    },
+    "costo_comparable": 990,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 3 un",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Cebollín Paquete 3 un.",
+      "marca": "Frutas y Verduras Propias",
+      "precio": 1090,
+      "precio_normal": null,
+      "cantidad": 3.0,
+      "unidad": "un",
+      "precio_por_unidad": 363,
+      "url": "https://www.jumbo.cl/cebollin-jumbo-3-unid/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Cebollín Paquete 3 un.",
+      "marca": "Frutas y Verduras Propias",
+      "precio": 1090,
+      "precio_normal": null,
+      "cantidad": 3.0,
+      "unidad": "un",
+      "precio_por_unidad": 363,
+      "url": "https://www.jumbo.cl/cebollin-paquete-3-unid/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Cebollín Feria Orgánico 3 un.",
+      "marca": "Vegus",
+      "precio": 1290,
+      "precio_normal": null,
+      "cantidad": 3.0,
+      "unidad": "un",
+      "precio_por_unidad": 430,
+      "url": "https://www.jumbo.cl/cebollin-organico-2038221/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": null,
+    "confianza": "no encontrado",
+    "motivo": "ningún resultado se parece a lo pedido",
+    "alternativas": []
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Cebollín Envasado 3 Un",
+     "marca": "VERDURAS",
+     "precio": 850,
+     "precio_normal": null,
+     "cantidad": 3.0,
+     "unidad": "un",
+     "precio_por_unidad": 283,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110621887/cebollin-envasado-3-un",
+     "sku": "110621889"
+    },
+    "costo_comparable": 850,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 3 un",
+    "alternativas": []
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Cebollín 3 Un Bolsa 3 Un Multi Marca",
+     "marca": "Multi Marca",
+     "precio": 890,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "un",
+     "precio_por_unidad": 890,
+     "url": "https://www.acuenta.cl/p/cebollin-3-un-bolsa-3-un-multi-marca-327664",
+     "sku": "327664"
+    },
+    "costo_comparable": 2670,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 3 un",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "ajo malla",
+  "tamano_referencia": {
+   "cantidad": 0.15,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Ajo Desgranado Malla 150 g",
+     "marca": "Frutas y Verduras Propias",
+     "precio": 1450,
+     "precio_normal": null,
+     "cantidad": 0.15,
+     "unidad": "kg",
+     "precio_por_unidad": 9667,
+     "url": "https://www.jumbo.cl/ajo-desgranado-frumerc-malla-150-g/p",
+     "sku": null
+    },
+    "costo_comparable": 1450,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.15 kg",
+    "alternativas": []
+   },
+   "santaisabel": {
+    "elegido": null,
+    "confianza": "no encontrado",
+    "motivo": "ningún resultado se parece a lo pedido",
+    "alternativas": []
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Ajo Desgranado en Malla 150 g",
+     "marca": "TOTTUS",
+     "precio": 1390,
+     "precio_normal": null,
+     "cantidad": 0.15,
+     "unidad": "kg",
+     "precio_por_unidad": 9267,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110622803/ajo-desgranado-150-gr",
+     "sku": "110622805"
+    },
+    "costo_comparable": 1390,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.15 kg",
+    "alternativas": []
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Ajo en Malla 3 Un Multi Marca",
+     "marca": "Multi Marca",
+     "precio": 1090,
+     "precio_normal": null,
+     "cantidad": 3.0,
+     "unidad": "un",
+     "precio_por_unidad": 363,
+     "url": "https://www.acuenta.cl/p/ajo-malla-3-un-multi-marca-12260",
+     "sku": "12260"
+    },
+    "costo_comparable": 1090,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 0.15 kg",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "lechuga costina",
+  "tamano_referencia": {
+   "cantidad": 1.0,
+   "unidad": "un"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Lechuga Costina Feria 1 un.",
+     "marca": "Frutas y Verduras Propias",
+     "precio": 1360,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "un",
+     "precio_por_unidad": 1360,
+     "url": "https://www.jumbo.cl/lechuga-costina-feria-un-1555306/p",
+     "sku": null
+    },
+    "costo_comparable": 1360,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 un",
+    "alternativas": []
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Lechuga Costina 1 un.",
+     "marca": "Frutas y Verduras Propias",
+     "precio": 1420,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "un",
+     "precio_por_unidad": 1420,
+     "url": "https://www.santaisabel.cl/lechuga-costina-unid/p",
+     "sku": null
+    },
+    "costo_comparable": 1420,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 un",
+    "alternativas": []
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Lechuga Costina",
+     "marca": "VERDURAS",
+     "precio": 1090,
+     "precio_normal": 1390,
+     "cantidad": null,
+     "unidad": null,
+     "precio_por_unidad": null,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110622618/lechuga-costina",
+     "sku": "110622619"
+    },
+    "costo_comparable": 1090,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 1 un",
+    "alternativas": []
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Lechuga Costina Bolsa 1 Un Multi Marca",
+     "marca": "Multi Marca",
+     "precio": 1350,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "un",
+     "precio_por_unidad": 1350,
+     "url": "https://www.acuenta.cl/p/lechuga-costina-bolsa-1-un-multi-marca-7323",
+     "sku": "7323"
+    },
+    "costo_comparable": 1350,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 un",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "pimiento verde",
+  "tamano_referencia": {
+   "cantidad": 1.0,
+   "unidad": "un"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Pimiento Verde 1 un.",
+     "marca": "Frutas y Verduras Propias",
+     "precio": 1090,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "un",
+     "precio_por_unidad": 1090,
+     "url": "https://www.jumbo.cl/pimiento-verde-jumbo-unid/p",
+     "sku": null
+    },
+    "costo_comparable": 1090,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 un",
+    "alternativas": []
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Pimiento Verde 1 un.",
+     "marca": "Frutas y Verduras Propias",
+     "precio": 1050,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "un",
+     "precio_por_unidad": 1050,
+     "url": "https://www.santaisabel.cl/pimiento-verde-unid/p",
+     "sku": null
+    },
+    "costo_comparable": 1050,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 un",
+    "alternativas": []
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Pimentón Verde",
+     "marca": "VERDURAS",
+     "precio": 1090,
+     "precio_normal": null,
+     "cantidad": null,
+     "unidad": null,
+     "precio_por_unidad": null,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110621707/pimiento-verde",
+     "sku": "110621708"
+    },
+    "costo_comparable": 1090,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 1 un",
+    "alternativas": []
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Pimiento Verde 1 Un Multi Marca",
+     "marca": "Multi Marca",
+     "precio": 990,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "un",
+     "precio_por_unidad": 990,
+     "url": "https://www.acuenta.cl/p/pimiento-verde-1-un-multi-marca-4553",
+     "sku": "4553"
+    },
+    "costo_comparable": 990,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 un",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "romero",
+  "tamano_referencia": {
+   "cantidad": 0.01,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Romero Entero Edra Sobre 10 g",
+     "marca": "Edra",
+     "precio": 480,
+     "precio_normal": null,
+     "cantidad": 0.01,
+     "unidad": "kg",
+     "precio_por_unidad": 48000,
+     "url": "https://www.jumbo.cl/romero-entero-sobre-edra-10g/p",
+     "sku": null
+    },
+    "costo_comparable": 480,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.01 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Romero Gourmet Display 10 g",
+      "marca": "Gourmet",
+      "precio": 580,
+      "precio_normal": null,
+      "cantidad": 0.01,
+      "unidad": "kg",
+      "precio_por_unidad": 58000,
+      "url": "https://www.jumbo.cl/romero-gourmet-display-10-g/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Romero Deshidratado Gourmet Frasco 11 g",
+      "marca": "Gourmet",
+      "precio": 1900,
+      "precio_normal": null,
+      "cantidad": 0.011,
+      "unidad": "kg",
+      "precio_por_unidad": 172727,
+      "url": "https://www.jumbo.cl/romero-deshidratado-gourmet-frasco-11-g/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Romero Gourmet Display 10 g",
+     "marca": "Gourmet",
+     "precio": 580,
+     "precio_normal": null,
+     "cantidad": 0.01,
+     "unidad": "kg",
+     "precio_por_unidad": 58000,
+     "url": "https://www.santaisabel.cl/romero-gourmet-display-10-g/p",
+     "sku": null
+    },
+    "costo_comparable": 580,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.01 kg",
+    "alternativas": []
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Romero Envasado 30 g",
+     "marca": "VERDURAS",
+     "precio": 990,
+     "precio_normal": null,
+     "cantidad": 0.03,
+     "unidad": "kg",
+     "precio_por_unidad": 33000,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110623099/romero-envasado-30-grs",
+     "sku": "110623100"
+    },
+    "costo_comparable": 330,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 0.01 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Romero Deshidratado",
+      "marca": "GOURMET",
+      "precio": 550,
+      "precio_normal": null,
+      "cantidad": null,
+      "unidad": null,
+      "precio_por_unidad": null,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/116447825/romero-espanol-10-grs",
+      "sku": "116447826"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Romero Deshidratado 10 g Lider",
+     "marca": "Lider",
+     "precio": 460,
+     "precio_normal": null,
+     "cantidad": 0.01,
+     "unidad": "kg",
+     "precio_por_unidad": 46000,
+     "url": "https://www.acuenta.cl/p/romero-deshidratado-10-g-lider-941436",
+     "sku": "941436"
+    },
+    "costo_comparable": 460,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.01 kg",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "aceite maravilla 1 L",
+  "tamano_referencia": {
+   "cantidad": 1.0,
+   "unidad": "L"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Aceite de Maravilla 900 ml",
+     "marca": "Cuisine & Co",
+     "precio": 2450,
+     "precio_normal": null,
+     "cantidad": 0.9,
+     "unidad": "L",
+     "precio_por_unidad": 2722,
+     "url": "https://www.jumbo.cl/aceite-maravilla-900-ml-cuisine-and-co-1800914/p",
+     "sku": null
+    },
+    "costo_comparable": 2722,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 L",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Aceite de Maravilla 900 ml",
+      "marca": "Cuisine & Co",
+      "precio": 2450,
+      "precio_normal": null,
+      "cantidad": 0.9,
+      "unidad": "L",
+      "precio_por_unidad": 2722,
+      "url": "https://www.jumbo.cl/aceite-maravilla-cuisine-and-co-900-ml-1927105/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Aceite de Maravilla Chef 1 L",
+      "marca": "Chef",
+      "precio": 3090,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 3090,
+      "url": "https://www.jumbo.cl/aceite-maravilla-chef-1-l/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Aceite de Maravilla Miraflores 900 ml",
+      "marca": "Miraflores",
+      "precio": 2890,
+      "precio_normal": null,
+      "cantidad": 0.9,
+      "unidad": "L",
+      "precio_por_unidad": 3211,
+      "url": "https://www.jumbo.cl/aceite-maravilla-miraflores-900-ml-1952461/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Aceite de Maravilla Coliseo 900 cc",
+     "marca": "Coliseo",
+     "precio": 2390,
+     "precio_normal": null,
+     "cantidad": 0.9,
+     "unidad": "L",
+     "precio_por_unidad": 2656,
+     "url": "https://www.santaisabel.cl/aceite-de-maravilla-coliseo-900-cc-2077190/p",
+     "sku": null
+    },
+    "costo_comparable": 2656,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 L",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Aceite de Maravilla 900 ml",
+      "marca": "Cuisine & Co",
+      "precio": 2430,
+      "precio_normal": null,
+      "cantidad": 0.9,
+      "unidad": "L",
+      "precio_por_unidad": 2700,
+      "url": "https://www.santaisabel.cl/aceite-maravilla-900-ml-cuisine-and-co-1800914/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Aceite de Maravilla Chef 1 L",
+      "marca": "Chef",
+      "precio": 3190,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 3190,
+      "url": "https://www.santaisabel.cl/aceite-maravilla-chef-1-l/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Aceite de Maravilla Miraflores 900 ml",
+      "marca": "Miraflores",
+      "precio": 2890,
+      "precio_normal": null,
+      "cantidad": 0.9,
+      "unidad": "L",
+      "precio_por_unidad": 3211,
+      "url": "https://www.santaisabel.cl/aceite-maravilla-miraflores-900-ml-1952461/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Aceite 100% Maravilla Chef 1 L",
+     "marca": "CHEF",
+     "precio": 2990,
+     "precio_normal": 3490,
+     "cantidad": 1.0,
+     "unidad": "L",
+     "precio_por_unidad": 2990,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110621059/aceite-maravilla-1-lt-chef",
+     "sku": "110621061"
+    },
+    "costo_comparable": 2990,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 L",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Aceite de Maravilla Natura 1 L",
+      "marca": "NATURA",
+      "precio": 2990,
+      "precio_normal": 3850,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 2990,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110620116/aceite-maravilla-natura-1-lt",
+      "sku": "110620117"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Aceite de Maravilla Botella 1 L Natura",
+     "marca": "Natura",
+     "precio": 2990,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "L",
+     "precio_por_unidad": 2990,
+     "url": "https://www.acuenta.cl/p/aceite-de-maravilla-botella-1-l-natura-281689",
+     "sku": "281689"
+    },
+    "costo_comparable": 2990,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 L",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Aceite De Maravilla Botella Botella 1 L Chef",
+      "marca": "Chef",
+      "precio": 3150,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 3150,
+      "url": "https://www.acuenta.cl/p/aceite-de-maravilla-botella-botella-1-l-chef-2321",
+      "sku": "2321"
+     }
+    ]
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "salsa pizza",
+  "tamano_referencia": {
+   "cantidad": 0.4,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Salsa de Tomate Mutti para Pizza 400 g",
+     "marca": "Mutti",
+     "precio": 2990,
+     "precio_normal": null,
+     "cantidad": 0.4,
+     "unidad": "kg",
+     "precio_por_unidad": 7475,
+     "url": "https://www.jumbo.cl/salsa-de-tomate-para-pizza-mutti-400-g/p",
+     "sku": null
+    },
+    "costo_comparable": 2990,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.4 kg",
+    "alternativas": []
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Salsa de Tomate Mutti para Pizza 400 g",
+     "marca": "Mutti",
+     "precio": 2990,
+     "precio_normal": null,
+     "cantidad": 0.4,
+     "unidad": "kg",
+     "precio_por_unidad": 7475,
+     "url": "https://www.santaisabel.cl/salsa-de-tomate-para-pizza-mutti-400-g-752088/p",
+     "sku": null
+    },
+    "costo_comparable": 2990,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.4 kg",
+    "alternativas": []
+   },
+   "tottus": {
+    "elegido": null,
+    "confianza": "no encontrado",
+    "motivo": "ningún resultado se parece a lo pedido",
+    "alternativas": []
+   },
+   "acuenta": {
+    "elegido": null,
+    "confianza": "no encontrado",
+    "motivo": "ningún resultado se parece a lo pedido",
+    "alternativas": []
+   }
+  },
+  "cantidad": 2
+ },
+ {
+  "linea": "ketchup",
+  "tamano_referencia": {
+   "cantidad": 0.567,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Kétchup Heinz Regular Doypack 620 g",
+     "marca": "Heinz",
+     "precio": 3490,
+     "precio_normal": null,
+     "cantidad": 0.62,
+     "unidad": "kg",
+     "precio_por_unidad": 5629,
+     "url": "https://www.jumbo.cl/ketchup-heinz-doypack-620-g/p",
+     "sku": null
+    },
+    "costo_comparable": 3192,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.567 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Kétchup Heinz Regular Squeeze 567 g",
+      "marca": "Heinz",
+      "precio": 5390,
+      "precio_normal": null,
+      "cantidad": 0.567,
+      "unidad": "kg",
+      "precio_por_unidad": 9506,
+      "url": "https://www.jumbo.cl/ketchup-heinz-567-g-2/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Kétchup JB Regular Doypack 500 g",
+     "marca": "JB",
+     "precio": 1490,
+     "precio_normal": null,
+     "cantidad": 0.5,
+     "unidad": "kg",
+     "precio_por_unidad": 2980,
+     "url": "https://www.santaisabel.cl/ketchup-jb-doypack-500-g-2/p",
+     "sku": null
+    },
+    "costo_comparable": 1690,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.567 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Kétchup Hellmann's Regular Doypack 500 g",
+      "marca": "Hellmann's",
+      "precio": 2650,
+      "precio_normal": null,
+      "cantidad": 0.5,
+      "unidad": "kg",
+      "precio_por_unidad": 5300,
+      "url": "https://www.santaisabel.cl/ketchup-hellmanns-regular-doypack-500g-271172/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Ketchup Hellmanns Doypack 900 g",
+     "marca": "HELLMANN'S",
+     "precio": 3000,
+     "precio_normal": 3650,
+     "cantidad": 0.9,
+     "unidad": "kg",
+     "precio_por_unidad": 3333,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110618856/ketchup-hellmanns-doypack-900-gr",
+     "sku": "110618857"
+    },
+    "costo_comparable": 1890,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 0.567 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Ketchup Americano",
+      "marca": "TOTTUS",
+      "precio": 1590,
+      "precio_normal": 1790,
+      "cantidad": null,
+      "unidad": null,
+      "precio_por_unidad": null,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/116417395/ketchup-americano-tottus-425-gr",
+      "sku": "116417396"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Ketchup Americano",
+      "marca": "TOTTUS",
+      "precio": 1990,
+      "precio_normal": 2490,
+      "cantidad": null,
+      "unidad": null,
+      "precio_por_unidad": null,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/116454437/ketchup-americano-tottus-680-gr",
+      "sku": "116454438"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Ketchup",
+      "marca": "HELLMANN'S",
+      "precio": 2000,
+      "precio_normal": 2450,
+      "cantidad": null,
+      "unidad": null,
+      "precio_por_unidad": null,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110614762/ketchup-hellmanns-500-ml",
+      "sku": "110614764"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Ketchup Regular Doypack 500 g Hellmann's",
+     "marca": "Hellmanns",
+     "precio": 2390,
+     "precio_normal": null,
+     "cantidad": 0.5,
+     "unidad": "kg",
+     "precio_por_unidad": 4780,
+     "url": "https://www.acuenta.cl/p/ketchup-regular-doypack-500-g-hellmanns-5675",
+     "sku": "5675"
+    },
+    "costo_comparable": 2710,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.567 kg",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "mayonesa",
+  "tamano_referencia": {
+   "cantidad": 0.735,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Mayonesa Hellmann's Regular Doypack 630 g",
+     "marca": "Hellmann's",
+     "precio": 2790,
+     "precio_normal": null,
+     "cantidad": 0.63,
+     "unidad": "kg",
+     "precio_por_unidad": 4429,
+     "url": "https://www.jumbo.cl/mayonesa-hellmanns-2054591/p",
+     "sku": null
+    },
+    "costo_comparable": 3255,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.735 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Mayonesa Hellmann's Doypack 800 g",
+      "marca": "Hellmann's",
+      "precio": 3630,
+      "precio_normal": null,
+      "cantidad": 0.8,
+      "unidad": "kg",
+      "precio_por_unidad": 4538,
+      "url": "https://www.jumbo.cl/mayonesa-hellmanns-2054590/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Mayonesa Kraft MayoDeli Doypack 650 g",
+      "marca": "Kraft",
+      "precio": 3050,
+      "precio_normal": null,
+      "cantidad": 0.65,
+      "unidad": "kg",
+      "precio_por_unidad": 4692,
+      "url": "https://www.jumbo.cl/mayonesa-kraft-deli-dp-650-gr-1970559/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Mayonesa Hellmann's Supreme Deli Doypack 650 g",
+      "marca": "Hellmann's",
+      "precio": 3090,
+      "precio_normal": null,
+      "cantidad": 0.65,
+      "unidad": "kg",
+      "precio_por_unidad": 4754,
+      "url": "https://www.jumbo.cl/hellmanns-supreme-may-deli-dp-12x700g-1937071/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Mayonesa Hellmann's Regular Doypack 630 g",
+     "marca": "Hellmann's",
+     "precio": 2390,
+     "precio_normal": null,
+     "cantidad": 0.63,
+     "unidad": "kg",
+     "precio_por_unidad": 3794,
+     "url": "https://www.santaisabel.cl/mayonesa-hellmanns-2054591/p",
+     "sku": null
+    },
+    "costo_comparable": 2788,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.735 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Mayonesa Kraft MayoDeli Doypack 850 g",
+      "marca": "Kraft",
+      "precio": 3390,
+      "precio_normal": null,
+      "cantidad": 0.85,
+      "unidad": "kg",
+      "precio_por_unidad": 3988,
+      "url": "https://www.santaisabel.cl/mayonesa-doypack-850-g/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Mayonesa Hellmann's Supreme Deli Doypack 650 g",
+      "marca": "Hellmann's",
+      "precio": 2690,
+      "precio_normal": null,
+      "cantidad": 0.65,
+      "unidad": "kg",
+      "precio_por_unidad": 4138,
+      "url": "https://www.santaisabel.cl/hellmanns-supreme-may-deli-dp-12x700g-1937071/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Mayonesa Hellmann's Doypack 800 g",
+      "marca": "Hellmann's",
+      "precio": 3630,
+      "precio_normal": null,
+      "cantidad": 0.8,
+      "unidad": "kg",
+      "precio_por_unidad": 4538,
+      "url": "https://www.santaisabel.cl/mayonesa-hellmanns-2054590/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Mayonesa Hellmann's Doypack 800 g",
+     "marca": "HELLMANN'S",
+     "precio": 3390,
+     "precio_normal": null,
+     "cantidad": 0.8,
+     "unidad": "kg",
+     "precio_por_unidad": 4238,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/148122995/mayonesa-hellmanns-800-gr",
+     "sku": "148122997"
+    },
+    "costo_comparable": 3115,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.735 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Mayonesa Kraft Mayodeli Doypack 650 g",
+      "marca": "KRAFT",
+      "precio": 3090,
+      "precio_normal": 3750,
+      "cantidad": 0.65,
+      "unidad": "kg",
+      "precio_por_unidad": 4754,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/111651875/mayonesa-regular-kraft-650-gr",
+      "sku": "111651878"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Mayonesa Kraft Real Mayo Frasco 789 g",
+      "marca": "KRAFT",
+      "precio": 5990,
+      "precio_normal": 6990,
+      "cantidad": 0.789,
+      "unidad": "kg",
+      "precio_por_unidad": 7592,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110610889/mayonesa-regular-pote-kraft-789-gr",
+      "sku": "110610890"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Mayonesa Regular Doypack 800 g Acuenta",
+     "marca": "Acuenta",
+     "precio": 1850,
+     "precio_normal": null,
+     "cantidad": 0.8,
+     "unidad": "kg",
+     "precio_por_unidad": 2312,
+     "url": "https://www.acuenta.cl/p/mayonesa-regular-doypack-800-g-acuenta-583720",
+     "sku": "583720"
+    },
+    "costo_comparable": 1700,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.735 kg",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Mayonesa tradicional 800 g Lider",
+      "marca": "Lider",
+      "precio": 2690,
+      "precio_normal": null,
+      "cantidad": 0.8,
+      "unidad": "kg",
+      "precio_por_unidad": 3362,
+      "url": "https://www.acuenta.cl/p/mayonesa-tradicional-800-g-lider-4880151",
+      "sku": "4880151"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Mayonesa tradicional 630 g Lider",
+      "marca": "Lider",
+      "precio": 2390,
+      "precio_normal": null,
+      "cantidad": 0.63,
+      "unidad": "kg",
+      "precio_por_unidad": 3794,
+      "url": "https://www.acuenta.cl/p/mayonesa-tradicional-630-g-lider-4880148",
+      "sku": "4880148"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Mayonesa Regular Doypack 800 g Hellmann's",
+      "marca": "Hellmanns",
+      "precio": 3290,
+      "precio_normal": null,
+      "cantidad": 0.8,
+      "unidad": "kg",
+      "precio_por_unidad": 4112,
+      "url": "https://www.acuenta.cl/p/mayonesa-regular-doypack-800-g-hellmanns-4836640",
+      "sku": "4836640"
+     }
+    ]
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "levadura lefersa 125 g",
+  "tamano_referencia": {
+   "cantidad": 0.125,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Levadura Lefersa Fresca 500 g",
+     "marca": "Lefersa",
+     "precio": 2750,
+     "precio_normal": null,
+     "cantidad": 0.5,
+     "unidad": "kg",
+     "precio_por_unidad": 5500,
+     "url": "https://www.jumbo.cl/levadura-fresca-lefersa-500-g/p",
+     "sku": null
+    },
+    "costo_comparable": 688,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 0.125 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Levadura Lefersa Fresca 38 g",
+      "marca": "Lefersa",
+      "precio": 560,
+      "precio_normal": null,
+      "cantidad": 0.038,
+      "unidad": "kg",
+      "precio_por_unidad": 14737,
+      "url": "https://www.jumbo.cl/levadura-fresca-lefersa-pan-38-g/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Levadura en Polvo Lefersa Doypack 125 g",
+     "marca": "Lefersa",
+     "precio": 2530,
+     "precio_normal": null,
+     "cantidad": 0.125,
+     "unidad": "kg",
+     "precio_por_unidad": 20240,
+     "url": "https://www.santaisabel.cl/levadura-en-polvo-lefersa-doypack-125-g/p",
+     "sku": null
+    },
+    "costo_comparable": 2530,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.125 kg",
+    "alternativas": []
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Levadura Seca Lefersa 250 gr",
+     "marca": "LEFERSA",
+     "precio": 4590,
+     "precio_normal": null,
+     "cantidad": 0.25,
+     "unidad": "kg",
+     "precio_por_unidad": 18360,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/155967268/levadura-seca-lefersa-250-gr",
+     "sku": "155967269"
+    },
+    "costo_comparable": 2295,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 0.125 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "LEVADURA SECA LEFERSA 10 GRS.",
+      "marca": "LEFERSA",
+      "precio": 260,
+      "precio_normal": null,
+      "cantidad": 0.01,
+      "unidad": "kg",
+      "precio_por_unidad": 26000,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/116452630/levadura-seca-lefersa-10-gr",
+      "sku": "116452632"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Levadura Seca Plus Lefersa 13 gr",
+      "marca": "LEFERSA",
+      "precio": 490,
+      "precio_normal": null,
+      "cantidad": 0.013,
+      "unidad": "kg",
+      "precio_por_unidad": 37692,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/156112307/levadura-seca-plus-lefersa-13-gr",
+      "sku": "156112310"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Levadura Fresca",
+      "marca": "LEFERSA",
+      "precio": 540,
+      "precio_normal": null,
+      "cantidad": null,
+      "unidad": null,
+      "precio_por_unidad": null,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110623552/levadura-fresca-lefersa-38-gr",
+      "sku": "110623554"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Levadura Seca 125 g Lefersa",
+     "marca": "Lefersa",
+     "precio": 2250,
+     "precio_normal": null,
+     "cantidad": 0.125,
+     "unidad": "kg",
+     "precio_por_unidad": 18000,
+     "url": "https://www.acuenta.cl/p/levadura-seca-125-g-lefersa-8855",
+     "sku": "8855"
+    },
+    "costo_comparable": 2250,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.125 kg",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "filetes de anchoa",
+  "tamano_referencia": {
+   "cantidad": 0.14,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Filetes de Anchoas Colle Pietra En Aceite de Oliva 140 g",
+     "marca": "Colle Pietra",
+     "precio": 5890,
+     "precio_normal": null,
+     "cantidad": 0.14,
+     "unidad": "kg",
+     "precio_por_unidad": 42071,
+     "url": "https://www.jumbo.cl/filetes-de-anchoas-en-aceite-de-ol/p",
+     "sku": null
+    },
+    "costo_comparable": 5890,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.14 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Anchoa Filete con Alcaparra Seafood 140 g",
+      "marca": "Austral Gourmet",
+      "precio": 6990,
+      "precio_normal": null,
+      "cantidad": 0.14,
+      "unidad": "kg",
+      "precio_por_unidad": 49929,
+      "url": "https://www.jumbo.cl/anchoa-filete-140g-2077038/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": null,
+    "confianza": "no encontrado",
+    "motivo": "ningún resultado se parece a lo pedido",
+    "alternativas": []
+   },
+   "tottus": {
+    "elegido": null,
+    "confianza": "no encontrado",
+    "motivo": "ningún resultado se parece a lo pedido",
+    "alternativas": []
+   },
+   "acuenta": {
+    "elegido": null,
+    "confianza": "no encontrado",
+    "motivo": "ningún resultado se parece a lo pedido",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "jalea frambuesa",
+  "tamano_referencia": {
+   "cantidad": 0.1,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Jalea Cuisine & Co Frambuesa 100 g",
+     "marca": "Cuisine & Co",
+     "precio": 300,
+     "precio_normal": null,
+     "cantidad": 0.1,
+     "unidad": "kg",
+     "precio_por_unidad": 3000,
+     "url": "https://www.jumbo.cl/jalea-fra-100g-c-and-c-2037778/p",
+     "sku": null
+    },
+    "costo_comparable": 300,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.1 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Jalea Soprole Frambuesa 110 g",
+      "marca": "Soprole",
+      "precio": 370,
+      "precio_normal": null,
+      "cantidad": 0.11,
+      "unidad": "kg",
+      "precio_por_unidad": 3364,
+      "url": "https://www.jumbo.cl/jalea-soprole-sabor-frambuesa-pote-110-g-2/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Jalea Colun Frambuesa 100 g",
+      "marca": "Colun",
+      "precio": 340,
+      "precio_normal": null,
+      "cantidad": 0.1,
+      "unidad": "kg",
+      "precio_por_unidad": 3400,
+      "url": "https://www.jumbo.cl/jalea-colun-100-g-sabor-frambuesa-2/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Jalea Nestlé Frambuesa 110 g",
+      "marca": "Nestlé",
+      "precio": 380,
+      "precio_normal": null,
+      "cantidad": 0.11,
+      "unidad": "kg",
+      "precio_por_unidad": 3455,
+      "url": "https://www.jumbo.cl/jalea-nestle-110-g-frambuesa-2/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Jalea Cuisine & Co Frambuesa 100 g",
+     "marca": "Cuisine & Co",
+     "precio": 280,
+     "precio_normal": null,
+     "cantidad": 0.1,
+     "unidad": "kg",
+     "precio_por_unidad": 2800,
+     "url": "https://www.santaisabel.cl/jalea-fra-100g-c-and-c-2037778/p",
+     "sku": null
+    },
+    "costo_comparable": 280,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.1 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Jalea Soprole Frambuesa 110 g",
+      "marca": "Soprole",
+      "precio": 350,
+      "precio_normal": null,
+      "cantidad": 0.11,
+      "unidad": "kg",
+      "precio_por_unidad": 3182,
+      "url": "https://www.santaisabel.cl/jalea-soprole-sabor-frambuesa-pote-110-g-2/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Jalea Colun Frambuesa 100 g",
+      "marca": "Colun",
+      "precio": 330,
+      "precio_normal": null,
+      "cantidad": 0.1,
+      "unidad": "kg",
+      "precio_por_unidad": 3300,
+      "url": "https://www.santaisabel.cl/jalea-colun-100-g-sabor-frambuesa-2/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Jalea Nestlé Frambuesa 110 g",
+      "marca": "Nestlé",
+      "precio": 380,
+      "precio_normal": null,
+      "cantidad": 0.11,
+      "unidad": "kg",
+      "precio_por_unidad": 3455,
+      "url": "https://www.santaisabel.cl/jalea-nestle-110-g-frambuesa-2/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Jalea Frambuesa",
+     "marca": "COLUN",
+     "precio": 310,
+     "precio_normal": null,
+     "cantidad": null,
+     "unidad": null,
+     "precio_por_unidad": null,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110622169/jalea-frambuesa-colun-100-grs",
+     "sku": "110622170"
+    },
+    "costo_comparable": 310,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 0.1 kg",
+    "alternativas": []
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Jalea Sabor Frambuesa Tradicional 100 g Lider",
+     "marca": "Lider",
+     "precio": 260,
+     "precio_normal": null,
+     "cantidad": 0.1,
+     "unidad": "kg",
+     "precio_por_unidad": 2600,
+     "url": "https://www.acuenta.cl/p/jalea-sabor-frambuesa-tradicional-100-g-lider-939863",
+     "sku": "939863"
+    },
+    "costo_comparable": 260,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.1 kg",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Jalea Frambuesa Postre 100 g Colun",
+      "marca": "Colun",
+      "precio": 290,
+      "precio_normal": null,
+      "cantidad": 0.1,
+      "unidad": "kg",
+      "precio_por_unidad": 2900,
+      "url": "https://www.acuenta.cl/p/jalea-frambuesa-postre-100-g-colun-269754",
+      "sku": "269754"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Jalea Frambuesa 110 g Nestle",
+      "marca": "Nestle",
+      "precio": 350,
+      "precio_normal": null,
+      "cantidad": 0.12,
+      "unidad": "kg",
+      "precio_por_unidad": 2917,
+      "url": "https://www.acuenta.cl/p/jalea-frambuesa-110-g-nestle-760528",
+      "sku": "760528"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Jalea Sabor Frambuesa Pote 110 g Soprole",
+      "marca": "Soprole",
+      "precio": 320,
+      "precio_normal": null,
+      "cantidad": 0.1,
+      "unidad": "kg",
+      "precio_por_unidad": 3200,
+      "url": "https://www.acuenta.cl/p/jalea-sabor-frambuesa-pote-110-g-soprole-2123",
+      "sku": "2123"
+     }
+    ]
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "galletas chocolate",
+  "tamano_referencia": {
+   "cantidad": 0.11,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Galletas Gretel Chocolate 85 g",
+     "marca": "Costa",
+     "precio": 1190,
+     "precio_normal": null,
+     "cantidad": 0.085,
+     "unidad": "kg",
+     "precio_por_unidad": 14000,
+     "url": "https://www.jumbo.cl/galletas-gretel-costa-85-g-rellenas-con-crema-de-chocolate-2/p",
+     "sku": null
+    },
+    "costo_comparable": 1540,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.11 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Galletas Griesson Cubierta con Chocolate 125 g",
+      "marca": "Griesson",
+      "precio": 2392,
+      "precio_normal": null,
+      "cantidad": 0.125,
+      "unidad": "kg",
+      "precio_por_unidad": 19136,
+      "url": "https://www.jumbo.cl/galletas-griesson-125-g-cubierta-con-chocolate/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Galleta Din Don Chocolate 102 g",
+     "marca": "Costa",
+     "precio": 750,
+     "precio_normal": null,
+     "cantidad": 0.102,
+     "unidad": "kg",
+     "precio_por_unidad": 7353,
+     "url": "https://www.santaisabel.cl/galleta-din-don-ch-2086623/p",
+     "sku": null
+    },
+    "costo_comparable": 809,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.11 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Galletas Gretel Chocolate 85 g",
+      "marca": "Costa",
+      "precio": 990,
+      "precio_normal": null,
+      "cantidad": 0.085,
+      "unidad": "kg",
+      "precio_por_unidad": 11647,
+      "url": "https://www.santaisabel.cl/galletas-gretel-costa-85-g-rellenas-con-crema-de-chocolate-2/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Galleta Frac Chocolate 110 g",
+     "marca": "COSTA",
+     "precio": 590,
+     "precio_normal": 770,
+     "cantidad": 0.11,
+     "unidad": "kg",
+     "precio_por_unidad": 5364,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/136646389/galleta-frac-chocolate-110gr",
+     "sku": "136646390"
+    },
+    "costo_comparable": 590,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.11 kg",
+    "alternativas": []
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Galleta Frac Chocolate 110 g Costa",
+     "marca": "Costa",
+     "precio": 720,
+     "precio_normal": null,
+     "cantidad": 0.11,
+     "unidad": "kg",
+     "precio_por_unidad": 6545,
+     "url": "https://www.acuenta.cl/p/galleta-frac-chocolate-110-g-costa-1411445",
+     "sku": "1411445"
+    },
+    "costo_comparable": 720,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.11 kg",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Galleta Chocolate Crema Vainilla 108 g Oreo",
+      "marca": "Oreo",
+      "precio": 820,
+      "precio_normal": null,
+      "cantidad": 0.108,
+      "unidad": "kg",
+      "precio_por_unidad": 7593,
+      "url": "https://www.acuenta.cl/p/galleta-chocolate-crema-vainilla-108-g-oreo-485196",
+      "sku": "485196"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Galleta Chocolate Crema de Chocolate 108 g Oreo",
+      "marca": "Oreo",
+      "precio": 820,
+      "precio_normal": null,
+      "cantidad": 0.108,
+      "unidad": "kg",
+      "precio_por_unidad": 7593,
+      "url": "https://www.acuenta.cl/p/galleta-chocolate-crema-de-chocolate-108-g-oreo-1158212",
+      "sku": "1158212"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Galletas Gretel Chocolate Bolsa 85 g Costa",
+      "marca": "Costa",
+      "precio": 1000,
+      "precio_normal": null,
+      "cantidad": 0.085,
+      "unidad": "kg",
+      "precio_por_unidad": 11765,
+      "url": "https://www.acuenta.cl/p/galletas-gretel-chocolate-bolsa-85-g-costa-5395",
+      "sku": "5395"
+     }
+    ]
+   }
+  },
+  "cantidad": 2
+ },
+ {
+  "linea": "papas fritas",
+  "tamano_referencia": {
+   "cantidad": 0.185,
+   "unidad": "kg"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Papas Fritas Cuisine & Co Artesanal Sal de Mar 185 g",
+     "marca": "Cuisine & Co",
+     "precio": 1850,
+     "precio_normal": null,
+     "cantidad": 0.185,
+     "unidad": "kg",
+     "precio_por_unidad": 10000,
+     "url": "https://www.jumbo.cl/papas-artesanales-sal-de-mar-185-g-cuisine-and-co-1802308/p",
+     "sku": null
+    },
+    "costo_comparable": 1850,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.185 kg",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Papas Fritas Marco Polo Rústicas Sal de Mar 185 g",
+      "marca": "Marco Polo",
+      "precio": 1990,
+      "precio_normal": null,
+      "cantidad": 0.185,
+      "unidad": "kg",
+      "precio_por_unidad": 10757,
+      "url": "https://www.jumbo.cl/papas-fritas-marco-polo-rusticas-sal-de-mar-200-g-2/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Papas Fritas Marco Polo Rústicas Merkén 185 g",
+      "marca": "Marco Polo",
+      "precio": 1990,
+      "precio_normal": null,
+      "cantidad": 0.185,
+      "unidad": "kg",
+      "precio_por_unidad": 10757,
+      "url": "https://www.jumbo.cl/papas-fritas-marco-polo-rusticas-merquen-200-g-2/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Papas Fritas Chips Fuego 160 g",
+      "marca": "Barcel",
+      "precio": 1790,
+      "precio_normal": null,
+      "cantidad": 0.16,
+      "unidad": "kg",
+      "precio_por_unidad": 11188,
+      "url": "https://www.jumbo.cl/papas-fritas-chips-2094153/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Papas Fritas Marco Polo Corte Americano 200 g",
+     "marca": "Marco Polo",
+     "precio": 1480,
+     "precio_normal": null,
+     "cantidad": 0.2,
+     "unidad": "kg",
+     "precio_por_unidad": 7400,
+     "url": "https://www.santaisabel.cl/papas-fritas-corte-americ-marcopolo-200g-1997393/p",
+     "sku": null
+    },
+    "costo_comparable": 1369,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.185 kg",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Papas Fritas Marco Polo Caseras 200 g",
+      "marca": "Marco Polo",
+      "precio": 1480,
+      "precio_normal": null,
+      "cantidad": 0.2,
+      "unidad": "kg",
+      "precio_por_unidad": 7400,
+      "url": "https://www.santaisabel.cl/papas-fritas-caseras-marco-polo-200g-1998288/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Papas Fritas Marco Polo Rústicas Sal de Mar 185 g",
+      "marca": "Marco Polo",
+      "precio": 1990,
+      "precio_normal": null,
+      "cantidad": 0.185,
+      "unidad": "kg",
+      "precio_por_unidad": 10757,
+      "url": "https://www.santaisabel.cl/papas-fritas-marco-polo-rusticas-sal-de-mar-200-g-2/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Papas Fritas Lay's Orégano 170 g",
+      "marca": "Lay's",
+      "precio": 1890,
+      "precio_normal": null,
+      "cantidad": 0.17,
+      "unidad": "kg",
+      "precio_por_unidad": 11118,
+      "url": "https://www.santaisabel.cl/papas-fritas-mediterraneas-oregano-200-g/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Papas Fritas Marco Polo Caseras 200 g",
+     "marca": "MARCO POLO",
+     "precio": 1490,
+     "precio_normal": 1890,
+     "cantidad": 0.2,
+     "unidad": "kg",
+     "precio_por_unidad": 7450,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/130859511/papas-fritas-marco-polo-200-gr",
+     "sku": "130859515"
+    },
+    "costo_comparable": 1378,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.185 kg",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Papas Fritas Marco Polo Americanas 200 g",
+      "marca": "MARCO POLO",
+      "precio": 1490,
+      "precio_normal": 1890,
+      "cantidad": 0.2,
+      "unidad": "kg",
+      "precio_por_unidad": 7450,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/136677590/papas-fritas-americanas-marco-polo-200g",
+      "sku": "136677591"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Papas Fritas Corte Americano Lays 180 g",
+      "marca": "LAYS",
+      "precio": 2090,
+      "precio_normal": null,
+      "cantidad": 0.18,
+      "unidad": "kg",
+      "precio_por_unidad": 11611,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/128536175/papas-fritas-corte-americano-lays-180g",
+      "sku": "128536176"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Papas Fritas Rústicas Sal de Mar Marco Polo 185 g",
+      "marca": "MARCO POLO",
+      "precio": 2290,
+      "precio_normal": 2690,
+      "cantidad": 0.185,
+      "unidad": "kg",
+      "precio_por_unidad": 12378,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110616498/p-f-rusticas-sal-de-mar-marco-polo-185g",
+      "sku": "110616500"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Papas Fritas Corte Americano 170 g Marco Polo",
+     "marca": "Marco Polo",
+     "precio": 1000,
+     "precio_normal": null,
+     "cantidad": 0.17,
+     "unidad": "kg",
+     "precio_por_unidad": 5882,
+     "url": "https://www.acuenta.cl/p/papas-fritas-corte-americano-170-g-marco-polo-4672009",
+     "sku": "4672009"
+    },
+    "costo_comparable": 1088,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 0.185 kg",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Papas Fritas Caseras 170 g Marco Polo",
+      "marca": "Marco Polo",
+      "precio": 1000,
+      "precio_normal": null,
+      "cantidad": 0.17,
+      "unidad": "kg",
+      "precio_por_unidad": 5882,
+      "url": "https://www.acuenta.cl/p/papas-fritas-caseras-170-g-marco-polo-4672012",
+      "sku": "4672012"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Papas Fritas Corte Americano 200 g Acuenta",
+      "marca": "Acuenta",
+      "precio": 1350,
+      "precio_normal": null,
+      "cantidad": 0.2,
+      "unidad": "kg",
+      "precio_por_unidad": 6750,
+      "url": "https://www.acuenta.cl/p/papas-fritas-corte-americano-200-g-acuenta-4905775",
+      "sku": "4905775"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Papas Fritas mom's 180 g Evercrisp",
+      "marca": "evercrisp",
+      "precio": 1450,
+      "precio_normal": null,
+      "cantidad": 0.18,
+      "unidad": "kg",
+      "precio_por_unidad": 8056,
+      "url": "https://www.acuenta.cl/p/papas-fritas-moms-180-g-evercrisp-4868603",
+      "sku": "4868603"
+     }
+    ]
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "bebida 1.5 L",
+  "tamano_referencia": {
+   "cantidad": 1.5,
+   "unidad": "L"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Bebida Inca Kola Sin Azúcar 1.5 L",
+     "marca": "Inca Kola",
+     "precio": 1450,
+     "precio_normal": null,
+     "cantidad": 1.5,
+     "unidad": "L",
+     "precio_por_unidad": 967,
+     "url": "https://www.jumbo.cl/bebida-zero-inca-kola-botella-15-l/p",
+     "sku": null
+    },
+    "costo_comparable": 1450,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1.5 L",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Bebida Sprite Sin Azúcar 1.5 L",
+      "marca": "Sprite",
+      "precio": 1450,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 967,
+      "url": "https://www.jumbo.cl/bebida-sprite-zero-15-l-botella-desechable/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Bebida Canada Dry Ginger Ale Zero 1.5 L",
+      "marca": "Canada Dry",
+      "precio": 1650,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 1100,
+      "url": "https://www.jumbo.cl/bebida-canada-dry-zero-1-5-l/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Bebida Canada Dry Ginger Ale 1.5 L",
+      "marca": "Canada Dry",
+      "precio": 1650,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 1100,
+      "url": "https://www.jumbo.cl/bebida-canada-dry-15-l-ginger-ale-botella-desechable/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Bebida Coca-Cola Zero Cafeína Zero Azúcar 1.5 L",
+     "marca": "Coca-Cola",
+     "precio": 1590,
+     "precio_normal": null,
+     "cantidad": 1.5,
+     "unidad": "L",
+     "precio_por_unidad": 1060,
+     "url": "https://www.santaisabel.cl/bebida-ccola-1500-2089641/p",
+     "sku": null
+    },
+    "costo_comparable": 1590,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1.5 L",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Bebida Coca-Cola Zero 1.5 L",
+      "marca": "Coca-Cola",
+      "precio": 2250,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 1500,
+      "url": "https://www.santaisabel.cl/bebida-cocacola-zero-15-l-botella-desechable/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Bebida Pepsi Desechable 1.5 L",
+     "marca": "PEPSI",
+     "precio": 1990,
+     "precio_normal": null,
+     "cantidad": 1.5,
+     "unidad": "L",
+     "precio_por_unidad": 1327,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110615504/bebida-pepsi-1500-ml-desech",
+     "sku": "110615505"
+    },
+    "costo_comparable": 1990,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1.5 L",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Bebida Pepsi Zero Azúcar Desechable 1.5 L",
+      "marca": "PEPSI",
+      "precio": 1990,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 1327,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110619952/bebida-pepsi-zero-pet-1500-ml",
+      "sku": "110619953"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Bebida Bilz Desechable 1.5 L",
+      "marca": "BILZ",
+      "precio": 2050,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 1367,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110616970/bebida-bilz-1500-ml-desech",
+      "sku": "110616972"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Bebida Fanta Desechable 1.5 L",
+      "marca": "FANTA",
+      "precio": 2250,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 1500,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/140604305/gaseosa-fanta-original-fanta-1-5-lt",
+      "sku": "140604306"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Bebida Piña Botella 2.5 L Kem",
+     "marca": "Kem",
+     "precio": 2000,
+     "precio_normal": null,
+     "cantidad": 25.0,
+     "unidad": "L",
+     "precio_por_unidad": 80,
+     "url": "https://www.acuenta.cl/p/bebida-pina-botella-25-l-kem-643049",
+     "sku": "643049"
+    },
+    "costo_comparable": 120,
+    "confianza": "media",
+    "motivo": "coinciden 100 % de las palabras; tamaño distinto a 1.5 L",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Bebida Frutal Botella 2.5 L Bilz",
+      "marca": "Bilz",
+      "precio": 2000,
+      "precio_normal": null,
+      "cantidad": 25.0,
+      "unidad": "L",
+      "precio_por_unidad": 80,
+      "url": "https://www.acuenta.cl/p/bebida-frutal-botella-25-l-bilz-643045",
+      "sku": "643045"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Bebida Original Botella Retornable 3 L Coca-Cola",
+      "marca": "CocaCola",
+      "precio": 2050,
+      "precio_normal": null,
+      "cantidad": 3.0,
+      "unidad": "L",
+      "precio_por_unidad": 683,
+      "url": "https://www.acuenta.cl/p/bebida-original-botella-retornable-3-l-coca-cola-432282",
+      "sku": "432282"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Bebida Original Botella 3 L Pepsi",
+      "marca": "Pepsi",
+      "precio": 2650,
+      "precio_normal": null,
+      "cantidad": 3.0,
+      "unidad": "L",
+      "precio_por_unidad": 883,
+      "url": "https://www.acuenta.cl/p/bebida-original-botella-3-l-pepsi-3943",
+      "sku": "3943"
+     }
+    ]
+   }
+  },
+  "cantidad": 2
+ },
+ {
+  "linea": "jugo naranja 1.5 L",
+  "tamano_referencia": {
+   "cantidad": 1.5,
+   "unidad": "L"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Néctar del Valle Naranja 0% Azúcar Añadida 1.5 L",
+     "marca": "Del Valle",
+     "precio": 1850,
+     "precio_normal": null,
+     "cantidad": 1.5,
+     "unidad": "L",
+     "precio_por_unidad": 1233,
+     "url": "https://www.jumbo.cl/nectar-andina-15-l-light-naranja-botella-desechable-2/p",
+     "sku": null
+    },
+    "costo_comparable": 1850,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1.5 L",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Néctar Watt's Naranja Sin Azúcar Añadida 1.5 L",
+      "marca": "Watt's",
+      "precio": 1990,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 1327,
+      "url": "https://www.jumbo.cl/nectar-naranja-sin-azucar-anadida-15-l/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Néctar Watt's Naranja 1.5 L",
+      "marca": "Watt's",
+      "precio": 1990,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 1327,
+      "url": "https://www.jumbo.cl/nectar-watts-15-l-naranja-botella-boca-ancha-desechable/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Néctar Watt's Naranja-Plátano 1.5 L",
+      "marca": "Watt's",
+      "precio": 1990,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 1327,
+      "url": "https://www.jumbo.cl/nectar-watts-15-l-naranja-platano-botella-boca-ancha-desechable/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Néctar del Valle Naranja 0% Azúcar Añadida 1.5 L",
+     "marca": "Del Valle",
+     "precio": 1790,
+     "precio_normal": null,
+     "cantidad": 1.5,
+     "unidad": "L",
+     "precio_por_unidad": 1193,
+     "url": "https://www.santaisabel.cl/nectar-andina-15-l-light-naranja-botella-desechable-2/p",
+     "sku": null
+    },
+    "costo_comparable": 1790,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1.5 L",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Néctar Watt's Naranja Sin Azúcar Añadida 1.5 L",
+      "marca": "Watt's",
+      "precio": 1980,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 1320,
+      "url": "https://www.santaisabel.cl/nectar-naranja-0-azucar-anadida-15-l/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Néctar Watt's Naranja 1.5 L",
+      "marca": "Watt's",
+      "precio": 1980,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 1320,
+      "url": "https://www.santaisabel.cl/nectar-watts-15-l-naranja-botella-boca-ancha-desechable/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Néctar Watt's Naranja-Plátano 1.5 L",
+      "marca": "Watt's",
+      "precio": 1980,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 1320,
+      "url": "https://www.santaisabel.cl/nectar-watts-15-l-naranja-platano-botella-boca-ancha-desechable/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Néctar de Naranja Andina 1.5 L",
+     "marca": "DEL VALLE",
+     "precio": 1750,
+     "precio_normal": null,
+     "cantidad": 1.5,
+     "unidad": "L",
+     "precio_por_unidad": 1167,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/110614858/nectar-andina-naranja-1-5-pet",
+     "sku": "110614861"
+    },
+    "costo_comparable": 1750,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1.5 L",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Néctar de Naranja Light Del Valle 1.5 L",
+      "marca": "DEL VALLE",
+      "precio": 1750,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 1167,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110612980/nectar-andina-naranja-light-1-5-pet",
+      "sku": "110612982"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Néctar de Naranja Watts 1.5 L",
+      "marca": "WATTS",
+      "precio": 1950,
+      "precio_normal": null,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 1300,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110615095/nectar-naranja-1-5-lts-des",
+      "sku": "110615098"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Jugo de Naranja Citric 1.5 L",
+      "marca": "CITRIC",
+      "precio": 5490,
+      "precio_normal": 6150,
+      "cantidad": 1.5,
+      "unidad": "L",
+      "precio_por_unidad": 3660,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/143601128/jugo-natural-naranja-citric-1500-lt",
+      "sku": "143601131"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Jugo de Naranja 1,3 L Lider",
+     "marca": "Lider",
+     "precio": 4690,
+     "precio_normal": null,
+     "cantidad": 1.3,
+     "unidad": "L",
+     "precio_por_unidad": 3608,
+     "url": "https://www.acuenta.cl/p/jugo-de-naranja-13-l-lider-4768638",
+     "sku": "4768638"
+    },
+    "costo_comparable": 5412,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1.5 L",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "toalla de papel",
+  "tamano_referencia": {
+   "cantidad": 2.0,
+   "unidad": "un"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Toalla de Papel Nova Ultra Doble Hoja 26 m 2 un.",
+     "marca": "Nova",
+     "precio": 2390,
+     "precio_normal": null,
+     "cantidad": 2.0,
+     "unidad": "un",
+     "precio_por_unidad": 1195,
+     "url": "https://www.jumbo.cl/toalla-papel-nova-ultra-dh-26mt-2un-1939056/p",
+     "sku": null
+    },
+    "costo_comparable": 2390,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 2 un",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Toalla de Papel Elite Deco 20 m 2 un.",
+      "marca": "Elite",
+      "precio": 3790,
+      "precio_normal": null,
+      "cantidad": 2.0,
+      "unidad": "un",
+      "precio_por_unidad": 1895,
+      "url": "https://www.jumbo.cl/toalla-elite-deco-maxi-rollo-20mt-2un-1895065/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Toalla de Papel Favorita Estilo 24 m 2 un.",
+     "marca": "Favorita",
+     "precio": 2150,
+     "precio_normal": null,
+     "cantidad": 2.0,
+     "unidad": "un",
+     "precio_por_unidad": 1075,
+     "url": "https://www.santaisabel.cl/toalla-favorita-estilo-24mt-2un-2025110/p",
+     "sku": null
+    },
+    "costo_comparable": 2150,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 2 un",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Toalla de Papel Nova Ultra Doble Hoja 26 m 2 un.",
+      "marca": "Nova",
+      "precio": 2690,
+      "precio_normal": null,
+      "cantidad": 2.0,
+      "unidad": "un",
+      "precio_por_unidad": 1345,
+      "url": "https://www.santaisabel.cl/toalla-papel-nova-ultra-dh-26mt-2un-1939056/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Toalla de Papel Doble Hoja 26 metros Xplend 2 un",
+     "marca": "XPLEND",
+     "precio": 2000,
+     "precio_normal": 2590,
+     "cantidad": 2.0,
+     "unidad": "un",
+     "precio_por_unidad": 1000,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/151075126/toalla-de-papel-dh-26-m-xplend-2-un",
+     "sku": "151075128"
+    },
+    "costo_comparable": 2000,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 2 un",
+    "alternativas": []
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Toalla de Papel Nova 14m 2 Un Nova",
+     "marca": "Nova",
+     "precio": 1000,
+     "precio_normal": null,
+     "cantidad": 2.0,
+     "unidad": "un",
+     "precio_por_unidad": 500,
+     "url": "https://www.acuenta.cl/p/toalla-de-papel-nova-14m-2-un-nova-891014",
+     "sku": "891014"
+    },
+    "costo_comparable": 1000,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 2 un",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Toalla de Papel Super Mega Doble Hoja 26 m 2 Un Lider",
+      "marca": "Lider",
+      "precio": 2550,
+      "precio_normal": null,
+      "cantidad": 2.0,
+      "unidad": "un",
+      "precio_por_unidad": 1275,
+      "url": "https://www.acuenta.cl/p/toalla-de-papel-super-mega-doble-hoja-26-m-2-un-lider-889607",
+      "sku": "889607"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Toalla de Papel Ultra Megarollo Doble Hoja 26 m 2 Un Nova",
+      "marca": "Nova",
+      "precio": 2890,
+      "precio_normal": null,
+      "cantidad": 2.0,
+      "unidad": "un",
+      "precio_por_unidad": 1445,
+      "url": "https://www.acuenta.cl/p/toalla-de-papel-ultra-megarollo-doble-hoja-26-m-2-un-nova-309257",
+      "sku": "309257"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Toalla de Papel Ultra Absorbente Triple Hoja 20 m 2 Un Elite",
+      "marca": "Elite",
+      "precio": 2950,
+      "precio_normal": null,
+      "cantidad": 2.0,
+      "unidad": "un",
+      "precio_por_unidad": 1475,
+      "url": "https://www.acuenta.cl/p/toalla-de-papel-ultra-absorbente-triple-hoja-20-m-2-un-elite-309243",
+      "sku": "309243"
+     }
+    ]
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "leche entera 1 L",
+  "tamano_referencia": {
+   "cantidad": 1.0,
+   "unidad": "L"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Leche Colun Entera 1 L",
+     "marca": "Colun",
+     "precio": 990,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "L",
+     "precio_por_unidad": 990,
+     "url": "https://www.jumbo.cl/leche-entera-colun-caja-1-l-natural/p",
+     "sku": null
+    },
+    "costo_comparable": 990,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 L",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Leche Surlat Entera 1 L",
+      "marca": "Surlat",
+      "precio": 990,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 990,
+      "url": "https://www.jumbo.cl/leche-entera-surlat-b-a-1l-1991554/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Leche Cuisine & Co Entera 1 L",
+      "marca": "Cuisine & Co",
+      "precio": 1000,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 1000,
+      "url": "https://www.jumbo.cl/leche-entera-1-l-cuisine-and-co-1858321/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Leche Loncoleche Entera 1 L",
+      "marca": "Loncoleche",
+      "precio": 1100,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 1100,
+      "url": "https://www.jumbo.cl/leche-entera-loncoleche-1-l/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Leche Cuisine & Co Entera 1 L",
+     "marca": "Cuisine & Co",
+     "precio": 990,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "L",
+     "precio_por_unidad": 990,
+     "url": "https://www.santaisabel.cl/leche-entera-1-l-cuisine-and-co-1858321/p",
+     "sku": null
+    },
+    "costo_comparable": 990,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 L",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Leche Loncoleche Entera 1 L",
+      "marca": "Loncoleche",
+      "precio": 990,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 990,
+      "url": "https://www.santaisabel.cl/leche-entera-loncoleche-1-l-1820071/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Leche Surlat Entera 1 L",
+      "marca": "Surlat",
+      "precio": 1020,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 1020,
+      "url": "https://www.santaisabel.cl/leche-entera-surlat-b-a-1l-1991554/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Leche Colun Entera 1 L",
+      "marca": "Colun",
+      "precio": 1080,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 1080,
+      "url": "https://www.santaisabel.cl/leche-entera-colun-caja-1-l-natural/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Leche Entera Natural Soprole 1 lt",
+     "marca": "SOPROLE",
+     "precio": 1090,
+     "precio_normal": 1350,
+     "cantidad": 1.0,
+     "unidad": "L",
+     "precio_por_unidad": 1090,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/112737942/leche-entera-uht-c-tapa-soprole-1-lt",
+     "sku": "112737943"
+    },
+    "costo_comparable": 1090,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 L",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Leche Entera Natural Soprole 1 lt",
+      "marca": "SOPROLE",
+      "precio": 1090,
+      "precio_normal": 1350,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 1090,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/112737942/leche-entera-uht-c-tapa-soprole-1-lt",
+      "sku": "112737943"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Leche Entera Natural Surlat 1 lt",
+      "marca": "SURLAT",
+      "precio": 1230,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 1230,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/128070724/leche-entera-uht-surlat-1-lt",
+      "sku": "128070725"
+     },
+     {
+      "tienda": "tottus",
+      "nombre": "Leche Entera Natural Cremosa Soprole 1 lt",
+      "marca": "SOPROLE",
+      "precio": 1610,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 1610,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110609523/leche-blanca-4.5mg-soprole-1-lt",
+      "sku": "110609524"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Leche Natural Entera Caja 1 L Lider",
+     "marca": "Lider",
+     "precio": 1000,
+     "precio_normal": null,
+     "cantidad": 1.0,
+     "unidad": "L",
+     "precio_por_unidad": 1000,
+     "url": "https://www.acuenta.cl/p/leche-natural-entera-caja-1-l-lider-3091",
+     "sku": "3091"
+    },
+    "costo_comparable": 1000,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 1 L",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Leche Entera Sin Lactosa 1 L Surlat",
+      "marca": "Surlat",
+      "precio": 1000,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 1000,
+      "url": "https://www.acuenta.cl/p/leche-entera-sin-lactosa-1-l-surlat-4672392",
+      "sku": "4672392"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Leche Natural Entera Lonco Leche 1 L Loncoleche",
+      "marca": "Loncoleche",
+      "precio": 1050,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 1050,
+      "url": "https://www.acuenta.cl/p/leche-natural-entera-lonco-leche-1-l-loncoleche-1002314",
+      "sku": "1002314"
+     },
+     {
+      "tienda": "acuenta",
+      "nombre": "Leche Entera Natural Caja 1 l 1 L Colun",
+      "marca": "Colun",
+      "precio": 1090,
+      "precio_normal": null,
+      "cantidad": 1.0,
+      "unidad": "L",
+      "precio_por_unidad": 1090,
+      "url": "https://www.acuenta.cl/p/leche-entera-natural-caja-1-l-1-l-colun-5101",
+      "sku": "5101"
+     }
+    ]
+   }
+  },
+  "cantidad": 6
+ },
+ {
+  "linea": "detergente",
+  "tamano_referencia": {
+   "cantidad": 2.9,
+   "unidad": "L"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Detergente Líquido Home Care Floral 3 L",
+     "marca": "Home Care",
+     "precio": 4792,
+     "precio_normal": null,
+     "cantidad": 3.0,
+     "unidad": "L",
+     "precio_por_unidad": 1597,
+     "url": "https://www.jumbo.cl/detergente-liquido-floral-3-lt-hc-2039023/p",
+     "sku": null
+    },
+    "costo_comparable": 4632,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 2.9 L",
+    "alternativas": [
+     {
+      "tienda": "jumbo",
+      "nombre": "Detergente Líquido Omo Ultra Power Recarga 3 L",
+      "marca": "OMO",
+      "precio": 8790,
+      "precio_normal": null,
+      "cantidad": 3.0,
+      "unidad": "L",
+      "precio_por_unidad": 2930,
+      "url": "https://www.jumbo.cl/detergente-liquido-omo-matic-multiaccion-3-l/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Detergente Líquido Drive Expert Concentrado Botella 2.8 L",
+      "marca": "Drive",
+      "precio": 8994,
+      "precio_normal": null,
+      "cantidad": 2.8,
+      "unidad": "L",
+      "precio_por_unidad": 3212,
+      "url": "https://www.jumbo.cl/detergente-drive-2037147/p",
+      "sku": null
+     },
+     {
+      "tienda": "jumbo",
+      "nombre": "Detergente Líquido Virutex Sensitive Hipoalergénico Doypack 3 L",
+      "marca": "Virutex",
+      "precio": 9900,
+      "precio_normal": null,
+      "cantidad": 3.0,
+      "unidad": "L",
+      "precio_por_unidad": 3300,
+      "url": "https://www.jumbo.cl/detergente-liq-doy-2092892/p",
+      "sku": null
+     }
+    ]
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Detergente Líquido Home Care Floral 3 L",
+     "marca": "Home Care",
+     "precio": 4784,
+     "precio_normal": null,
+     "cantidad": 3.0,
+     "unidad": "L",
+     "precio_por_unidad": 1595,
+     "url": "https://www.santaisabel.cl/detergente-liquido-floral-3-lt-hc-2039023/p",
+     "sku": null
+    },
+    "costo_comparable": 4625,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 2.9 L",
+    "alternativas": [
+     {
+      "tienda": "santaisabel",
+      "nombre": "Detergente Líquido Omo Ultra Power Recarga 3 L",
+      "marca": "OMO",
+      "precio": 8490,
+      "precio_normal": null,
+      "cantidad": 3.0,
+      "unidad": "L",
+      "precio_por_unidad": 2830,
+      "url": "https://www.santaisabel.cl/detergente-liquido-omo-matic-multiaccion-3-l/p",
+      "sku": null
+     },
+     {
+      "tienda": "santaisabel",
+      "nombre": "Detergente Líquido Virutex Sensitive Hipoalergénico Doypack 3 L",
+      "marca": "Virutex",
+      "precio": 9900,
+      "precio_normal": null,
+      "cantidad": 3.0,
+      "unidad": "L",
+      "precio_por_unidad": 3300,
+      "url": "https://www.santaisabel.cl/detergente-liq-doy-2092892/p",
+      "sku": null
+     }
+    ]
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Detergente Líquido Biodegradable Antibac 3 lt",
+     "marca": "ANTIBAC",
+     "precio": 4290,
+     "precio_normal": 4950,
+     "cantidad": 3.0,
+     "unidad": "L",
+     "precio_por_unidad": 1430,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/142100002/detergente-liq-biodegradable-antibac-3lt",
+     "sku": "142100005"
+    },
+    "costo_comparable": 4147,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 2.9 L",
+    "alternativas": [
+     {
+      "tienda": "tottus",
+      "nombre": "Detergente Líquido Ultra Power Recarga Omo 3 lt",
+      "marca": "OMO",
+      "precio": 6795,
+      "precio_normal": 13590,
+      "cantidad": 3.0,
+      "unidad": "L",
+      "precio_por_unidad": 2265,
+      "url": "https://www.tottus.cl/tottus-cl/articulo/110612181/detergente-liq-recarga-3-l-omo",
+      "sku": "110612182"
+     }
+    ]
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Detergente Líquido Forte Doypack 3 l Fuzol",
+     "marca": "Fuzol",
+     "precio": 5390,
+     "precio_normal": null,
+     "cantidad": 3.0,
+     "unidad": "L",
+     "precio_por_unidad": 1797,
+     "url": "https://www.acuenta.cl/p/detergente-liquido-forte-doypack-3-l-fuzol-490318",
+     "sku": "490318"
+    },
+    "costo_comparable": 5210,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 2.9 L",
+    "alternativas": [
+     {
+      "tienda": "acuenta",
+      "nombre": "Detergente Líquido Hipoalergénico Bebé Doypack 3 l Popeye",
+      "marca": "Popeye",
+      "precio": 14990,
+      "precio_normal": null,
+      "cantidad": 3.0,
+      "unidad": "L",
+      "precio_por_unidad": 4997,
+      "url": "https://www.acuenta.cl/p/detergente-liquido-hipoalergenico-bebe-doypack-3-l-popeye-272824",
+      "sku": "272824"
+     }
+    ]
+   }
+  },
+  "cantidad": 1
+ },
+ {
+  "linea": "papel higienico",
+  "tamano_referencia": {
+   "cantidad": 12.0,
+   "unidad": "un"
+  },
+  "tiendas": {
+   "jumbo": {
+    "elegido": {
+     "tienda": "jumbo",
+     "nombre": "Papel Higiénico Elite Soft & Strong Triple Hoja 40 m 12 un.",
+     "marca": "Elite",
+     "precio": 9890,
+     "precio_normal": null,
+     "cantidad": 12.0,
+     "unidad": "un",
+     "precio_por_unidad": 824,
+     "url": "https://www.jumbo.cl/ph-elite-soft-and-strong-th-40x12-1951027/p",
+     "sku": null
+    },
+    "costo_comparable": 9890,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 12 un",
+    "alternativas": []
+   },
+   "santaisabel": {
+    "elegido": {
+     "tienda": "santaisabel",
+     "nombre": "Papel Higiénico Confort Rendiplus Doble Hoja 27 m 12 un.",
+     "marca": "Confort",
+     "precio": 5890,
+     "precio_normal": null,
+     "cantidad": 12.0,
+     "unidad": "un",
+     "precio_por_unidad": 491,
+     "url": "https://www.santaisabel.cl/confort-dh-rendiplus-12-un-1976167/p",
+     "sku": null
+    },
+    "costo_comparable": 5890,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 12 un",
+    "alternativas": []
+   },
+   "tottus": {
+    "elegido": {
+     "tienda": "tottus",
+     "nombre": "Papel Higiénico Familiar 25 mts Soft 12 un",
+     "marca": "TOTTUS",
+     "precio": 4990,
+     "precio_normal": null,
+     "cantidad": 12.0,
+     "unidad": "un",
+     "precio_por_unidad": 416,
+     "url": "https://www.tottus.cl/tottus-cl/articulo/153119335/papel-higienico-25-m-dh-fam-soft-12-un",
+     "sku": "153119337"
+    },
+    "costo_comparable": 4990,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 12 un",
+    "alternativas": []
+   },
+   "acuenta": {
+    "elegido": {
+     "tienda": "acuenta",
+     "nombre": "Papel Higiénico Doble Hoja 50 m 12 Un Lider",
+     "marca": "Lider",
+     "precio": 8990,
+     "precio_normal": null,
+     "cantidad": 12.0,
+     "unidad": "un",
+     "precio_por_unidad": 749,
+     "url": "https://www.acuenta.cl/p/papel-higienico-doble-hoja-50-m-12-un-lider-1020215",
+     "sku": "1020215"
+    },
+    "costo_comparable": 8990,
+    "confianza": "alta",
+    "motivo": "coinciden 100 % de las palabras; tamaño similar a 12 un",
+    "alternativas": []
+   }
+  },
+  "cantidad": 1
+ }
+]

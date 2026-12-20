@@ -1,0 +1,19 @@
+{
+  "nombre": "Canasta Justa",
+  "version": "1.0.0",
+  "pitch": "Escribes tu lista del supermercado como hablas y la app te dice dónde sale más barata en Santiago, si conviene despacho o retiro, y cuánto ahorras, con cada precio citado.",
+  "publico": "Familias y personas en la Región Metropolitana que hacen la compra mensual en línea o en tienda",
+  "problema": "Comparar precios entre supermercados a mano toma horas, y el despacho cambia cuál es realmente la opción más barata.",
+  "pantallas": ["Mi lista (texto libre o lo de siempre)", "Resultado (mejor tienda, mejor combinación, despacho vs retiro)", "Detalle por producto con fuente", "Ajustes (comuna, dirección, marcas fijas, Jumbo Prime)", "Métricas (admin)"],
+  "tiendas": ["Jumbo", "Santa Isabel", "Tottus", "aCuenta"],
+  "fuentes_rag": ["Condiciones públicas de despacho y retiro de cada tienda", "Locales por comuna", "Fichas y sinónimos de productos habituales"],
+  "agente": {"patron": "planner-executor con tool calling", "herramientas": ["buscar_producto", "estimar_entrega", "optimizar_canasta", "buscar_local_cercano"]},
+  "stack": {"backend": "FastAPI en Render", "web": "Next.js en Vercel", "movil": "Expo (React Native)", "datos": "Supabase (Postgres + pgvector)", "modelo": "por definir tras el benchmark de la Sesión 1"},
+  "marca": {"tono": "cercano, tuteo, sin emojis, español de Chile", "paleta": "por definir en Canva", "tipografia": "por definir en Canva"},
+  "riesgos": [
+    "Las tiendas pueden bloquear la lectura automática o cambiar su página: la app lo informa y sigue con las demás, sin saltar bloqueos",
+    "Precios y despacho cambian: se muestra la fecha de lectura y se marca lo estimado",
+    "El modelo podría inventar precios: solo puede usar los que devuelven las herramientas",
+    "Datos personales: la dirección del usuario queda en su dispositivo y nunca en el repositorio"
+  ]
+}

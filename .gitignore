@@ -1,0 +1,24 @@
+# Ubicación personal: no subir al repositorio
+config/ubicacion.local.json
+.env
+__pycache__/
+.cache/
+*.sqlite
+
+# Entorno de Python
+.venv/
+.pytest_cache/
+
+# Secretos: nunca al repositorio (la pauta descuenta 10 puntos)
+.env.*
+!.env.example
+*.key
+*.pem
+*credenciales*
+*API*.txt
+service-account*.json
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
