@@ -11,7 +11,10 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["pytest>=8"]
+dev = [
+    "pytest>=8",
+    "ruff>=0.17.8",
+]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
@@ -19,3 +22,11 @@ testpaths = ["tests"]
 
 [tool.uv]
 package = false
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+# Errores reales (F), estilo básico (E, W) y orden de imports (I)
+select = ["E", "F", "W", "I"]

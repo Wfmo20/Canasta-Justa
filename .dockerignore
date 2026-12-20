@@ -1,0 +1,22 @@
+# Nada de secretos ni datos personales dentro de la imagen
+.env
+.env.*
+*.key
+*.pem
+*API*.txt
+config/ubicacion.local.json
+
+# Lo que no hace falta para correr el backend
+.git
+.github
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/node_modules
+backend/tests
+frontend
+mobile
+docs
+eval
+*.zip
