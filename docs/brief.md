@@ -12,8 +12,8 @@ el precio del mismo producto varía bastante de una tienda a otra.
 
 **Evidencia (catálogo leído el 20-12-2026, 40 productos de una compra real):**
 - El mismo aceite Chef 1 L cuesta $2.990 en Tottus, $3.090 en Jumbo, $3.150 en aCuenta y $3.190 en Santa Isabel.
-- Para 31 productos encontrados en las 4 tiendas, la diferencia entre la más barata (aCuenta, $78.443) y
-  la más cara (Jumbo, $89.281) es de **$10.838 por compra, 12 %**, antes de despacho.
+- Para 30 productos encontrados en las 4 tiendas, la diferencia entre la más barata (aCuenta, $76.193) y
+  la más cara (Jumbo, $88.593) es de **$12.400 por compra, 14 %**, antes de despacho.
 - Hacer esta comparación a mano toma más de una hora (40 productos × 4 tiendas = 160 búsquedas).
 
 ## 2. Usuario

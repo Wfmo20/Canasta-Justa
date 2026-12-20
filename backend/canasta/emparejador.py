@@ -82,6 +82,9 @@ def parecido(linea: dict, candidato: dict) -> float:
     return sum(p in cand for p in pal) / len(pal)
 
 
+RANGO_TAMANO = (0.5, 2.0)  # proporción aceptable entre el envase y el tamaño pedido
+
+
 def _tamano_cerca(candidato, tamano, unidad):
     if not tamano or candidato.get("unidad") != unidad or not candidato.get("cantidad"):
         return False
@@ -127,6 +130,16 @@ def tamano_referencia(linea, candidatos_por_tienda):
 def elegir(linea: dict, candidatos: list[dict], tamano=None, unidad=None) -> dict:
     """Elige un candidato de una tienda. Devuelve el elegido (o None) con el motivo y alternativas."""
     aptos, puntaje = _aptos(linea, candidatos)
+    if aptos and linea.get("tamano"):
+        # Si la persona escribió el tamaño, se descartan envases de otra unidad o de menos de la mitad / más del
+        # doble: "arroz 1 kg" no puede terminar en un postre de arroz con leche de 130 g.
+        # Los envases sin tamaño conocido solo se usan si no hay ninguno de tamaño compatible.
+        compatibles = [c for c in aptos if c.get("cantidad") and c.get("unidad") == unidad
+                       and RANGO_TAMANO[0] <= c["cantidad"] / tamano <= RANGO_TAMANO[1]]
+        aptos = compatibles or [c for c in aptos if not c.get("cantidad")]
+        if not aptos:
+            return {"elegido": None, "confianza": "no encontrado", "alternativas": [],
+                    "motivo": f"hay productos parecidos, pero ninguno de un tamaño cercano a {tamano:g} {unidad}"}
     if not aptos:
         return {"elegido": None, "confianza": "no encontrado", "motivo": "ningún resultado se parece a lo pedido",
                 "alternativas": []}

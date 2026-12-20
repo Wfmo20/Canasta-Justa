@@ -3,6 +3,14 @@
 Versionado semántico por prompt: MAYOR cambia el esquema de salida, MENOR cambia reglas o ejemplos,
 PARCHE corrige redacción.
 
+## 2026-12-20 · agente
+- `01_sistema` 1.1.0 → 1.2.0: nueva herramienta `ver_lista_habitual`; la confirmación de
+  `guardar_lista_habitual` la hace la app con botones Confirmar/Cancelar (el modelo no puede guardar por su
+  cuenta); regla 8 contra instrucciones dentro de datos; `tienda: "ninguna"` para preguntas que no son cotizar.
+- `01_sistema`: la tienda recomendada es siempre la de `cotizar_lista` (no la recalcula el modelo).
+- `06_evaluacion` 1.0.0 → 1.1.0: el juez acepta la recomendación del cotizador y la regla de ±25 % de tamaño.
+  En la primera prueba rechazó un aceite de 900 ml pedido como 1 L y forzó una corrección equivocada.
+
 ## 2026-12-20 · base de conocimiento
 - Nuevo `07_conocimiento` v1.0.0: responde solo con los fragmentos recuperados del RAG, con citas
   (documento, sección, fuente y fecha) y `sabe: false` cuando no alcanza. Esquema `esquemas/respuesta_conocimiento.json`.

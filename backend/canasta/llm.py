@@ -28,22 +28,19 @@ class TopeAlcanzado(ErrorModelo):
 
 
 # Freno de gasto: la clave es de un tercero y la URL es pública, así que la app se pone su propio tope diario.
-# Este contador vive en memoria de cada instancia (Cloud Run tiene como máximo 2); el agente lo comparte en Redis.
-_gasto: dict[str, float] = {}
-
-
+# El contador vive en Redis (canasta.memoria) y lo comparten todas las instancias de Cloud Run.
 def tope_diario() -> float:
     return float(os.environ.get("TOPE_DIARIO_USD", "0.50"))
 
 
 def gasto_hoy() -> float:
-    return _gasto.get(time.strftime("%Y-%m-%d"), 0.0)
+    from canasta.memoria import memoria
+    return memoria().gasto_hoy()
 
 
 def registrar_gasto(usd: float) -> None:
-    hoy = time.strftime("%Y-%m-%d")
-    _gasto.clear() if hoy not in _gasto else None
-    _gasto[hoy] = _gasto.get(hoy, 0.0) + usd
+    from canasta.memoria import memoria
+    memoria().sumar_gasto(usd)
 
 
 def revisar_tope() -> None:
@@ -98,25 +95,27 @@ def costo_usd(modelo: str, uso: dict) -> float:
     return (entrada * p["entrada"] + cache * p["entrada_cache"] + salida * p["salida"]) / 1_000_000
 
 
-def llamar(modelo: str, sistema: str, usuario: str, esquema: dict, nombre_esquema: str,
-           temperatura: float | None = 0, max_tokens: int = 2000, timeout: float = 60) -> dict:
-    """Una llamada con salida estructurada. Devuelve datos, uso de tokens, latencia y costo."""
+def chat(modelo: str, mensajes: list[dict], esquema: dict | None = None, nombre_esquema: str = "Salida",
+         herramientas: list[dict] | None = None, temperatura: float | None = 0, max_tokens: int = 2000,
+         timeout: float = 60) -> dict:
+    """Una llamada a chat completions, con herramientas y/o salida estructurada. Registra el gasto."""
     clave = _clave()
     revisar_tope()
-    cuerpo = {
-        "model": modelo,
-        "messages": [{"role": "system", "content": sistema}, {"role": "user", "content": usuario}],
-        "response_format": {"type": "json_schema", "json_schema": {
-            "name": nombre_esquema, "strict": True, "schema": esquema_estricto(esquema)}},
-        "max_completion_tokens": max_tokens,
-    }
+    cuerpo = {"model": modelo, "messages": mensajes, "max_completion_tokens": max_tokens}
+    if esquema:
+        cuerpo["response_format"] = {"type": "json_schema", "json_schema": {
+            "name": nombre_esquema, "strict": True, "schema": esquema_estricto(esquema)}}
+    if herramientas:
+        cuerpo["tools"] = herramientas
+        # gpt-6-luna solo acepta herramientas en chat completions sin razonamiento extendido
+        cuerpo["reasoning_effort"] = "none"
     if temperatura is not None:
         cuerpo["temperature"] = temperatura
     inicio = time.perf_counter()
     r = httpx.post(URL, json=cuerpo, headers={"Authorization": f"Bearer {clave}"}, timeout=timeout)
     if r.status_code == 400 and temperatura is not None and "temperature" in r.text:
         # Algunos modelos de razonamiento solo aceptan la temperatura por defecto
-        return llamar(modelo, sistema, usuario, esquema, nombre_esquema, None, max_tokens, timeout)
+        return chat(modelo, mensajes, esquema, nombre_esquema, herramientas, None, max_tokens, timeout)
     latencia = time.perf_counter() - inicio
     if r.status_code != 200:
         raise ErrorModelo(f"{modelo}: HTTP {r.status_code} {r.text[:300]}")
@@ -125,16 +124,19 @@ def llamar(modelo: str, sistema: str, usuario: str, esquema: dict, nombre_esquem
     if mensaje.get("refusal"):
         raise ErrorModelo(f"{modelo} se negó: {mensaje['refusal']}")
     uso = respuesta.get("usage", {})
-    registrar_gasto(costo_usd(modelo, uso))
-    return {
-        "datos": json.loads(mensaje["content"]),
-        "modelo": modelo,
-        "latencia_s": round(latencia, 3),
-        "tokens_entrada": uso.get("prompt_tokens", 0),
-        "tokens_salida": uso.get("completion_tokens", 0),
-        "costo_usd": costo_usd(modelo, uso),
-        "temperatura_usada": temperatura,
-    }
+    costo = costo_usd(modelo, uso)
+    registrar_gasto(costo)
+    return {"mensaje": mensaje, "modelo": modelo, "latencia_s": round(latencia, 3),
+            "tokens_entrada": uso.get("prompt_tokens", 0), "tokens_salida": uso.get("completion_tokens", 0),
+            "costo_usd": costo, "temperatura_usada": temperatura}
+
+
+def llamar(modelo: str, sistema: str, usuario: str, esquema: dict, nombre_esquema: str,
+           temperatura: float | None = 0, max_tokens: int = 2000, timeout: float = 60) -> dict:
+    """Una llamada con salida estructurada. Devuelve datos, uso de tokens, latencia y costo."""
+    r = chat(modelo, [{"role": "system", "content": sistema}, {"role": "user", "content": usuario}],
+             esquema, nombre_esquema, None, temperatura, max_tokens, timeout)
+    return {"datos": json.loads(r.pop("mensaje")["content"]), **r}
 
 
 def embeddings(textos: list[str], modelo: str = "text-embedding-3-small", dimensiones: int = 512) -> dict:

@@ -52,9 +52,9 @@ Precios leídos el 2026-12-20 en las páginas públicas de búsqueda de cada tie
 ## leche entera 200 ml (cantidad 2)
 - Jumbo: Leche Soprole Entera Natural 200 ml (200 ml) a $630, $3.150 por L. https://www.jumbo.cl/leche-entera-soprole-200-ml/p
 - Santa Isabel: Leche Entera Loncoleche 200 ml (200 ml) a $610, $3.050 por L. https://www.santaisabel.cl/leche-entera-200ml-2076043/p
-- Tottus: Leche Entera Natural Soprole 1 lt (1 L) a $1.090, $1.090 por L. https://www.tottus.cl/tottus-cl/articulo/112737942/leche-entera-uht-c-tapa-soprole-1-lt
+- Tottus: Leche Entera Natural (tamaño no informado) a $1.000. https://www.tottus.cl/tottus-cl/articulo/113152870/leche-tottus-entera-1lt
 - aCuenta: Leche Entera Natural 200 ml Soprole (200 ml) a $570, $2.850 por L. https://www.acuenta.cl/p/leche-entera-natural-200-ml-soprole-4512350
-- Más barato por unidad de medida: Tottus.
+- Más barato por unidad de medida: aCuenta.
 
 ## arroz con leche (cantidad 2)
 - Jumbo: Postre Soprole Arroz con Leche 130 g (130 g) a $810, $6.231 por kg. https://www.jumbo.cl/arroz-con-leche-soprole-pote-130-g-2/p

@@ -4,11 +4,14 @@ import MiLista from './pantallas/MiLista.jsx'
 import Resultado from './pantallas/Resultado.jsx'
 import Detalle from './pantallas/Detalle.jsx'
 import Ajustes from './pantallas/Ajustes.jsx'
+import Asistente from './pantallas/Asistente.jsx'
+import { olvidarSesion } from './api.js'
 
 const PANTALLAS = [
   { id: 'lista', nombre: 'Mi lista' },
   { id: 'resultado', nombre: 'Resultado' },
   { id: 'detalle', nombre: 'Detalle' },
+  { id: 'asistente', nombre: 'Asistente' },
   { id: 'ajustes', nombre: 'Ajustes' },
 ]
 
@@ -110,9 +113,10 @@ export default function App() {
           <Detalle linea={seleccion != null ? cotizacion.lineas[seleccion] : null} lineas={cotizacion.lineas}
             onElegir={setSeleccion} onVolver={() => setPantalla('resultado')} />
         )}
+        {pantalla === 'asistente' && <Asistente />}
         {pantalla === 'ajustes' && (
           <Ajustes ajustes={ajustes} setAjustes={setAjustes} catalogo={cotizacion.catalogo}
-            onBorrar={() => { localStorage.clear(); setAjustes(AJUSTES_INICIALES); setLista({ texto: '' }) }} />
+            onBorrar={() => { olvidarSesion().catch(() => {}); localStorage.clear(); setAjustes(AJUSTES_INICIALES); setLista({ texto: '' }) }} />
         )}
       </main>
 

@@ -70,3 +70,29 @@ export function exportarCsv(lineas, tiendas) {
   a.click()
   URL.revokeObjectURL(url)
 }
+
+// Id de sesión del asistente: aleatorio, solo en este navegador (no identifica a la persona)
+export function idSesion() {
+  let id = localStorage.getItem('cj-sesion')
+  if (!id) {
+    id = crypto.randomUUID()
+    localStorage.setItem('cj-sesion', id)
+  }
+  return id
+}
+
+async function postJson(ruta, cuerpo) {
+  const r = await fetch(ruta, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(cuerpo) })
+  let datos = null
+  try {
+    datos = await r.json()
+  } catch {
+    /* sin cuerpo */
+  }
+  if (!r.ok) throw new Error(typeof datos?.detail === 'string' ? datos.detail : `El servidor respondió ${r.status}`)
+  return datos
+}
+
+export const hablarConAsistente = (mensaje) => postJson('/api/agente', { sesion: idSesion(), mensaje })
+export const confirmarGuardado = (confirmar) => postJson('/api/agente/confirmar', { sesion: idSesion(), confirmar })
+export const olvidarSesion = () => postJson('/api/agente/olvidar', { sesion: idSesion(), confirmar: true })
