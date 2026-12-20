@@ -29,10 +29,26 @@ jobs:
       - name: Pruebas (pytest)
         run: uv run pytest -q
 
-  docker:
-    name: Imagen Docker y /api/health
+  frontend:
+    name: Compilar web (frontend)
     runs-on: ubuntu-latest
-    needs: backend
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run build
+
+  docker:
+    name: Imagen Docker, web y /api/health
+    runs-on: ubuntu-latest
+    needs: [backend, frontend]
     steps:
       - uses: actions/checkout@v4
       - name: Construir imagen
@@ -41,8 +57,13 @@ jobs:
         run: |
           docker run -d --name canasta -p 8080:8080 canasta-justa
           for i in $(seq 1 30); do
-            if curl -fs http://localhost:8080/api/health; then echo; exit 0; fi
+            if curl -fs http://localhost:8080/api/health; then echo; break; fi
+            if [ "$i" = 30 ]; then docker logs canasta; exit 1; fi
             sleep 1
           done
-          docker logs canasta
-          exit 1
+      - name: Probar que la web y el manifiesto PWA se sirven
+        run: |
+          curl -fs http://localhost:8080/ | grep -q "Canasta Justa"
+          curl -fs http://localhost:8080/manifest.webmanifest | grep -q "standalone"
+          curl -fs -X POST http://localhost:8080/api/cotizar/stream -H "Content-Type: application/json" \
+            -d '{"lista":"aceite maravilla 1 L"}' | grep -q '"tipo": "fin"'

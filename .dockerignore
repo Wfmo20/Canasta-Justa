@@ -15,7 +15,7 @@ config/ubicacion.local.json
 **/.ruff_cache
 **/node_modules
 backend/tests
-frontend
+frontend/dist
 mobile
 docs
 eval
