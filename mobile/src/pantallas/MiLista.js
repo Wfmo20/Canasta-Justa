@@ -79,7 +79,8 @@ export default function MiLista({ texto, setTexto, onCotizar, cotizando }) {
 
       <TextInput accessibilityLabel="Lista de compras" multiline value={texto} onChangeText={setTexto}
         placeholder={'aceite maravilla 1 L\n6 leche entera 1 L\npapa malla 2 kg\nketchup'} placeholderTextColor={color.textoSuave}
-        style={{ minHeight: 200, backgroundColor: color.superficie, borderColor: color.borde, borderWidth: 1, borderRadius: radio,
+        scrollEnabled
+        style={{ minHeight: 200, maxHeight: 300, backgroundColor: color.superficie, borderColor: color.borde, borderWidth: 1, borderRadius: radio,
           padding: espacio[3], fontSize: 16, textAlignVertical: 'top', marginVertical: espacio[3], color: color.texto }} />
 
       {productos === 0 ? (
