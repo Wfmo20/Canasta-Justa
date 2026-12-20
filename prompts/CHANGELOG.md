@@ -3,6 +3,10 @@
 Versionado semántico por prompt: MAYOR cambia el esquema de salida, MENOR cambia reglas o ejemplos,
 PARCHE corrige redacción.
 
+## 2026-12-20 · base de conocimiento
+- Nuevo `07_conocimiento` v1.0.0: responde solo con los fragmentos recuperados del RAG, con citas
+  (documento, sección, fuente y fecha) y `sabe: false` cuando no alcanza. Esquema `esquemas/respuesta_conocimiento.json`.
+
 ## 2026-12-20 · modelo elegido
 - Encabezado `modelo` de los prompts: `gpt-6-luna`, elegido con la prueba comparativa
   (`eval/benchmark_modelos.json`, ver `docs/brief.md#modelo`). Sin cambios en reglas ni esquemas.

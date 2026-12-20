@@ -6,7 +6,8 @@ from pathlib import Path
 import pytest
 
 PROMPTS = Path(__file__).resolve().parents[2] / "prompts"
-TIPOS = ["01_sistema", "02_especificacion", "03_contenido", "04_interfaz", "05_codigo", "06_evaluacion"]
+TIPOS = ["01_sistema", "02_especificacion", "03_contenido", "04_interfaz", "05_codigo", "06_evaluacion",
+         "07_conocimiento"]
 
 
 def encabezado(archivo: Path) -> dict:

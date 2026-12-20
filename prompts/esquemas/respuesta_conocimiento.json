@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RespuestaConocimiento",
+  "description": "Respuesta del RAG con citas a los fragmentos recuperados (salida de 07_conocimiento).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "respuesta": {"type": "string", "maxLength": 500},
+    "sabe": {"type": "boolean", "description": "false si los fragmentos no alcanzan para responder"},
+    "citas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "documento": {"type": "string", "description": "Nombre del archivo en rag/documentos, sin .md"},
+          "seccion": {"type": "string"},
+          "fuente": {"type": "string"},
+          "fecha": {"type": "string"}
+        },
+        "required": ["documento", "seccion", "fuente", "fecha"]
+      }
+    }
+  },
+  "required": ["respuesta", "sabe", "citas"]
+}

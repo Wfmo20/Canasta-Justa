@@ -33,6 +33,10 @@ RUN uv sync --frozen --no-dev --no-install-project
 COPY backend/canasta ./canasta
 COPY config /app/config
 COPY data/catalogo /app/data/catalogo
+# Prompts versionados y base de conocimiento (fichas + índice de vectores)
+COPY prompts /app/prompts
+COPY rag/documentos /app/rag/documentos
+COPY rag/indice.json /app/rag/indice.json
 COPY --from=web /web/dist /app/frontend/dist
 
 # Usuario sin privilegios

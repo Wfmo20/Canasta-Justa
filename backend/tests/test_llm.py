@@ -26,3 +26,13 @@ def test_sin_clave_avisa(monkeypatch):
     monkeypatch.delenv("OPENAI_API_KEY", raising=False)
     with pytest.raises(ErrorModelo, match="OPENAI_API_KEY"):
         llamar("gpt-6-luna", "s", "u", {"type": "object"}, "x")
+
+
+def test_tope_diario_corta_las_llamadas(monkeypatch):
+    from canasta import llm
+    monkeypatch.setenv("OPENAI_API_KEY", "clave-de-prueba")
+    monkeypatch.setenv("TOPE_DIARIO_USD", "0.01")
+    monkeypatch.setattr(llm, "_gasto", {})
+    llm.registrar_gasto(0.02)
+    with pytest.raises(llm.TopeAlcanzado):
+        llamar("gpt-6-luna", "s", "u", {"type": "object"}, "x")

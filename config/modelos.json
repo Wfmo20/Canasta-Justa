@@ -6,6 +6,7 @@
     "gpt-6-luna":    {"entrada": 0.10, "entrada_cache": 0.01,  "salida": 0.50},
     "gpt-4o-mini":   {"entrada": 0.15, "entrada_cache": 0.075, "salida": 0.60},
     "gpt-5.4-nano":  {"entrada": 0.20, "entrada_cache": 0.02,  "salida": 1.25},
-    "gpt-6.1-terra": {"entrada": 1.00, "entrada_cache": 0.05,  "salida": 5.00}
+    "gpt-6.1-terra": {"entrada": 1.00, "entrada_cache": 0.05,  "salida": 5.00},
+    "text-embedding-3-small": {"entrada": 0.02, "entrada_cache": 0.02, "salida": 0}
   }
 }
