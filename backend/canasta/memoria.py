@@ -120,4 +120,12 @@ def memoria() -> Memoria:
     if not url:
         return Memoria()
     import redis
-    return Memoria(redis.Redis.from_url(url, decode_responses=True, socket_timeout=5))
+    return Memoria(redis.Redis.from_url(url_segura(url), decode_responses=True, socket_timeout=5))
+
+
+def url_segura(url: str) -> str:
+    """Upstash solo acepta conexiones cifradas: 'redis://...upstash.io' pasa a 'rediss://'."""
+    url = url.strip()
+    if url.startswith("redis://") and ".upstash.io" in url:
+        return "rediss://" + url[len("redis://"):]
+    return url
