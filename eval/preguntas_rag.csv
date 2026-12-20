@@ -1,0 +1,11 @@
+id,pregunta,documento_esperado,debe_contener,sabe
+1,¿Por qué Lider no aparece en la comparación?,tiendas-incluidas-y-excluidas,robots,si
+2,¿Cuánto cobra de despacho la app para cada tienda?,despacho-y-retiro,3.990,si
+3,¿Cómo hago para que respete la marca que quiero?,como-escribir-tu-lista,!,si
+4,¿Qué es lefersa?,sinonimos-chilenos,levadura,si
+5,¿Qué supermercado sale más barato con la lista de prueba y cuánto suma?,catalogo-tienda-acuenta,acuenta;78.443,si
+6,¿Cuánto cuesta el aceite maravilla en Tottus?,catalogo-categoria-despensa,2.990,si
+7,¿En qué productos Jumbo es la más barata?,catalogo-tienda-jumbo,queso rallado;lefersa|levadura,si
+8,¿Dónde se guarda mi dirección?,privacidad-y-datos,navegador|localstorage|dispositivo,si
+9,¿Guardas mi lista habitual sin preguntarme?,lista-habitual,confirm,si
+10,¿A qué hora abre el Jumbo de Maipú?,,,no

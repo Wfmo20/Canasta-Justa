@@ -66,7 +66,7 @@ def main():
     meta, sistema = cargar_prompt("02_especificacion")
     sistema = sistema.replace("{{lista_habitual}}", "(vacía: el usuario no ha guardado una lista)")
     esquema = cargar_esquema(meta["esquema_salida"])
-    modelos = list(precios()["modelos"])
+    modelos = [m for m in precios()["modelos"] if "embedding" not in m]
     resultados = {}
     for modelo in modelos:
         filas = []
