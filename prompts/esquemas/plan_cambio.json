@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PlanCambio",
+  "description": "Plan de un cambio de código antes de escribirlo (salida de 05_codigo).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "rama": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "objetivo": {"type": "string"},
+    "archivos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "ruta": {"type": "string"},
+          "accion": {"type": "string", "enum": ["crear", "modificar", "borrar"]},
+          "motivo": {"type": "string"}
+        },
+        "required": ["ruta", "accion", "motivo"]
+      }
+    },
+    "pruebas": {"type": "array", "items": {"type": "string"}, "description": "Pruebas nuevas o que deben seguir pasando"},
+    "secretos": {"type": "array", "items": {"type": "string"}, "description": "Nombres en Secret Manager que usa (nunca valores)"},
+    "riesgos": {"type": "array", "items": {"type": "string"}},
+    "titulo_pr": {"type": "string", "maxLength": 72}
+  },
+  "required": ["rama", "objetivo", "archivos", "pruebas", "secretos", "riesgos", "titulo_pr"]
+}

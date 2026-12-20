@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Recomendacion",
+  "description": "Recomendación final que se muestra al usuario (salida de 01_sistema y 03_contenido).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "tienda": {"type": "string", "enum": ["jumbo", "santaisabel", "tottus", "acuenta", "ninguna"]},
+    "modo_entrega": {"type": "string", "enum": ["despacho", "retiro", "sin_definir"]},
+    "total_estimado": {"type": ["integer", "null"], "description": "CLP, tomado de la herramienta, nunca calculado de memoria"},
+    "ahorro_vs_mas_cara": {"type": ["integer", "null"]},
+    "resumen": {"type": "string", "maxLength": 280, "description": "Máximo 3 líneas, tuteo, sin emojis"},
+    "citas": {
+      "type": "array",
+      "description": "De dónde sale cada cifra o dato mencionado en el resumen",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "dato": {"type": "string"},
+          "fuente": {"type": "string", "description": "URL del producto, documento de la base de conocimiento o 'catalogo_AAAA-MM-DD'"},
+          "fecha": {"type": "string"}
+        },
+        "required": ["dato", "fuente", "fecha"]
+      }
+    },
+    "advertencias": {"type": "array", "items": {"type": "string"}, "description": "Despacho estimado, productos no encontrados, tiendas no disponibles"}
+  },
+  "required": ["tienda", "modo_entrega", "total_estimado", "ahorro_vs_mas_cara", "resumen", "citas", "advertencias"]
+}

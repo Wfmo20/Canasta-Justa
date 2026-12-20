@@ -1,6 +1,23 @@
 # CHANGELOG de prompts
 
-## 1.0.0 (20-12-2026)
+Versionado semántico por prompt: MAYOR cambia el esquema de salida, MENOR cambia reglas o ejemplos,
+PARCHE corrige redacción.
+
+## 2026-12-20 · librería completa (6 prompts + 5 esquemas)
+- Renombrados a los 6 tipos de la pauta: `01_sistema`, `02_especificacion`, `03_contenido`, `04_interfaz`,
+  `05_codigo`, `06_evaluacion`.
+- Esquemas JSON separados en `esquemas/` para que el backend los use directamente (salida estructurada).
+- `sistema` 1.0.0 → **1.1.0**: herramientas reales del agente (`cotizar_lista`, `buscar_producto`,
+  `consultar_conocimiento`, `guardar_lista_habitual` con confirmación), regla de citas y "no lo sé".
+- `especificacion` (antes `parser_lista`) 1.0.0 → **1.1.0**: separa cantidad de tamaño, agrega `linea_busqueda`
+  y `no_entendido`, sinónimos chilenos y límite de 3 productos para "algo para X".
+- `contenido` (antes `recomendacion`) 1.0.0 → **1.1.0**: el esquema pasa a `recomendacion.json` con `citas`;
+  se suma la parte B para redactar fichas del RAG.
+- `interfaz` **1.0.0**: nuevo. Especificación de pantallas con los 4 estados y accesibilidad.
+- `codigo` **1.0.0**: nuevo. Reglas para el agente de programación (rama + PR, secretos, pruebas).
+- `evaluacion` **1.0.0**: nuevo. El modelo como juez, con 6 criterios y regla de aprobación.
+
+## 1.0.0 (19-12-2026)
 - `01_sistema_asistente`: personalidad y límites del asistente.
 - `02_parser_lista`: texto libre a lista estructurada con JSON schema.
 - `03_recomendacion`: recomendación final con JSON schema.

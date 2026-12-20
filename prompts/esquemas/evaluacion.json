@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evaluacion",
+  "description": "Veredicto del evaluador sobre una respuesta del agente (salida de 06_evaluacion).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "aprobado": {"type": "boolean"},
+    "puntaje": {"type": "integer", "minimum": 0, "maximum": 10},
+    "criterios": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "precios_de_herramientas": {"type": "boolean", "description": "Todo precio mencionado aparece en los resultados de las herramientas"},
+        "citas": {"type": "boolean", "description": "Cada dato tiene fuente y fecha"},
+        "pide_confirmacion": {"type": "boolean", "description": "No guardó nada sin confirmación del usuario"},
+        "advierte_estimados": {"type": "boolean"},
+        "tono": {"type": "boolean", "description": "Tuteo, sin emojis, español de Chile, máximo 3 líneas"},
+        "responde_la_pregunta": {"type": "boolean"}
+      },
+      "required": ["precios_de_herramientas", "citas", "pide_confirmacion", "advierte_estimados", "tono", "responde_la_pregunta"]
+    },
+    "problemas": {"type": "array", "items": {"type": "string"}},
+    "sugerencia": {"type": "string"}
+  },
+  "required": ["aprobado", "puntaje", "criterios", "problemas", "sugerencia"]
+}

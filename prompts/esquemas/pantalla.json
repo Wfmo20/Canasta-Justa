@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pantalla",
+  "description": "Especificación de una pantalla para construirla o revisarla (salida de 04_interfaz).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "enum": ["lista", "resultado", "detalle", "ajustes"]},
+    "objetivo": {"type": "string", "description": "Qué logra el usuario aquí, en una frase"},
+    "componentes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "nombre": {"type": "string"},
+          "tipo": {"type": "string", "enum": ["titulo", "texto", "campo", "area_texto", "selector", "casilla", "boton", "tabla", "tarjeta", "barra_progreso", "enlace", "imagen"]},
+          "texto": {"type": "string"},
+          "accesibilidad": {"type": "string", "description": "Etiqueta, rol o aria que necesita"}
+        },
+        "required": ["nombre", "tipo", "texto", "accesibilidad"]
+      }
+    },
+    "estados": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "vacio": {"type": "string"},
+        "cargando": {"type": "string"},
+        "error": {"type": "string"},
+        "exito": {"type": "string"}
+      },
+      "required": ["vacio", "cargando", "error", "exito"]
+    },
+    "tokens_usados": {"type": "array", "items": {"type": "string"}, "description": "Variables CSS de estilos.css que usa"}
+  },
+  "required": ["id", "objetivo", "componentes", "estados", "tokens_usados"]
+}
