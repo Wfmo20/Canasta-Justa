@@ -87,6 +87,7 @@ export default function Asistente() {
       <div className="chat" aria-live="polite">
         {mensajes.length === 0 && (
           <div className="tarjeta">
+            <img src="/portada.webp" alt="" width="960" height="640" className="ilustracion ancha" />
             <p><strong>¿Por dónde partimos?</strong></p>
             <div className="sugerencias">
               {SUGERENCIAS.map((s) => <button key={s} className="boton secundario chico" onClick={() => enviar(s)}>{s}</button>)}
