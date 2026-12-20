@@ -197,7 +197,9 @@ def construir():
         "• <b>Retiro en tienda y compra repartida</b> entre tiendas: no implementados. "
         "• <b>iOS:</b> sin build (solo APK de Android). "
         "• <b>Latencia con carga:</b> p95 1,06 s con 20 personas a la vez. "
-        "• <b>Presupuesto de Google Cloud:</b> por verificar en Facturación.", base),
+        "• <b>Presupuesto de Google Cloud:</b> por verificar en Facturación. "
+        "• <b>Repositorio público</b> (la pauta pide privado): con cuenta gratuita, la protección de main solo se "
+        "aplica en repositorios públicos; no tiene secretos ni datos personales y el profesor es colaborador.", base),
         Paragraph("Construido con Claude Code (Claude Opus 5.5); el README detalla qué hizo el agente y qué revisó el "
                   "autor. Repositorio: github.com/Wfmo20/Canasta-Justa · Web: "
                   "canasta-justa-111149739894.us-east1.run.app", sub)]))
