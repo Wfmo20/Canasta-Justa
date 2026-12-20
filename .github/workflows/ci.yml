@@ -1,0 +1,48 @@
+# CI: en cada pull request y en cada cambio a main revisa el código (lint),
+# corre las pruebas y comprueba que la imagen Docker se construye y responde /api/health.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    name: Lint y pruebas (backend)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - name: Instalar dependencias
+        run: uv sync --frozen
+      - name: Lint (ruff)
+        run: uv run ruff check .
+      - name: Pruebas (pytest)
+        run: uv run pytest -q
+
+  docker:
+    name: Imagen Docker y /api/health
+    runs-on: ubuntu-latest
+    needs: backend
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construir imagen
+        run: docker build -t canasta-justa .
+      - name: Probar /api/health dentro del contenedor
+        run: |
+          docker run -d --name canasta -p 8080:8080 canasta-justa
+          for i in $(seq 1 30); do
+            if curl -fs http://localhost:8080/api/health; then echo; exit 0; fi
+            sleep 1
+          done
+          docker logs canasta
+          exit 1

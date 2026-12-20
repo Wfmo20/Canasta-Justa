@@ -86,7 +86,8 @@ def main():
     print(f"\nListo en {time.monotonic() - t0:.0f} s. Guardado en {salida}")
     for t in activas:
         e = por_tienda[t][0]
-        print(f"  {t:11} con resultados: {e['ok']:2}  sin resultados: {e['sin_resultados']:2}  errores: {len(e['errores'])}")
+        print(f"  {t:11} con resultados: {e['ok']:2}  sin resultados: {e['sin_resultados']:2}"
+              f"  errores: {len(e['errores'])}")
 
 
 if __name__ == "__main__":

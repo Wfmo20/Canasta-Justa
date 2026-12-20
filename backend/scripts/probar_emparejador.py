@@ -38,7 +38,8 @@ for t in tiendas:
 
 # Total comparable: solo las líneas encontradas en las 4 tiendas
 comunes = [r for r in resultado if all(r["tiendas"][t]["elegido"] for t in tiendas)]
-print(f"\nTotal comparable de las {len(comunes)} líneas encontradas en las {len(tiendas)} tiendas (mismo tamaño, sin despacho):")
+print(f"\nTotal comparable de las {len(comunes)} líneas encontradas en las {len(tiendas)} tiendas"
+      " (mismo tamaño, sin despacho):")
 totales = {t: sum(r["tiendas"][t]["costo_comparable"] * r["cantidad"] for r in comunes) for t in tiendas}
 for t, v in sorted(totales.items(), key=lambda x: x[1]):
     print(f"  {t:11} ${v:,}".replace(",", "."))
