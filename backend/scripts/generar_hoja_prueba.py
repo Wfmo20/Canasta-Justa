@@ -13,7 +13,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 
 RAIZ = Path(__file__).resolve().parents[2]
-APK = "https://expo.dev/artifacts/eas/q_zZ-c5CdmOM90Nw7KMvX-kIyVqPDaqFnYIrzK3gJW8.apk"
+APK = "https://expo.dev/artifacts/eas/7CoriKToKMtEwEMw5ld3lctvkmN23C735kGtuEUSctY.apk"
 WEB = "https://canasta-justa-111149739894.us-east1.run.app"
 VERDE, OSCURO, TEXTO, GRIS = (colors.HexColor(c) for c in ("#15803d", "#166534", "#1f2937", "#4b5563"))
 F = Path("C:/Windows/Fonts")
