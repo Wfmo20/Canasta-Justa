@@ -2,7 +2,7 @@
 id: sistema
 tipo: system prompt
 version: 1.1.0
-modelo: ver docs/brief.md#modelo
+modelo: gpt-6-luna (ver docs/brief.md#modelo)
 temperatura: 0.2
 esquema_salida: esquemas/recomendacion.json
 usado_por: backend (agente, Sesión 4)

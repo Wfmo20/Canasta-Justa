@@ -1,0 +1,11 @@
+{
+  "fuente_precios": "https://developers.openai.com/api/docs/pricing (tier Standard, contexto corto)",
+  "precios_leidos_en": "2026-12-20",
+  "unidad": "USD por 1 millón de tokens",
+  "modelos": {
+    "gpt-6-luna":    {"entrada": 0.10, "entrada_cache": 0.01,  "salida": 0.50},
+    "gpt-4o-mini":   {"entrada": 0.15, "entrada_cache": 0.075, "salida": 0.60},
+    "gpt-5.4-nano":  {"entrada": 0.20, "entrada_cache": 0.02,  "salida": 1.25},
+    "gpt-6.1-terra": {"entrada": 1.00, "entrada_cache": 0.05,  "salida": 5.00}
+  }
+}

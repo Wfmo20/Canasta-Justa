@@ -73,13 +73,36 @@ conocimiento (RAG) · modelo de lenguaje (agente y evaluador) · Redis (memoria 
 
 ## 8. Modelo
 <a id="modelo"></a>
-**Pendiente de la prueba comparativa:** se correrá el prompt `02_especificacion` con los mismos casos en 2 o 3
-modelos candidatos, midiendo:
-- **Calidad:** % de listas convertidas sin error y JSON válido según el esquema.
-- **Latencia:** segundos por respuesta (mediana y p95).
-- **Costo:** tokens de entrada y salida × precio oficial del proveedor → US$ por conversación y por mes.
+**Elegido: `gpt-6-luna` (OpenAI)** para la especificación de la lista, el agente y el evaluador.
 
-La tabla con los resultados y la elección justificada se completan en esta sección.
+**Cómo se eligió.** Se corrió el prompt `02_especificacion` v1.1.0 con los mismos **10 casos** de
+`eval/casos_especificacion.json` (listas escritas como habla la gente, con chilenismos como "confort", "lefersa",
+"sí o sí", "lo de siempre" y "algo para hacer completos"), **2 veces cada uno**, en 4 modelos, con salida estructurada
+estricta. Script: `backend/scripts/benchmark_modelos.py`. Resultados completos: `eval/benchmark_modelos.json`.
+Precios oficiales leídos el 20-12-2026 en developers.openai.com/api/docs/pricing (`config/modelos.json`).
+
+| Modelo | Aciertos | JSON válido | Latencia mediana | Latencia p95 | Tokens entrada / salida | US$ por lista |
+|---|---|---|---|---|---|---|
+| **gpt-6-luna** | **20/20** | 20/20 | 2,29 s | 3,51 s | 1.265 / 245 | **0,000142** |
+| gpt-4o-mini | 10/20 | 20/20 | 1,92 s | 2,29 s | 1.269 / 118 | 0,000183 |
+| gpt-5.4-nano | 13/20 | 20/20 | 1,49 s | 1,91 s | 1.265 / 114 | 0,000395 |
+| gpt-6.1-terra | 20/20 | 20/20 | 3,22 s | 3,89 s | 1.265 / 160 | 0,000933 |
+
+**Justificación.**
+- **Calidad:** `gpt-6-luna` y `gpt-6.1-terra` aciertan los 20 intentos. Los otros dos fallan en lo que más importa
+  aquí: confunden cantidad con tamaño ("una docena de huevos" → 12 envases), inventan productos con "lo de siempre"
+  o, en "algo para hacer completos", agregan palta y porotos pero olvidan las vienesas.
+- **Costo:** con la misma calidad, `gpt-6-luna` cuesta **6,6 veces menos** que `gpt-6.1-terra`
+  (US$0,000142 contra US$0,000933 por lista) y es el más barato de los cuatro.
+- **Latencia:** 2,3 s de mediana, 0,9 s más rápido que `gpt-6.1-terra`. Es más lento que `gpt-5.4-nano` (1,5 s),
+  pero ese modelo falla 7 de 20 casos. La espera se compensa en la interfaz con el resultado en streaming.
+
+**Limitaciones de la prueba.** Son solo 10 casos escritos por el equipo, y algunas respuestas esperadas son
+convenciones de la app: por ejemplo, "huevos (30)" se interpreta como 1 bandeja de 30 unidades, no como 30 envases.
+Cada vez que cambie el prompt (ver `prompts/CHANGELOG.md`) se vuelve a correr la prueba.
+
+**Plan B:** si `gpt-6-luna` no está disponible, se usa `gpt-6.1-terra` (misma calidad, más caro). El nombre del modelo
+va en la variable de entorno `MODELO`, así que se cambia sin tocar el código.
 
 ## 9. Librería de prompts
 Ver `prompts/` (6 prompts versionados + `esquemas/` con la salida estructurada de cada uno + `CHANGELOG.md`).

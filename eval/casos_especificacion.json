@@ -1,0 +1,41 @@
+{
+  "descripcion": "10 listas escritas como habla la gente, con la especificación correcta. Se usan para elegir el modelo (prompt 02_especificacion). 'clave' acepta alternativas separadas por |; tamano y unidad se comparan normalizados (250 g = 0,25 kg). 'extras_permitidos' = productos de más que se aceptan.",
+  "casos": [
+    {"id": 1, "texto": "3 kilos de cebollas, aceite natura de 900 cc y 12 yogures",
+     "esperado": [
+       {"clave": "cebolla", "cantidad": 1, "tamano": 3, "unidad": "kg", "marca_fija": false},
+       {"clave": "aceite", "cantidad": 1, "tamano": 900, "unidad": "ml", "marca_fija": false},
+       {"clave": "yogur", "cantidad": 12, "tamano": null, "unidad": null, "marca_fija": false}]},
+    {"id": 2, "texto": "!queso chanco colun",
+     "esperado": [{"clave": "queso chanco", "cantidad": 1, "tamano": null, "unidad": null, "marca_fija": true}]},
+    {"id": 3, "texto": "3 bebidas de 1,5 y un paquete de lefersa",
+     "esperado": [
+       {"clave": "bebida|gaseosa", "cantidad": 3, "tamano": 1.5, "unidad": "L", "marca_fija": false},
+       {"clave": "levadura", "cantidad": 1, "tamano": null, "unidad": null, "marca_fija": false}]},
+    {"id": 4, "texto": "huevos (30), pan de molde, mantequilla 250 g",
+     "esperado": [
+       {"clave": "huevo", "cantidad": 1, "tamano": 30, "unidad": "un", "marca_fija": false},
+       {"clave": "pan de molde", "cantidad": 1, "tamano": null, "unidad": null, "marca_fija": false},
+       {"clave": "mantequilla", "cantidad": 1, "tamano": 250, "unidad": "g", "marca_fija": false}]},
+    {"id": 5, "texto": "necesito confort y detergente para la ropa, ojalá omo",
+     "esperado": [
+       {"clave": "papel higienico", "cantidad": 1, "tamano": null, "unidad": null, "marca_fija": false},
+       {"clave": "detergente", "cantidad": 1, "tamano": null, "unidad": null, "marca_fija": false}]},
+    {"id": 6, "texto": "4 jugos de naranja de 1.5 litros, sí o sí watts",
+     "esperado": [{"clave": "jugo|nectar", "cantidad": 4, "tamano": 1.5, "unidad": "L", "marca_fija": true}]},
+    {"id": 7, "texto": "lo de siempre", "debe_tener_no_entendido": true, "esperado": []},
+    {"id": 8, "texto": "una docena de huevos y 2 tarros de leche condensada",
+     "esperado": [
+       {"clave": "huevo", "cantidad": 1, "tamano": 12, "unidad": "un", "marca_fija": false},
+       {"clave": "leche condensada", "cantidad": 2, "tamano": null, "unidad": null, "marca_fija": false}]},
+    {"id": 9, "texto": "arroz 1 kilo x2, fideos spaghetti 400 gr, salsa de tomate",
+     "esperado": [
+       {"clave": "arroz", "cantidad": 2, "tamano": 1, "unidad": "kg", "marca_fija": false},
+       {"clave": "fideo|spaghetti|espagueti", "cantidad": 1, "tamano": 400, "unidad": "g", "marca_fija": false},
+       {"clave": "salsa de tomate", "cantidad": 1, "tamano": null, "unidad": null, "marca_fija": false}]},
+    {"id": 10, "texto": "algo para hacer completos", "extras_permitidos": 1,
+     "esperado": [
+       {"clave": "pan", "cantidad": 1, "tamano": null, "unidad": null, "marca_fija": false},
+       {"clave": "vienesa|salchicha", "cantidad": 1, "tamano": null, "unidad": null, "marca_fija": false}]}
+  ]
+}
