@@ -4,7 +4,6 @@ Correr en local (desde la carpeta backend):  uv run uvicorn canasta.api:app --re
 Documentación automática: http://localhost:8000/docs
 """
 import json
-import logging
 import os
 import time
 from pathlib import Path
@@ -22,14 +21,13 @@ from .memoria import memoria
 VERSION = "0.1.0"
 INICIO = time.time()
 LIMITE_POR_HORA = int(os.environ.get("LIMITE_POR_HORA", "30"))
-log = logging.getLogger("canasta")
-logging.basicConfig(level=logging.INFO, format="%(message)s")
 
 
 def registrar(evento: str, **datos) -> None:
     """Una línea JSON por evento: Cloud Logging la lee como registro estructurado (panel de operación)."""
-    log.info(json.dumps({"evento": evento, "severity": "ERROR" if datos.get("error") else "INFO", **datos},
-                        ensure_ascii=False))
+    # print directo a stdout: uvicorn configura el logging antes que la app y basicConfig no tendría efecto
+    print(json.dumps({"evento": evento, "severity": "ERROR" if datos.get("error") else "INFO", **datos},
+                     ensure_ascii=False), flush=True)
 
 app = FastAPI(title="Canasta Justa API", version=VERSION,
               description="Compara tu lista del supermercado en Jumbo, Santa Isabel, Tottus y aCuenta.")
