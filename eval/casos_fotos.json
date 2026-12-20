@@ -1,0 +1,25 @@
+{
+  "descripcion": "3 fotos sintéticas de listas escritas con letra manuscrita (generadas con backend/scripts/generar_fotos_prueba.py, sin datos reales) y la especificación correcta. Se revisan con las mismas reglas que eval/casos_especificacion.json. Convención del prompt 02: 'leches' sin tamaño = cajas de 1 L (así lo muestra su ejemplo).",
+  "casos": [
+    {"id": 1, "foto": "fotos/lista_1.jpg",
+     "esperado": [
+       {"clave": "papa", "cantidad": 1, "tamano": 2, "unidad": "kg", "marca_fija": false},
+       {"clave": "aceite", "cantidad": 1, "tamano": 1, "unidad": "L", "marca_fija": false},
+       {"clave": "leche", "cantidad": 6, "tamano": 1, "unidad": "L", "marca_fija": false},
+       {"clave": "ketchup", "cantidad": 1, "tamano": null, "unidad": null, "marca_fija": true},
+       {"clave": "levadura", "cantidad": 1, "tamano": null, "unidad": null, "marca_fija": false}]},
+    {"id": 2, "foto": "fotos/lista_2.jpg",
+     "esperado": [
+       {"clave": "arroz", "cantidad": 2, "tamano": 1, "unidad": "kg", "marca_fija": false},
+       {"clave": "fideo|spaghetti|espagueti", "cantidad": 1, "tamano": 400, "unidad": "g", "marca_fija": false},
+       {"clave": "salsa de tomate", "cantidad": 1, "tamano": null, "unidad": null, "marca_fija": false},
+       {"clave": "papel higienico", "cantidad": 1, "tamano": null, "unidad": null, "marca_fija": false},
+       {"clave": "detergente", "cantidad": 1, "tamano": null, "unidad": null, "marca_fija": false}]},
+    {"id": 3, "foto": "fotos/lista_3.jpg", "debe_tener_no_entendido": true,
+     "esperado": [
+       {"clave": "huevo", "cantidad": 1, "tamano": 12, "unidad": "un", "marca_fija": false},
+       {"clave": "pan de molde", "cantidad": 1, "tamano": null, "unidad": null, "marca_fija": false},
+       {"clave": "mantequilla", "cantidad": 1, "tamano": 250, "unidad": "g", "marca_fija": false},
+       {"clave": "jugo|nectar", "cantidad": 4, "tamano": 1.5, "unidad": "L", "marca_fija": false}]}
+  ]
+}

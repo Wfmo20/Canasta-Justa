@@ -1,7 +1,7 @@
 ---
 id: especificacion
 tipo: especificación (texto libre a lista estructurada)
-version: 1.1.0
+version: 1.2.0
 modelo: gpt-6-luna (ver docs/brief.md#modelo)
 temperatura: 0
 esquema_salida: esquemas/especificacion_compra.json
@@ -25,6 +25,11 @@ producto, con cantidad, tamaño, unidad, marca y categoría. El cotizador usa el
 7. "Lo de siempre": expándelo con {{lista_habitual}}. Si está vacía, agrégalo a `no_entendido`.
 8. No agregues productos que el usuario no pidió (salvo la regla 6). Lo que no sea un producto va a `no_entendido`.
 9. `linea_busqueda` = `[!]producto [marca] [tamaño unidad]`, en minúsculas, sin la cantidad.
+10. **Si la entrada es una foto** de una lista (escrita a mano, pizarra o pantalla): transcribe cada renglón y
+    aplica las mismas reglas. Lo tachado no va. Lo que no se lee con seguridad va a `no_entendido` tal como se ve
+    (ej. "renglón 3 ilegible"); nunca adivines un producto. Un "!" pegado al inicio de una palabra puede verse
+    como "1" o "l": si no hay espacio entre ese signo y la palabra, trátalo como "!" (marca fija).
+    Lo que no es comida ni producto de supermercado (recados, teléfonos, nombres de personas) va a `no_entendido`.
 
 # Formato de salida
 JSON válido según `esquemas/especificacion_compra.json`. Sin texto fuera del JSON.
