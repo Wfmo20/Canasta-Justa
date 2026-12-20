@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Canasta Justa",
+    "slug": "canasta-justa",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "cl.canastajusta.app"
+    },
+    "android": {
+      "package": "cl.canastajusta.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#dcfce7",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Canasta Justa usa tus fotos solo para leer tu lista de compras escrita.",
+          "cameraPermission": "Canasta Justa usa la cámara para sacarle una foto a tu lista de compras escrita.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "extra": {
+      "apiUrl": "https://canasta-justa-111149739894.us-east1.run.app",
+      "eas": {
+        "projectId": "8964bb5e-1419-43a1-9de5-589b82e9993c"
+      }
+    },
+    "owner": "wfmo"
+  }
+}
