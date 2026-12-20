@@ -1,6 +1,7 @@
 import { StatusBar } from 'expo-status-bar'
 import { useEffect, useRef, useState } from 'react'
-import { Image, Pressable, SafeAreaView, ScrollView, StyleSheet, Text, View } from 'react-native'
+import { BackHandler, Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native'
+import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context'
 import { borrarTodo, cotizar, guardar, leerGuardado, olvidar } from './src/api'
 import Ajustes from './src/pantallas/Ajustes'
 import Asistente from './src/pantallas/Asistente'
@@ -13,12 +14,18 @@ const PESTANAS = [['lista', 'Mi lista'], ['resultado', 'Resultado'], ['detalle',
 const AJUSTES = { tiendas: ['jumbo', 'santaisabel', 'tottus', 'acuenta'], jumboPrime: false }
 
 export default function App() {
+  return <SafeAreaProvider><Pantallas /></SafeAreaProvider>
+}
+
+function Pantallas() {
+  const bordes = useSafeAreaInsets()
   const [pantalla, setPantalla] = useState('lista')
   const [texto, setTexto] = useState('')
   const [ajustes, setAjustes] = useState(AJUSTES)
   const [cotizacion, setCotizacion] = useState({ estado: 'vacio' })
   const [seleccion, setSeleccion] = useState(null)
   const listo = useRef(false)
+  const historial = useRef([])
   const scroll = useRef(null)
 
   useEffect(() => {
@@ -31,7 +38,21 @@ export default function App() {
   useEffect(() => { if (listo.current) guardar('cj-lista', { texto }) }, [texto])
   useEffect(() => { if (listo.current) guardar('cj-ajustes', ajustes) }, [ajustes])
 
+  // Botón "atrás" de Android: vuelve a la pantalla anterior; en Mi lista sin historial, sale de la app
+  useEffect(() => {
+    const sub = BackHandler.addEventListener('hardwareBackPress', () => {
+      const anterior = historial.current.pop()
+      if (!anterior) return false
+      setPantalla(anterior)
+      scroll.current?.scrollTo({ y: 0, animated: false })
+      return true
+    })
+    return () => sub.remove()
+  }, [])
+
   function ir(p) {
+    if (p === pantalla) return
+    historial.current = [...historial.current.filter((x) => x !== p), pantalla].slice(-10)
     setPantalla(p)
     scroll.current?.scrollTo({ y: 0, animated: false })
   }
@@ -48,7 +69,7 @@ export default function App() {
   }
 
   return (
-    <SafeAreaView style={s.app}>
+    <View style={[s.app, { paddingTop: bordes.top }]}>
       <StatusBar style="dark" />
       <View style={s.cabecera}>
         <Image source={require('./assets/icon.png')} style={{ width: 36, height: 36, borderRadius: 8 }} />
@@ -57,7 +78,7 @@ export default function App() {
           <Text style={s.lema}>Tu lista, al mejor precio de Santiago</Text>
         </View>
       </View>
-      <ScrollView ref={scroll} contentContainerStyle={{ padding: espacio[4], paddingBottom: 96 }} keyboardShouldPersistTaps="handled">
+      <ScrollView ref={scroll} contentContainerStyle={{ padding: espacio[4], paddingBottom: 72 + bordes.bottom }} keyboardShouldPersistTaps="handled">
         {pantalla === 'lista' && <MiLista texto={texto} setTexto={setTexto} onCotizar={onCotizar} cotizando={cotizacion.estado === 'cargando'} />}
         {pantalla === 'resultado' && <Resultado cotizacion={cotizacion} onReintentar={onCotizar} onIrALista={() => ir('lista')}
           onVerDetalle={(i) => { setSeleccion(i); ir('detalle') }} />}
@@ -66,23 +87,23 @@ export default function App() {
         {pantalla === 'ajustes' && <Ajustes ajustes={ajustes} setAjustes={setAjustes}
           onBorrar={async () => { await olvidar().catch(() => {}); await borrarTodo(); setTexto(''); setAjustes(AJUSTES) }} />}
       </ScrollView>
-      <View style={s.pestanas} accessibilityRole="tablist">
+      <View style={[s.pestanas, { paddingBottom: bordes.bottom }]} accessibilityRole="tablist">
         {PESTANAS.map(([id, nombre]) => (
           <Pressable key={id} accessibilityRole="tab" accessibilityState={{ selected: pantalla === id }} onPress={() => ir(id)} style={s.pestana}>
             <Text style={[s.textoPestana, pantalla === id && s.activa]}>{nombre}</Text>
           </Pressable>
         ))}
       </View>
-    </SafeAreaView>
+    </View>
   )
 }
 
 const s = StyleSheet.create({
-  app: { flex: 1, backgroundColor: color.fondo, paddingTop: 32 },
+  app: { flex: 1, backgroundColor: color.fondo },
   cabecera: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: espacio[4], paddingVertical: espacio[2] },
   marca: { fontSize: 20, fontWeight: '700', color: color.marcaOscuro },
   lema: { fontSize: 12, color: color.textoSuave },
-  pestanas: { position: 'absolute', bottom: 0, left: 0, right: 0, flexDirection: 'row', backgroundColor: color.superficie, borderTopWidth: 1, borderTopColor: color.borde, paddingBottom: 16 },
+  pestanas: { position: 'absolute', bottom: 0, left: 0, right: 0, flexDirection: 'row', backgroundColor: color.superficie, borderTopWidth: 1, borderTopColor: color.borde },
   pestana: { flex: 1, minHeight: 56, alignItems: 'center', justifyContent: 'center' },
   textoPestana: { fontSize: 12, color: color.textoSuave },
   activa: { color: color.marcaOscuro, fontWeight: '700' },
