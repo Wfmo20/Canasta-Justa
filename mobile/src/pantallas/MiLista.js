@@ -1,4 +1,4 @@
-import * as ImageManipulator from 'expo-image-manipulator'
+import { ImageManipulator, SaveFormat } from 'expo-image-manipulator'
 import * as ImagePicker from 'expo-image-picker'
 import { useState } from 'react'
 import { Image, Text, TextInput, View } from 'react-native'
@@ -10,9 +10,9 @@ import { color, espacio, radio } from '../tema'
 // Achica la foto a 1280 px de ancho como máximo y la devuelve en base64 (JPEG)
 async function prepararFoto(asset) {
   const ctx = ImageManipulator.manipulate(asset.uri)
-  if (asset.width > 1280) ctx.resize({ width: 1280, height: null })
+  if (asset.width > 1280) ctx.resize({ width: 1280 })
   const imagen = await ctx.renderAsync()
-  const r = await imagen.saveAsync({ base64: true, format: ImageManipulator.SaveFormat.JPEG, compress: 0.8 })
+  const r = await imagen.saveAsync({ base64: true, format: SaveFormat.JPEG, compress: 0.8 })
   return r.base64
 }
 
@@ -31,8 +31,16 @@ export default function MiLista({ texto, setTexto, onCotizar, cotizando }) {
     const r = desdeGaleria ? await ImagePicker.launchImageLibraryAsync(opciones) : await ImagePicker.launchCameraAsync(opciones)
     if (r.canceled) return
     setFoto({ estado: 'leyendo' })
+    let base64
     try {
-      const leido = await leerFoto(await prepararFoto(r.assets[0]))
+      base64 = await prepararFoto(r.assets[0])
+    } catch (err) {
+      console.warn('No se pudo preparar la foto', err)
+      setFoto({ estado: 'error', error: 'No pudimos procesar la foto en el teléfono. Prueba con otra foto o escribe la lista.' })
+      return
+    }
+    try {
+      const leido = await leerFoto(base64)
       if (!leido.items.length) throw new Error('No encontramos productos en la foto. Prueba con más luz o más cerca.')
       setFoto({ estado: 'revisar', leido })
     } catch (err) {
