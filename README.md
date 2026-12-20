@@ -91,6 +91,11 @@ Construido con **Claude Code** (Claude Opus 5.5), una rama y un pull request por
 | Redactó los documentos y este README | Revisé que los textos dijeran la verdad y declaré lo pendiente |
 
 ## Pendientes declarados
+- **Repositorio público (la pauta pide privado):** se dejó público a propósito. Con una cuenta gratuita de GitHub,
+  las reglas que protegen `main` (exigir pull request y CI) solo se aplican en repositorios públicos; al pasarlo a
+  privado se perdería esa protección, que también se evalúa. El repositorio no tiene secretos ni datos personales
+  (revisado el 20-12-2026) y el profesor tiene acceso como colaborador. Si se obtiene GitHub Pro (GitHub Education),
+  se pasa a privado manteniendo la protección.
 - **Prueba con usuarios:** protocolo listo en `docs/prueba_usuarios.md`; los resultados de las 3 personas se
   agregan al hacerla.
 - **Precios:** el catálogo es una foto del 20-12-2026, no precios en vivo; el despacho es estimado.
