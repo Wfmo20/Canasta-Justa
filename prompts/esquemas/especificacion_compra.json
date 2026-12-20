@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EspecificacionCompra",
+  "description": "Lista de compras estructurada a partir de lo que escribe el usuario (salida de 02_especificacion).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "producto": {"type": "string", "description": "Nombre corto para buscar en la tienda, en singular. Ej: 'aceite maravilla'"},
+          "cantidad": {"type": "integer", "minimum": 1, "description": "Cuántos envases"},
+          "tamano": {"type": ["number", "null"], "description": "Tamaño de cada envase en la unidad indicada"},
+          "unidad": {"type": ["string", "null"], "enum": ["g", "kg", "ml", "L", "un", null]},
+          "marca": {"type": ["string", "null"]},
+          "marca_fija": {"type": "boolean", "description": "true si el usuario exige esa marca"},
+          "categoria": {"type": "string", "enum": ["panaderia", "lacteos y huevos", "fiambres y carnes", "verduras y frutas", "despensa", "bebidas", "hogar y limpieza", "otros"]},
+          "linea_busqueda": {"type": "string", "description": "Texto listo para el cotizador: '[!]producto [marca] [tamaño unidad]'"}
+        },
+        "required": ["producto", "cantidad", "tamano", "unidad", "marca", "marca_fija", "categoria", "linea_busqueda"]
+      }
+    },
+    "no_entendido": {"type": "array", "items": {"type": "string"}, "description": "Partes del texto que no son productos o no se entendieron"}
+  },
+  "required": ["items", "no_entendido"]
+}
