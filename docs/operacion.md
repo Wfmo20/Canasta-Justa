@@ -40,6 +40,21 @@ no, conviene separar el SLO por ruta.
 **Presupuesto de error:** 1 % de 28 días ≈ 6,7 horas. Si se gasta más de la mitad, se congelan los cambios que no
 sean arreglos y se revisa el panel de errores.
 
+## Prueba de carga corta (20-12-2026)
+300 peticiones a `/api/cotizar` (lista de 8 productos, sin IA), 20 a la vez, desde un notebook en Santiago:
+
+| Resultado | Valor |
+|---|---|
+| Éxito | **300/300** respuestas 200, 0 errores |
+| Rendimiento | 22,5 peticiones por segundo (13,3 s en total) |
+| Latencia | p50 0,88 s · p95 **1,06 s** · máximo 1,20 s |
+
+**Lectura:** con 20 personas a la vez la disponibilidad aguanta, pero la latencia p95 queda **justo sobre el SLO de
+1 s** (sin carga cotizar tarda 0,2 s). Con 1 CPU, cada cotización compite por el procesador. Opciones si el
+tráfico real se acerca a esto: subir `--concurrency` / `--max-instances`, o guardar en memoria el emparejamiento de
+las líneas más comunes. Para el uso esperado (pocas personas a la vez) no se cambia nada, pero queda anotado.
+La prueba de carga no se hizo sobre el agente para no gastar la clave del profesor.
+
 ## Costos
 Precios oficiales leídos el 20-12-2026 (`config/modelos.json`, developers.openai.com/api/docs/pricing).
 Costos **medidos** con las pruebas de `eval/`:

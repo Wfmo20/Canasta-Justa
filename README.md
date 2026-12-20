@@ -1,36 +1,101 @@
-# Cotizador del supermercado (Santiago) · "Canasta Justa"
+# Canasta Justa
 
-También es el proyecto para la tarea final del curso Vibe Coding (UAI · AI Context & Vibe Engineering): una app con IA, web y móvil, publicada. Ver `VIBE_CODING.md`.
+**Tu lista de supermercado, al mejor precio de Santiago.** Escribes (o le sacas una foto a) tu lista y la app te dice
+en cuál de cuatro supermercados online te sale más barata, con el despacho estimado incluido y el detalle de cada
+producto. Un asistente responde preguntas, cita sus fuentes y guarda tu "lista de siempre" solo si lo confirmas.
 
-Proyecto preparado el 19 de diciembre de 2026 para que Claude Code lo construya.
+Tarea final individual · Certificado AI Context & Vibe Engineering 2026 (UAI).
 
-**Qué hace:** pegas tu lista de compras y el programa te dice dónde sale más barata en Santiago:
-- la tienda más barata para comprar todo junto, con el despacho estimado incluido;
-- la mejor combinación repartiendo la compra entre tiendas, con lo que ahorras;
-- si conviene despacho a domicilio o retiro en tienda, y en qué local retirar.
-
-Cada usuario ingresa su comuna y dirección en la página, así que sirve para cualquier persona de Santiago.
-
-**Tiendas incluidas:** Jumbo, Santa Isabel, Tottus y aCuenta.
-**Tiendas que quedan fuera:** Lider (bloquea la lectura automática con una fila virtual), Unimarc, Alvi y Mercado Libre (rechazaron la lectura en la prueba del 19 de diciembre).
-
-## Archivos
-| Archivo | Qué es |
+## Enlaces
+| Qué | Dónde |
 |---|---|
-| `PROMPT_CLAUDE_CODE.md` | El mensaje para pegar en Claude Code |
-| `VIBE_CODING.md` | Qué pide el curso y qué parte del proyecto lo cumple |
-| `ficha_app.json` | Ficha de la app (nombre, público, pantallas, fuentes RAG, riesgos) |
-| `prompts/` | Librería de prompts versionada v1.0.0 + CHANGELOG |
-| `SPEC.md` | La especificación completa |
-| `config/tiendas.json` | Tiendas, cómo se leen y si están activas |
-| `config/despacho.json` | Costos de despacho y de retiro por tienda (valores de ejemplo, para completar) |
-| `config/ubicacion.example.json` | Ubicación de ejemplo, se puede subir al repositorio |
-| `config/ubicacion.local.json` | Tu dirección (Santiago Centro). Está en `.gitignore`: no se sube al repositorio |
-| `.gitignore` | Evita subir tu dirección y archivos temporales |
-| `data/lista_prueba.csv` | Lista borrador de 40 productos, sacada de tus boletas de Lider |
+| Web pública (PWA instalable) | https://canasta-justa-111149739894.us-east1.run.app |
+| Salud del backend | https://canasta-justa-111149739894.us-east1.run.app/api/health |
+| App Android (APK 1.0.0) | https://expo.dev/artifacts/eas/gUsoEqM3cjhvifXsZVJKF8gGmTR4rzEju3215uVz938.apk |
+| Build en Expo | https://expo.dev/accounts/wfmo/projects/canasta-justa/builds/e08bbfdf-7206-44d1-ad75-f9848aa17aa5 |
+| Panel de operación | Cloud Monitoring → Paneles → "Canasta Justa · operación" (definición en `ops/dashboard.json`) |
+| Informe (PDF, 4 páginas) | `docs/informe.pdf` |
+| Video demo (3 min) | _por agregar después de grabarlo_ (guion en `docs/guion_video.md`) |
 
-## Cómo usarlo
-1. Completa `config/despacho.json`: por tienda, el costo de despacho, el monto desde el que es gratis y el costo de retiro (lo ves en el carro de cada tienda con tu dirección). Si no lo completas, el programa usa los valores de ejemplo y lo marca como estimado.
-2. Copia esta carpeta a un repositorio nuevo de GitHub (o a una carpeta en tu computador). Si el repositorio va a ser público, revisa que `config/ubicacion.local.json` no se haya subido.
-3. Abre Claude Code en esa carpeta y pega el contenido de `PROMPT_CLAUDE_CODE.md`.
-4. El despliegue en Render lo hace Claude Code solo cuando tú se lo digas.
+## Cómo funciona
+```
+ Web (React + PWA) ─┐                          ┌─ catálogo de precios (JSON leído el 20-12-2026)
+                    ├─► API FastAPI en Cloud Run ┼─ RAG: 20 fichas → 90 trozos con embeddings
+ App Expo (Android) ┘     (min 0 · max 2)       ├─ OpenAI gpt-6-luna (texto, herramientas, visión)
+                                                ├─ Redis (Upstash): memoria, gasto diario, límites
+                                                └─ Secret Manager: clave del modelo y URL de Redis
+```
+- **Cotizar** (`/api/cotizar`, `/api/cotizar/stream`): sin IA. Empareja cada línea de la lista con productos de
+  Jumbo, Santa Isabel, Tottus y aCuenta, lleva todo al mismo tamaño y suma el despacho estimado.
+- **Asistente** (`/api/agente`): 5 herramientas (cotizar_lista, buscar_producto, consultar_conocimiento,
+  ver_lista_habitual, guardar_lista_habitual). Guardar solo **propone**: lo escribe el botón Confirmar
+  (`/api/agente/confirmar`). Un evaluador (prompt 06) revisa cada respuesta y pide una corrección si falla.
+- **Base de conocimiento** (`/api/preguntar`): RAG con citas; descarta citas que no vienen de lo recuperado.
+- **Foto de la lista** (`/api/foto-lista`): visión → lista para revisar antes de usarla.
+
+Tiendas fuera: **Lider** (su robots.txt lo prohíbe y usa fila virtual), Unimarc, Alvi y Mercado Libre (rechazaron la
+lectura el 19-12-2026). No se usan proxies ni se evitan captchas.
+
+## Carpetas
+| Carpeta | Qué hay |
+|---|---|
+| `prompts/` | 7 prompts versionados con front matter, esquemas JSON y `CHANGELOG.md` |
+| `rag/` | 20 fichas (`documentos/`), índice de embeddings y cómo se construye |
+| `backend/` | API, agente, RAG, foto, cotizador; 53 pruebas (`uv run pytest`) y scripts de evaluación |
+| `frontend/` | Web React 19 + Vite + PWA: Mi lista, Resultado, Detalle, Asistente, Ajustes |
+| `mobile/` | App Expo SDK 58 con las mismas pantallas y el mismo backend |
+| `docs/` | brief, identidad, vibe, prueba con usuarios, operación, informe |
+| `eval/` | casos y resultados de modelos, RAG, agente y fotos |
+| `ops/` | panel de Cloud Monitoring |
+| `assets/` | logo e imágenes generadas (con su costo en `imagenes.json`) |
+
+## Resultados medidos (20-12-2026)
+| Prueba | Resultado | Archivo |
+|---|---|---|
+| Elección de modelo (20 listas × 4 modelos) | gpt-6-luna 20/20, 2,3 s, US$0,00014 por lista | `eval/benchmark_modelos.json` |
+| RAG (10 preguntas) | **10/10** con citas, 1,65 s | `eval/resultados_rag.json` |
+| Agente (12 casos) | **12/12**; el evaluador aprobó 11 y corrigió 1 | `eval/resultados_agente.json` |
+| Foto de la lista (3 fotos sintéticas) | 3/3, 2,8 s, US$0,00014 por foto | `eval/resultados_fotos_none.json` |
+| Pruebas automáticas | 53 pasan; ruff limpio; CI en cada pull request | `.github/workflows/ci.yml` |
+| Costo | ≈ US$0,0024 por conversación; ≈ US$3/mes con 1.000 conversaciones | `docs/operacion.md` |
+
+## Correrlo en local
+```bash
+cd backend && uv sync && uv run uvicorn canasta.api:app --reload --port 8080   # OPENAI_API_KEY en el entorno
+cd frontend && npm install && npm run dev
+cd mobile && npm install && npx expo start
+```
+Sin `REDIS_URL` usa una memoria local; sin `OPENAI_API_KEY` el comparador funciona y la IA responde 503.
+
+## Seguridad y costos
+- Secretos solo en **Secret Manager** (`openai-api-key`, `redis-url`), nunca en el repositorio ni en la app móvil.
+- **Tope de gasto de IA en la app:** US$0,50 por día (compartido en Redis) y 30 mensajes por hora por IP.
+- Cloud Run con **min-instances 0** y máximo 2.
+- La dirección personal (`config/ubicacion.local.json`) está en `.gitignore`. Fotos e imágenes de prueba son sintéticas.
+
+## Qué hizo el agente y qué revisé yo
+Construido con **Claude Code** (Claude Opus 5.5), una rama y un pull request por cambio (PR #1 a #12).
+
+| El agente (Claude Code) | Yo (Wilfri) |
+|---|---|
+| Escribió el código del backend, web, app móvil, CI, Docker y scripts | Elegí el problema, el público y las tiendas; aprobé el plan de cada etapa |
+| Leyó los catálogos respetando robots.txt y armó el emparejador | Decidí dejar fuera Lider en vez de saltar su bloqueo |
+| Corrió el benchmark de modelos y propuso gpt-6-luna | Conseguí la clave del modelo y la guardé en Secret Manager |
+| Escribió prompts, fichas del RAG, casos de prueba y evaluadores | Revisé y fusioné cada pull request en GitHub (main protegida) |
+| Generó las 3 imágenes con gpt-image-2 y los íconos | Revisé la app publicada en web y móvil |
+| Desplegó en Cloud Run, creó el panel y los SLO | Creé Redis (Upstash), inicié sesión en Google Cloud y Expo |
+| Detectó y corrigió errores (arroz → postre, evaluador muy estricto, logs, TLS de Redis) | Probé la app y reporté lo que confundía; la prueba con 3 personas está pendiente |
+| Redactó los documentos y este README | Revisé que los textos dijeran la verdad y declaré lo pendiente |
+
+## Pendientes declarados
+- **Prueba con usuarios:** protocolo listo en `docs/prueba_usuarios.md`; los resultados de las 3 personas se
+  agregan al hacerla.
+- **Precios:** el catálogo es una foto del 20-12-2026, no precios en vivo; el despacho es estimado.
+- **Jugo vs néctar** todavía se comparan como el mismo producto.
+- **Retiro en tienda y compra repartida entre tiendas:** no implementados (la comuna aún no se usa).
+- **iPhone:** no hay build de iOS (solo APK de Android).
+- **Presupuesto de Google Cloud:** por verificar en Facturación.
+
+## Archivos del inicio del proyecto
+`PROMPT_CLAUDE_CODE.md`, `SPEC.md`, `VIBE_CODING.md` y `ficha_app.json` son la especificación del 19-12-2026 con la
+que empezó el trabajo; algunas ideas de ahí (compra repartida, retiro) quedaron como pendientes.
