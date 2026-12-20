@@ -97,7 +97,7 @@ def costo_usd(modelo: str, uso: dict) -> float:
 
 def chat(modelo: str, mensajes: list[dict], esquema: dict | None = None, nombre_esquema: str = "Salida",
          herramientas: list[dict] | None = None, temperatura: float | None = 0, max_tokens: int = 2000,
-         timeout: float = 60) -> dict:
+         timeout: float = 60, razonamiento: str | None = None) -> dict:
     """Una llamada a chat completions, con herramientas y/o salida estructurada. Registra el gasto."""
     clave = _clave()
     revisar_tope()
@@ -109,13 +109,15 @@ def chat(modelo: str, mensajes: list[dict], esquema: dict | None = None, nombre_
         cuerpo["tools"] = herramientas
         # gpt-6-luna solo acepta herramientas en chat completions sin razonamiento extendido
         cuerpo["reasoning_effort"] = "none"
+    if razonamiento:
+        cuerpo["reasoning_effort"] = razonamiento
     if temperatura is not None:
         cuerpo["temperature"] = temperatura
     inicio = time.perf_counter()
     r = httpx.post(URL, json=cuerpo, headers={"Authorization": f"Bearer {clave}"}, timeout=timeout)
     if r.status_code == 400 and temperatura is not None and "temperature" in r.text:
         # Algunos modelos de razonamiento solo aceptan la temperatura por defecto
-        return chat(modelo, mensajes, esquema, nombre_esquema, herramientas, None, max_tokens, timeout)
+        return chat(modelo, mensajes, esquema, nombre_esquema, herramientas, None, max_tokens, timeout, razonamiento)
     latencia = time.perf_counter() - inicio
     if r.status_code != 200:
         raise ErrorModelo(f"{modelo}: HTTP {r.status_code} {r.text[:300]}")

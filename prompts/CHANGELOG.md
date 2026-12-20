@@ -3,6 +3,10 @@
 Versionado semántico por prompt: MAYOR cambia el esquema de salida, MENOR cambia reglas o ejemplos,
 PARCHE corrige redacción.
 
+## 2026-12-20 · lista desde una foto
+- `02_especificacion` 1.1.0 → 1.2.0: regla 10 para fotos (renglones tachados, ilegibles a `no_entendido`, el "!"
+  que el modelo leía como "1", recados fuera de la lista). Mismo esquema de salida.
+
 ## 2026-12-20 · agente
 - `01_sistema` 1.1.0 → 1.2.0: nueva herramienta `ver_lista_habitual`; la confirmación de
   `guardar_lista_habitual` la hace la app con botones Confirmar/Cancelar (el modelo no puede guardar por su

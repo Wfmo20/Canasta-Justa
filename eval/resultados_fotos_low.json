@@ -1,0 +1,39 @@
+{
+ "fecha": "2026-12-20",
+ "razonamiento": "low",
+ "correctas": 3,
+ "total": 3,
+ "latencia_mediana_s": 3.25,
+ "costo_por_foto_usd": 0.000215,
+ "detalle": [
+  {
+   "id": 1,
+   "ok": true,
+   "errores": [],
+   "texto": "papa malla 2 kg\naceite maravilla 1 L\n6 leche entera 1 L\n!ketchup hellmanns\nlevadura",
+   "no_entendido": [],
+   "latencia_s": 3.242,
+   "costo_usd": 0.00022011
+  },
+  {
+   "id": 2,
+   "ok": true,
+   "errores": [],
+   "texto": "2 arroz 1 kg\nfideos spaghetti 400 g\nsalsa de tomate\npapel higiénico\ndetergente omo",
+   "no_entendido": [],
+   "latencia_s": 3.555,
+   "costo_usd": 0.00021711
+  },
+  {
+   "id": 3,
+   "ok": true,
+   "errores": [],
+   "texto": "huevo 12 un\npan de molde\nmantequilla 250 g\n4 jugo de naranja 1.5 L",
+   "no_entendido": [
+    "llamar a mamá"
+   ],
+   "latencia_s": 3.249,
+   "costo_usd": 0.00020761000000000003
+  }
+ ]
+}

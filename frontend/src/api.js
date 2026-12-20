@@ -96,3 +96,16 @@ async function postJson(ruta, cuerpo) {
 export const hablarConAsistente = (mensaje) => postJson('/api/agente', { sesion: idSesion(), mensaje })
 export const confirmarGuardado = (confirmar) => postJson('/api/agente/confirmar', { sesion: idSesion(), confirmar })
 export const olvidarSesion = () => postJson('/api/agente/olvidar', { sesion: idSesion(), confirmar: true })
+
+// Achica la foto en el teléfono (máximo 1280 px, JPEG) para que suba rápido y cueste menos
+export async function fotoComoDataUrl(archivo, maximo = 1280) {
+  const imagen = await createImageBitmap(archivo)
+  const escala = Math.min(1, maximo / Math.max(imagen.width, imagen.height))
+  const lienzo = document.createElement('canvas')
+  lienzo.width = Math.round(imagen.width * escala)
+  lienzo.height = Math.round(imagen.height * escala)
+  lienzo.getContext('2d').drawImage(imagen, 0, 0, lienzo.width, lienzo.height)
+  return lienzo.toDataURL('image/jpeg', 0.85)
+}
+
+export const leerFotoLista = (imagen) => postJson('/api/foto-lista', { imagen })

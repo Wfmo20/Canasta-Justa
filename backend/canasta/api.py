@@ -187,6 +187,24 @@ def api_olvidar(pedido: Confirmacion):
     return {"borrado": pedido.confirmar}
 
 
+class Foto(BaseModel):
+    imagen: str = Field(..., max_length=6_000_000, description="Foto como data URL (image/jpeg, png o webp, base64)")
+
+
+@app.post("/api/foto-lista")
+def api_foto_lista(pedido: Foto, request: Request):
+    """Multimodal: convierte la foto de una lista escrita en texto para Mi lista. La foto no se guarda."""
+    from .foto import FotoInvalida, leer_lista
+    _limite(request)
+    try:
+        r = _con_ia("foto", lambda: leer_lista(pedido.imagen))
+    except FotoInvalida as e:
+        raise HTTPException(422, str(e)) from e
+    registrar("foto", modelo=r["modelo"], latencia_s=r["latencia_s"], costo_usd=round(r["costo_usd"], 6),
+              tokens_entrada=r["tokens_entrada"], tokens_salida=r["tokens_salida"], productos=len(r["items"]))
+    return r
+
+
 @app.post("/api/preguntar")
 def api_preguntar(pedido: Pregunta, request: Request):
     """Pregunta directa a la base de conocimiento (RAG) con citas."""

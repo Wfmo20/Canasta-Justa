@@ -158,4 +158,4 @@ details ul { padding-left: var(--espacio-4); }
 .acciones { display: flex; gap: var(--espacio-2); flex-wrap: wrap; }
 .enviar { display: flex; gap: var(--espacio-2); position: sticky; bottom: 0; background: var(--color-fondo); padding: var(--espacio-2) 0; }
 .enviar .campo { flex: 1; }
-.solo-lector { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.foto-lista { margin-bottom: var(--espacio-3); }

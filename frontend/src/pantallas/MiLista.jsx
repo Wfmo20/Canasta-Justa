@@ -1,4 +1,5 @@
 import { LISTA_EJEMPLO } from '../ejemplo.js'
+import FotoLista from './FotoLista.jsx'
 
 // Pantalla 1: el usuario escribe su lista como habla, un producto por línea.
 export default function MiLista({ texto, setTexto, onCotizar, cotizando }) {
@@ -12,6 +13,8 @@ export default function MiLista({ texto, setTexto, onCotizar, cotizando }) {
         Escribe un producto por línea. Si quieres más de uno, pon la cantidad al inicio: <code>6 leche entera 1 L</code>.
         Para exigir una marca, empieza la línea con <code>!</code>: <code>!queso chanco colun</code>.
       </p>
+
+      <FotoLista texto={texto} setTexto={setTexto} />
 
       <label htmlFor="lista" className="sr-solo">Lista de compras</label>
       <textarea

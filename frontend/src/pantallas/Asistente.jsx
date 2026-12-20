@@ -125,7 +125,7 @@ export default function Asistente() {
       </div>
 
       <form className="enviar" onSubmit={(e) => { e.preventDefault(); enviar(texto) }}>
-        <label htmlFor="mensaje" className="solo-lector">Tu mensaje</label>
+        <label htmlFor="mensaje" className="sr-solo">Tu mensaje</label>
         <input id="mensaje" className="campo" value={texto} maxLength={1000} autoComplete="off"
           placeholder="Escribe tu pregunta" onChange={(e) => setTexto(e.target.value)} />
         <button className="boton principal" disabled={!texto.trim() || estado === 'pensando'}>Enviar</button>
