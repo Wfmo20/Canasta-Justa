@@ -2,7 +2,7 @@
 id: evaluacion
 tipo: evaluación (el modelo como juez de las respuestas del agente)
 version: 1.0.0
-modelo: ver docs/brief.md#modelo
+modelo: gpt-6-luna (ver docs/brief.md#modelo)
 temperatura: 0
 esquema_salida: esquemas/evaluacion.json
 usado_por: backend (evaluador que revisa cada respuesta del agente) y eval/ (12 casos de prueba)

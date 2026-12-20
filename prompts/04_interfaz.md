@@ -2,7 +2,7 @@
 id: interfaz
 tipo: interfaz (especificación de pantallas para web y móvil)
 version: 1.0.0
-modelo: ver docs/brief.md#modelo
+modelo: gpt-6-luna (ver docs/brief.md#modelo)
 temperatura: 0.4
 esquema_salida: esquemas/pantalla.json
 usado_por: desarrollo (Claude Code) para construir y revisar las 4 pantallas en frontend/ y mobile/

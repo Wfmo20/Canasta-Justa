@@ -2,7 +2,7 @@
 id: especificacion
 tipo: especificación (texto libre a lista estructurada)
 version: 1.1.0
-modelo: ver docs/brief.md#modelo
+modelo: gpt-6-luna (ver docs/brief.md#modelo)
 temperatura: 0
 esquema_salida: esquemas/especificacion_compra.json
 usado_por: backend (antes de cotizar, cuando la lista viene en lenguaje natural o desde una foto)

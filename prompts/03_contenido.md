@@ -2,7 +2,7 @@
 id: contenido
 tipo: contenido (texto de la recomendación y fichas de la base de conocimiento)
 version: 1.1.0
-modelo: ver docs/brief.md#modelo
+modelo: gpt-6-luna (ver docs/brief.md#modelo)
 temperatura: 0.3
 esquema_salida: esquemas/recomendacion.json
 usado_por: backend (texto que ve el usuario en Resultado) y rag/ (redacción de fichas)

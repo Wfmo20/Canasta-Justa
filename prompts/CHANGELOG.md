@@ -3,6 +3,10 @@
 Versionado semántico por prompt: MAYOR cambia el esquema de salida, MENOR cambia reglas o ejemplos,
 PARCHE corrige redacción.
 
+## 2026-12-20 · modelo elegido
+- Encabezado `modelo` de los prompts: `gpt-6-luna`, elegido con la prueba comparativa
+  (`eval/benchmark_modelos.json`, ver `docs/brief.md#modelo`). Sin cambios en reglas ni esquemas.
+
 ## 2026-12-20 · librería completa (6 prompts + 5 esquemas)
 - Renombrados a los 6 tipos de la pauta: `01_sistema`, `02_especificacion`, `03_contenido`, `04_interfaz`,
   `05_codigo`, `06_evaluacion`.
