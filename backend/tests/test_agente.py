@@ -79,3 +79,8 @@ def test_api_confirmar_y_sesion_invalida():
     assert cliente.post("/api/agente/confirmar", json={"sesion": "x", "confirmar": True}).status_code == 422
     r = cliente.post("/api/agente/confirmar", json={"sesion": "sesion-sin-pendiente", "confirmar": True})
     assert r.json() == {"guardado": False, "lista": None}
+
+
+def test_url_de_upstash_usa_conexion_cifrada():
+    assert memoria.url_segura("redis://default:x@algo.upstash.io:6379\n") == "rediss://default:x@algo.upstash.io:6379"
+    assert memoria.url_segura("redis://localhost:6379") == "redis://localhost:6379"
