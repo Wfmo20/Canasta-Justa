@@ -32,7 +32,11 @@
       ]
     ],
     "extra": {
-      "apiUrl": "https://canasta-justa-111149739894.us-east1.run.app"
-    }
+      "apiUrl": "https://canasta-justa-111149739894.us-east1.run.app",
+      "eas": {
+        "projectId": "8964bb5e-1419-43a1-9de5-589b82e9993c"
+      }
+    },
+    "owner": "wfmo"
   }
 }
