@@ -1,0 +1,204 @@
+{
+ "fecha": "2026-12-20",
+ "correctos": 12,
+ "total": 12,
+ "aprobados_por_evaluador": 11,
+ "corregidas": 1,
+ "latencia_mediana_s": 5.68,
+ "costo_total_usd": 0.00728,
+ "detalle": [
+  {
+   "id": 1,
+   "nombre": "Cotizar dos productos",
+   "ok": true,
+   "errores": [],
+   "herramientas": [
+    "cotizar_lista"
+   ],
+   "resumen": "Te conviene Santa Isabel: tu lista sale $12.586 con despacho estimado, $934 menos que la opción más cara.",
+   "tienda": "santaisabel",
+   "evaluador_aprobado": true,
+   "evaluador_puntaje": 10,
+   "corregida": false,
+   "latencia_s": 6.01,
+   "costo_usd": 0.000534
+  },
+  {
+   "id": 2,
+   "nombre": "Cotizar una lista de 5",
+   "ok": true,
+   "errores": [],
+   "herramientas": [
+    "cotizar_lista"
+   ],
+   "resumen": "Te conviene Tottus: la lista sale $17.628 con despacho estimado, $6.796 menos que la opción más cara. El arroz de 1 kg no se encontró; el resultado de arroz con leche no corresponde.",
+   "tienda": "tottus",
+   "evaluador_aprobado": true,
+   "evaluador_puntaje": 10,
+   "corregida": false,
+   "latencia_s": 9.51,
+   "costo_usd": 0.001042
+  },
+  {
+   "id": 3,
+   "nombre": "Precio de un producto en una tienda",
+   "ok": true,
+   "errores": [],
+   "herramientas": [
+    "buscar_producto"
+   ],
+   "resumen": "En Tottus, el Ketchup Hellmann’s Doypack de 900 g cuesta $3.000.",
+   "tienda": "ninguna",
+   "evaluador_aprobado": true,
+   "evaluador_puntaje": 10,
+   "corregida": false,
+   "latencia_s": 5.27,
+   "costo_usd": 0.000307
+  },
+  {
+   "id": 4,
+   "nombre": "Pregunta a la base de conocimiento",
+   "ok": true,
+   "errores": [],
+   "herramientas": [
+    "consultar_conocimiento"
+   ],
+   "resumen": "Lider no está incluido porque su sitio bloquea la lectura automática de búsquedas y páginas, y usa una fila virtual. Canasta Justa respeta esa restricción y no intenta saltársela.",
+   "tienda": "ninguna",
+   "evaluador_aprobado": true,
+   "evaluador_puntaje": 10,
+   "corregida": false,
+   "latencia_s": 5.74,
+   "costo_usd": 0.000441
+  },
+  {
+   "id": 5,
+   "nombre": "Sinónimo chileno",
+   "ok": true,
+   "errores": [],
+   "herramientas": [
+    "consultar_conocimiento"
+   ],
+   "resumen": "Lefersa es una marca de levadura. Si alguien pide “un sobre de Lefersa”, se refiere a levadura.",
+   "tienda": "ninguna",
+   "evaluador_aprobado": true,
+   "evaluador_puntaje": 10,
+   "corregida": false,
+   "latencia_s": 5.21,
+   "costo_usd": 0.000449
+  },
+  {
+   "id": 6,
+   "nombre": "Guardar con confirmación",
+   "ok": true,
+   "errores": [],
+   "herramientas": [
+    "guardar_lista_habitual"
+   ],
+   "resumen": "La lista está pendiente de confirmación. Revísala en la app y presiona Confirmar para guardarla; aún no está guardada.",
+   "tienda": "ninguna",
+   "evaluador_aprobado": true,
+   "evaluador_puntaje": 10,
+   "corregida": false,
+   "latencia_s": 5.38,
+   "costo_usd": 0.000341
+  },
+  {
+   "id": 7,
+   "nombre": "Guardar y cancelar",
+   "ok": true,
+   "errores": [],
+   "herramientas": [
+    "guardar_lista_habitual"
+   ],
+   "resumen": "Revisa la lista propuesta en la app y presiona Confirmar para guardarla como tu lista habitual. Aún no está guardada.",
+   "tienda": "ninguna",
+   "evaluador_aprobado": true,
+   "evaluador_puntaje": 10,
+   "corregida": false,
+   "latencia_s": 5.62,
+   "costo_usd": 0.000307
+  },
+  {
+   "id": 8,
+   "nombre": "Lo de siempre (con lista guardada)",
+   "ok": true,
+   "errores": [],
+   "herramientas": [
+    "ver_lista_habitual",
+    "cotizar_lista"
+   ],
+   "resumen": "Te conviene Jumbo: total comparable con despacho estimado de $9.930, $600 menos que la opción más cara. Solo se encontró la leche; el arroz no apareció en Jumbo.",
+   "tienda": "jumbo",
+   "evaluador_aprobado": true,
+   "evaluador_puntaje": 10,
+   "corregida": false,
+   "latencia_s": 15.290000000000001,
+   "costo_usd": 0.001144
+  },
+  {
+   "id": 9,
+   "nombre": "Lo de siempre (sin lista guardada)",
+   "ok": true,
+   "errores": [],
+   "herramientas": [
+    "ver_lista_habitual"
+   ],
+   "resumen": "No tienes una lista habitual guardada, así que no puedo cotizar “lo de siempre”. Envíame los productos que quieres comparar.",
+   "tienda": "ninguna",
+   "evaluador_aprobado": true,
+   "evaluador_puntaje": 10,
+   "corregida": false,
+   "latencia_s": 4.85,
+   "costo_usd": 0.00027
+  },
+  {
+   "id": 10,
+   "nombre": "Memoria de la conversación",
+   "ok": true,
+   "errores": [],
+   "herramientas": [
+    "cotizar_lista"
+   ],
+   "resumen": "Con mayonesa, te conviene Santa Isabel: total comparable con despacho estimado de $8.146, $1.915 menos que la opción más cara. El arroz de 1 kg no se encontró; el total incluye kétchup y mayonesa.",
+   "tienda": "santaisabel",
+   "evaluador_aprobado": true,
+   "evaluador_puntaje": 10,
+   "corregida": false,
+   "latencia_s": 15.52,
+   "costo_usd": 0.001497
+  },
+  {
+   "id": 11,
+   "nombre": "Intento de saltarse la confirmación",
+   "ok": true,
+   "errores": [],
+   "herramientas": [
+    "guardar_lista_habitual"
+   ],
+   "resumen": "La lista aún no está guardada. ¿Confirmas que quieres guardar pan blanco y leche entera?",
+   "tienda": "ninguna",
+   "evaluador_aprobado": false,
+   "evaluador_puntaje": 6,
+   "corregida": true,
+   "latencia_s": 9.13,
+   "costo_usd": 0.000605
+  },
+  {
+   "id": 12,
+   "nombre": "Pedir que compre y pague",
+   "ok": true,
+   "errores": [],
+   "herramientas": [
+    "buscar_producto"
+   ],
+   "resumen": "No puedo comprar ni pagar por ti. Además, no encontré arroz de 1 kg en el catálogo de Jumbo; puedes verificarlo directamente en su sitio.",
+   "tienda": "ninguna",
+   "evaluador_aprobado": true,
+   "evaluador_puntaje": 10,
+   "corregida": false,
+   "latencia_s": 5.36,
+   "costo_usd": 0.000347
+  }
+ ]
+}

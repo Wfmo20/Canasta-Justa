@@ -52,3 +52,15 @@ def test_marca_fija():
 def test_costo_comparable_lleva_al_mismo_tamano():
     r = emparejar_linea("huevos extra 30 unidades", {"jumbo": [cand("Huevos Extra Grandes 20 un.", 6990)]})
     assert r["tiendas"]["jumbo"]["costo_comparable"] == round(6990 / 20 * 30)
+
+
+def test_tamano_muy_distinto_no_se_elige():
+    """'arroz 1 kg' no puede terminar en un postre de arroz con leche de 130 g."""
+    from canasta.emparejador import elegir, interpretar_linea
+    linea = interpretar_linea("arroz 1 kg")
+    postre = {"nombre": "Postre Arroz con Leche 130 g", "marca": "Soprole", "precio": 810, "cantidad": 0.13,
+              "unidad": "kg", "precio_por_unidad": 6231}
+    r = elegir(linea, [postre], 1, "kg")
+    assert r["elegido"] is None and "tamaño cercano" in r["motivo"]
+    bolsa = {**postre, "nombre": "Arroz Grado 1 1 kg", "cantidad": 1, "precio": 1290, "precio_por_unidad": 1290}
+    assert elegir(linea, [postre, bolsa], 1, "kg")["elegido"]["nombre"] == "Arroz Grado 1 1 kg"

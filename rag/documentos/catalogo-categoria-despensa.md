@@ -37,11 +37,11 @@ Precios leídos el 2026-12-20 en las páginas públicas de búsqueda de cada tie
 - Más barato por unidad de medida: aCuenta.
 
 ## levadura lefersa 125 g
-- Jumbo: Levadura Lefersa Fresca 500 g (500 g) a $2.750, $5.500 por kg. https://www.jumbo.cl/levadura-fresca-lefersa-500-g/p
+- Jumbo: no encontrado.
 - Santa Isabel: Levadura en Polvo Lefersa Doypack 125 g (125 g) a $2.530, $20.240 por kg. https://www.santaisabel.cl/levadura-en-polvo-lefersa-doypack-125-g/p
 - Tottus: Levadura Seca Lefersa 250 gr (250 g) a $4.590, $18.360 por kg. https://www.tottus.cl/tottus-cl/articulo/155967268/levadura-seca-lefersa-250-gr
 - aCuenta: Levadura Seca 125 g Lefersa (125 g) a $2.250, $18.000 por kg. https://www.acuenta.cl/p/levadura-seca-125-g-lefersa-8855
-- Más barato por unidad de medida: Jumbo.
+- Más barato por unidad de medida: aCuenta.
 
 ## filetes de anchoa
 - Jumbo: Filetes de Anchoas Colle Pietra En Aceite de Oliva 140 g (140 g) a $5.890, $42.071 por kg. https://www.jumbo.cl/filetes-de-anchoas-en-aceite-de-ol/p

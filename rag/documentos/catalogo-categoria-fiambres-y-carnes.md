@@ -9,11 +9,11 @@ leido_en: 2026-12-20
 Precios leídos el 2026-12-20 en las páginas públicas de búsqueda de cada tienda. Para cada producto se muestra el elegido por la app en cada tienda: el más barato por kilo, litro o unidad entre los que corresponden a lo pedido.
 
 ## jamon 500 g
-- Jumbo: Jamón Colonial PF 200 g (200 g) a $2.450, $12.250 por kg. https://www.jumbo.cl/jamon-colonial-pf-200-gr/p
-- Santa Isabel: Jamón Colonial PF 200 g (200 g) a $3.070, $15.350 por kg. https://www.santaisabel.cl/jamon-colonial-pf-200-gr/p
-- Tottus: Jamón Artesanal PF 75 gr (75 g) a $1.000, $13.333 por kg. https://www.tottus.cl/tottus-cl/articulo/153808429/jamon-artesanal-pf-75-g
+- Jumbo: Jamón Pierna La Preferida Corte Pluma 250 g (250 g) a $4.350, $17.400 por kg. https://www.jumbo.cl/jamon-pierna-corte-pluma-la-pref-250g-1872165/p
+- Santa Isabel: Jamón Pierna La Preferida Corte Pluma 250 g (250 g) a $4.170, $16.680 por kg. https://www.santaisabel.cl/jamon-pierna-corte-pluma-250-g/p
+- Tottus: Jamón Artesanal (tamaño no informado) a $2.350. https://www.tottus.cl/tottus-cl/articulo/110609841/jamon-artesanal-san-jorge-200-gr
 - aCuenta: no encontrado.
-- Más barato por unidad de medida: Jumbo.
+- Más barato por unidad de medida: Tottus.
 
 ## tocino
 - Jumbo: Tocino Parrilla Al Vacío 180 g (180 g) a $3.167, $17.594 por kg. https://www.jumbo.cl/tocino-parrilla-jumbo-artesanal-granel-1997134-kg/p

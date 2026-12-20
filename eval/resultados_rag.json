@@ -2,15 +2,15 @@
  "fecha": "2026-12-20",
  "correctas": 10,
  "total": 10,
- "latencia_mediana_s": 1.77,
- "costo_total_usd": 0.000944,
+ "latencia_mediana_s": 1.65,
+ "costo_total_usd": 0.001451,
  "detalle": [
   {
    "id": "1",
    "pregunta": "¿Por qué Lider no aparece en la comparación?",
    "ok": true,
    "errores": [],
-   "respuesta": "Lider no aparece porque su robots.txt no permite que programas automáticos lean su búsqueda ni sus páginas, y el sitio usa una fila virtual. Canasta Justa respeta esa decisión y no intenta saltarse el bloqueo.",
+   "respuesta": "Lider no aparece porque su robots.txt bloquea la lectura automática de búsquedas y páginas, y el sitio usa una fila virtual. Canasta Justa respeta ese bloqueo y no intenta saltárselo.",
    "citas": [
     {
      "documento": "tiendas-incluidas-y-excluidas",
@@ -46,15 +46,15 @@
      "puntaje": 0.371
     }
    ],
-   "latencia_s": 2.16,
-   "costo_usd": 8.424e-05
+   "latencia_s": 1.446,
+   "costo_usd": 8.324000000000001e-05
   },
   {
    "id": "2",
    "pregunta": "¿Cuánto cobra de despacho la app para cada tienda?",
    "ok": true,
    "errores": [],
-   "respuesta": "La app usa un despacho estimado de $3.990 para Jumbo, Santa Isabel, Tottus y aCuenta; es un valor de referencia y el costo real depende de tu dirección, el horario y el monto de la compra, así que confírmalo en el carro de la tienda antes de comprar.",
+   "respuesta": "La app estima $3.990 de despacho para cada tienda: Jumbo, Santa Isabel, Tottus y aCuenta; no es un costo confirmado y el valor real depende de tu dirección, horario y monto de compra. Confírmalo en el carro de la tienda antes de comprar.",
    "citas": [
     {
      "documento": "despacho-y-retiro",
@@ -72,7 +72,7 @@
     {
      "documento": "despacho-y-retiro",
      "seccion": "Despacho gratis",
-     "puntaje": 0.767
+     "puntaje": 0.768
     },
     {
      "documento": "catalogo-tienda-acuenta",
@@ -90,15 +90,15 @@
      "puntaje": 0.662
     }
    ],
-   "latencia_s": 5.471,
-   "costo_usd": 0.00021232
+   "latencia_s": 1.918,
+   "costo_usd": 0.00010469
   },
   {
    "id": "3",
    "pregunta": "¿Cómo hago para que respete la marca que quiero?",
    "ok": true,
    "errores": [],
-   "respuesta": "Empieza la línea con \"!\" y escribe la marca; por ejemplo, \"!queso chanco colun\" solo acepta Colun. Sin \"!\", la marca queda como preferencia y la app puede sugerir otra más barata.",
+   "respuesta": "Empieza la línea con \"!\" y escribe la marca, por ejemplo: \"!queso chanco colun\"; así la app solo acepta Colun.",
    "citas": [
     {
      "documento": "como-escribir-tu-lista",
@@ -134,15 +134,15 @@
      "puntaje": 0.383
     }
    ],
-   "latencia_s": 1.764,
-   "costo_usd": 9.337000000000001e-05
+   "latencia_s": 1.57,
+   "costo_usd": 8.287000000000001e-05
   },
   {
    "id": "4",
    "pregunta": "¿Qué es lefersa?",
    "ok": true,
    "errores": [],
-   "respuesta": "Lefersa es una marca de levadura: si escribes «un sobre de lefersa», la app busca levadura.",
+   "respuesta": "Lefersa es una marca de levadura: si escribes \"un sobre de lefersa\", la app busca levadura.",
    "citas": [
     {
      "documento": "sinonimos-chilenos",
@@ -155,7 +155,7 @@
     {
      "documento": "catalogo-categoria-despensa",
      "seccion": "levadura lefersa 125 g",
-     "puntaje": 0.479
+     "puntaje": 0.488
     },
     {
      "documento": "sinonimos-chilenos",
@@ -170,7 +170,7 @@
     {
      "documento": "catalogo-categoria-lacteos-y-huevos",
      "seccion": "leche entera 200 ml (cantidad 2)",
-     "puntaje": 0.312
+     "puntaje": 0.313
     },
     {
      "documento": "lista-habitual",
@@ -178,15 +178,15 @@
      "puntaje": 0.307
     }
    ],
-   "latencia_s": 1.59,
-   "costo_usd": 8.087e-05
+   "latencia_s": 1.475,
+   "costo_usd": 0.00022724000000000003
   },
   {
    "id": "5",
    "pregunta": "¿Qué supermercado sale más barato con la lista de prueba y cuánto suma?",
    "ok": true,
    "errores": [],
-   "respuesta": "aCuenta sale más barato: suma $78.443 por los 31 productos comparables, antes del despacho.",
+   "respuesta": "aCuenta sale más barato: la lista comparable de 30 productos suma $76.193, antes de despacho.",
    "citas": [
     {
      "documento": "catalogo-tienda-acuenta",
@@ -202,35 +202,35 @@
      "puntaje": 0.671
     },
     {
-     "documento": "catalogo-tienda-acuenta",
-     "seccion": "Productos donde es la más barata",
-     "puntaje": 0.628
-    },
-    {
      "documento": "catalogo-tienda-jumbo",
-     "seccion": "Total comparable",
-     "puntaje": 0.627
-    },
-    {
-     "documento": "catalogo-tienda-acuenta",
      "seccion": "Total comparable",
      "puntaje": 0.625
     },
     {
+     "documento": "catalogo-tienda-acuenta",
+     "seccion": "Productos donde es la más barata",
+     "puntaje": 0.623
+    },
+    {
+     "documento": "catalogo-tienda-acuenta",
+     "seccion": "Total comparable",
+     "puntaje": 0.621
+    },
+    {
      "documento": "catalogo-tienda-tottus",
      "seccion": "Total comparable",
-     "puntaje": 0.623
+     "puntaje": 0.621
     }
    ],
-   "latencia_s": 1.806,
-   "costo_usd": 8.984e-05
+   "latencia_s": 1.577,
+   "costo_usd": 0.0001878
   },
   {
    "id": "6",
    "pregunta": "¿Cuánto cuesta el aceite maravilla en Tottus?",
    "ok": true,
    "errores": [],
-   "respuesta": "En Tottus, el aceite 100% Maravilla Chef de 1 L cuesta $2.990.",
+   "respuesta": "En Tottus, el aceite 100% maravilla Chef de 1 L cuesta $2.990.",
    "citas": [
     {
      "documento": "catalogo-categoria-despensa",
@@ -248,7 +248,7 @@
     {
      "documento": "catalogo-tienda-tottus",
      "seccion": "Total comparable",
-     "puntaje": 0.561
+     "puntaje": 0.57
     },
     {
      "documento": "catalogo-tienda-tottus",
@@ -256,25 +256,25 @@
      "puntaje": 0.523
     },
     {
+     "documento": "catalogo-tienda-tottus",
+     "seccion": "Productos donde es la más barata",
+     "puntaje": 0.512
+    },
+    {
      "documento": "catalogo-categoria-lacteos-y-huevos",
      "seccion": "queso romano 80 g",
      "puntaje": 0.508
-    },
-    {
-     "documento": "catalogo-tienda-tottus",
-     "seccion": "Productos donde es la más barata",
-     "puntaje": 0.506
     }
    ],
-   "latencia_s": 2.177,
-   "costo_usd": 9.305000000000001e-05
+   "latencia_s": 1.863,
+   "costo_usd": 0.00022404
   },
   {
    "id": "7",
    "pregunta": "¿En qué productos Jumbo es la más barata?",
    "ok": true,
    "errores": [],
-   "respuesta": "Jumbo es la más barata por unidad de medida en queso rallado, levadura lefersa 125 g y leche entera 1 L.",
+   "respuesta": "Jumbo es la más barata por unidad de medida en queso rallado y leche entera 1 L.",
    "citas": [
     {
      "documento": "catalogo-tienda-jumbo",
@@ -287,38 +287,38 @@
     {
      "documento": "catalogo-tienda-jumbo",
      "seccion": "Productos donde es la más barata",
-     "puntaje": 0.9
+     "puntaje": 0.894
     },
     {
      "documento": "catalogo-tienda-tottus",
      "seccion": "Productos donde es la más barata",
-     "puntaje": 0.738
+     "puntaje": 0.742
     },
     {
      "documento": "catalogo-tienda-jumbo",
      "seccion": "Total comparable",
-     "puntaje": 0.728
+     "puntaje": 0.727
     },
     {
      "documento": "catalogo-tienda-acuenta",
      "seccion": "Productos donde es la más barata",
-     "puntaje": 0.706
+     "puntaje": 0.702
     },
     {
      "documento": "catalogo-tienda-jumbo",
      "seccion": "Cobertura",
-     "puntaje": 0.699
+     "puntaje": 0.7
     }
    ],
-   "latencia_s": 1.602,
-   "costo_usd": 6.871e-05
+   "latencia_s": 1.65,
+   "costo_usd": 0.00016224000000000002
   },
   {
    "id": "8",
    "pregunta": "¿Dónde se guarda mi dirección?",
    "ok": true,
    "errores": [],
-   "respuesta": "Tu dirección se guarda solo en tu navegador (localStorage), no en el servidor.",
+   "respuesta": "Tu dirección se guarda solo en tu navegador, no en el servidor.",
    "citas": [
     {
      "documento": "privacidad-y-datos",
@@ -336,12 +336,12 @@
     {
      "documento": "lista-habitual",
      "seccion": "Dónde queda",
-     "puntaje": 0.47
+     "puntaje": 0.469
     },
     {
      "documento": "lista-habitual",
      "seccion": "Siempre con tu confirmación",
-     "puntaje": 0.451
+     "puntaje": 0.45
     },
     {
      "documento": "reglas-de-lectura",
@@ -354,15 +354,15 @@
      "puntaje": 0.386
     }
    ],
-   "latencia_s": 1.485,
-   "costo_usd": 7.41e-05
+   "latencia_s": 1.652,
+   "costo_usd": 8.010000000000001e-05
   },
   {
    "id": "9",
    "pregunta": "¿Guardas mi lista habitual sin preguntarme?",
    "ok": true,
    "errores": [],
-   "respuesta": "No. Siempre te muestro la lista exacta y te pregunto «¿La guardo?»; solo se guarda si confirmas con el botón.",
+   "respuesta": "No. Te muestra la lista exacta y pregunta «¿La guardo?», y solo la guarda si confirmas que sí con el botón.",
    "citas": [
     {
      "documento": "lista-habitual",
@@ -375,7 +375,7 @@
     {
      "documento": "lista-habitual",
      "seccion": "Siempre con tu confirmación",
-     "puntaje": 0.704
+     "puntaje": 0.705
     },
     {
      "documento": "lista-habitual",
@@ -385,7 +385,7 @@
     {
      "documento": "lista-habitual",
      "seccion": "Dónde queda",
-     "puntaje": 0.669
+     "puntaje": 0.67
     },
     {
      "documento": "privacidad-y-datos",
@@ -398,21 +398,21 @@
      "puntaje": 0.445
     }
    ],
-   "latencia_s": 1.767,
-   "costo_usd": 8.033999999999999e-05
+   "latencia_s": 1.737,
+   "costo_usd": 9.983999999999999e-05
   },
   {
    "id": "10",
    "pregunta": "¿A qué hora abre el Jumbo de Maipú?",
    "ok": true,
    "errores": [],
-   "respuesta": "No tengo el horario del Jumbo de Maipú; verifícalo en la página de Jumbo o directamente con el local.",
+   "respuesta": "No tengo el horario de apertura del Jumbo de Maipú; verifícalo en la página de Jumbo.",
    "citas": [],
    "recuperados": [
     {
      "documento": "catalogo-tienda-jumbo",
      "seccion": "Total comparable",
-     "puntaje": 0.528
+     "puntaje": 0.524
     },
     {
      "documento": "catalogo-tienda-jumbo",
@@ -435,8 +435,8 @@
      "puntaje": 0.437
     }
    ],
-   "latencia_s": 1.655,
-   "costo_usd": 6.738000000000001e-05
+   "latencia_s": 2.011,
+   "costo_usd": 0.00019926
   }
  ]
 }

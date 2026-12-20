@@ -10,7 +10,7 @@ leido_en: 2026-12-20
 Santa Isabel tuvo 35 de los 40 productos de la lista de prueba en el catálogo del 2026-12-20. No se encontró: queso romano 80 g, tomate malla, cebollin, ajo malla, filetes de anchoa.
 
 ## Total comparable
-En los 31 productos que tienen las 4 tiendas, Santa Isabel suma $82.665 (puesto 3 de 4; 1 es la más barata), antes de despacho. Ranking: aCuenta $78.443, Tottus $79.081, Santa Isabel $82.665, Jumbo $89.281.
+En los 30 productos que tienen las 4 tiendas, Santa Isabel suma $80.135 (puesto 3 de 4; 1 es la más barata), antes de despacho. Ranking: aCuenta $76.193, Tottus $78.350, Santa Isabel $80.135, Jumbo $88.593.
 
 ## Productos donde es la más barata
 Santa Isabel es la más barata por unidad de medida en 6 productos: pan blanco, pan de linaza 600 g, queso chanco laminado, queso mantecoso laminado, aceite maravilla 1 L, ketchup.

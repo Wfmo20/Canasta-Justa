@@ -32,7 +32,10 @@ def test_tope_diario_corta_las_llamadas(monkeypatch):
     from canasta import llm
     monkeypatch.setenv("OPENAI_API_KEY", "clave-de-prueba")
     monkeypatch.setenv("TOPE_DIARIO_USD", "0.01")
-    monkeypatch.setattr(llm, "_gasto", {})
+    from canasta import memoria
+    monkeypatch.setattr(memoria, "memoria", lambda: memoria.Memoria())
+    m = memoria.Memoria()
+    monkeypatch.setattr(memoria, "memoria", lambda: m)
     llm.registrar_gasto(0.02)
     with pytest.raises(llm.TopeAlcanzado):
         llamar("gpt-6-luna", "s", "u", {"type": "object"}, "x")

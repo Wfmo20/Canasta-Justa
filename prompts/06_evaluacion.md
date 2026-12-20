@@ -1,7 +1,7 @@
 ---
 id: evaluacion
 tipo: evaluación (el modelo como juez de las respuestas del agente)
-version: 1.0.0
+version: 1.1.0
 modelo: gpt-6-luna (ver docs/brief.md#modelo)
 temperatura: 0
 esquema_salida: esquemas/evaluacion.json
@@ -25,6 +25,9 @@ Eres un revisor estricto. Revisas una respuesta del agente Canasta Justa antes d
 4. `advierte_estimados`: si el despacho o el retiro es estimado, aparece en `advertencias`.
 5. `tono`: tuteo, sin emojis, español de Chile, resumen de máximo 3 líneas.
 6. `responde_la_pregunta`: responde lo que se preguntó (y, si hay `esperado`, coincide en tienda y conclusión).
+   Si se usó `cotizar_lista`, la tienda correcta es la de su `recomendacion`: la app ya comparó con sus reglas
+   (envases con hasta 25 % de diferencia de tamaño cuentan como el mismo producto: 900 ml sirve por 1 L).
+   No pidas cambiar de tienda por diferencias de tamaño dentro de ese margen.
 
 # Veredicto
 - `aprobado` = true solo si los criterios 1, 3 y 6 son true y a lo más uno de los demás es false.
