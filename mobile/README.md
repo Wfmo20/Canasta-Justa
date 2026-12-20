@@ -22,7 +22,9 @@ npx expo start        # escanea el QR con la app Expo Go (Android) o la cámara 
 npx eas-cli login --device --non-interactive   # se aprueba con un código en expo.dev
 npx eas-cli build -p android --profile preview  # perfil "preview" de eas.json: buildType apk
 ```
-El enlace de descarga del APK queda en el README principal.
+**APK 1.0.0 (20-12-2026):** https://expo.dev/artifacts/eas/gUsoEqM3cjhvifXsZVJKF8gGmTR4rzEju3215uVz938.apk
+(build: https://expo.dev/accounts/wfmo/projects/canasta-justa/builds/e08bbfdf-7206-44d1-ad75-f9848aa17aa5).
+Para instalarlo, Android pide permitir "instalar apps de origen desconocido" para el navegador.
 
 ## Revisión
 - `npx expo-doctor`: 20/20.

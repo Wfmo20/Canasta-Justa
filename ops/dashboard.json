@@ -1,0 +1,310 @@
+{
+ "displayName": "Canasta Justa · operación",
+ "mosaicLayout": {
+  "columns": 12,
+  "tiles": [
+   {
+    "xPos": 0,
+    "yPos": 0,
+    "width": 6,
+    "height": 4,
+    "widget": {
+     "title": "Peticiones por resultado (2xx, 4xx, 5xx)",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"run.googleapis.com/request_count\" resource.type=\"cloud_run_revision\" resource.label.\"service_name\"=\"canasta-justa\"",
+          "aggregation": {
+           "alignmentPeriod": "300s",
+           "perSeriesAligner": "ALIGN_RATE",
+           "crossSeriesReducer": "REDUCE_SUM",
+           "groupByFields": [
+            "metric.label.response_code_class"
+           ]
+          }
+         }
+        },
+        "plotType": "STACKED_BAR"
+       }
+      ],
+      "yAxis": {
+       "label": "pet/s",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "xPos": 6,
+    "yPos": 0,
+    "width": 6,
+    "height": 4,
+    "widget": {
+     "title": "Latencia del servicio p50 / p95 (ms) · SLO p95 < 1.000 ms en cotizar",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"run.googleapis.com/request_latencies\" resource.type=\"cloud_run_revision\" resource.label.\"service_name\"=\"canasta-justa\"",
+          "aggregation": {
+           "alignmentPeriod": "300s",
+           "perSeriesAligner": "ALIGN_DELTA",
+           "crossSeriesReducer": "REDUCE_PERCENTILE_50",
+           "groupByFields": []
+          }
+         }
+        },
+        "plotType": "LINE",
+        "legendTemplate": "p50"
+       },
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"run.googleapis.com/request_latencies\" resource.type=\"cloud_run_revision\" resource.label.\"service_name\"=\"canasta-justa\"",
+          "aggregation": {
+           "alignmentPeriod": "300s",
+           "perSeriesAligner": "ALIGN_DELTA",
+           "crossSeriesReducer": "REDUCE_PERCENTILE_95",
+           "groupByFields": []
+          }
+         }
+        },
+        "plotType": "LINE",
+        "legendTemplate": "p95"
+       }
+      ],
+      "yAxis": {
+       "label": "ms",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "xPos": 0,
+    "yPos": 4,
+    "width": 6,
+    "height": 4,
+    "widget": {
+     "title": "Latencia de la IA p95 por tipo (s) · SLO agente p95 < 15 s",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"logging.googleapis.com/user/cj_ia_latencia_s\" resource.type=\"cloud_run_revision\" resource.label.\"service_name\"=\"canasta-justa\"",
+          "aggregation": {
+           "alignmentPeriod": "300s",
+           "perSeriesAligner": "ALIGN_DELTA",
+           "crossSeriesReducer": "REDUCE_PERCENTILE_95",
+           "groupByFields": [
+            "metric.label.evento"
+           ]
+          }
+         }
+        },
+        "plotType": "LINE"
+       }
+      ],
+      "yAxis": {
+       "label": "s",
+       "scale": "LINEAR"
+      },
+      "thresholds": [
+       {
+        "value": 15,
+        "label": "SLO agente"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "xPos": 6,
+    "yPos": 4,
+    "width": 6,
+    "height": 4,
+    "widget": {
+     "title": "Llamadas a la IA por tipo",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"logging.googleapis.com/user/cj_ia_llamadas\" resource.type=\"cloud_run_revision\" resource.label.\"service_name\"=\"canasta-justa\"",
+          "aggregation": {
+           "alignmentPeriod": "3600s",
+           "perSeriesAligner": "ALIGN_SUM",
+           "crossSeriesReducer": "REDUCE_SUM",
+           "groupByFields": [
+            "metric.label.evento"
+           ]
+          }
+         }
+        },
+        "plotType": "STACKED_BAR"
+       }
+      ],
+      "yAxis": {
+       "label": "llamadas/h",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "xPos": 0,
+    "yPos": 8,
+    "width": 6,
+    "height": 4,
+    "widget": {
+     "title": "Costo medio por llamada (US$)",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"logging.googleapis.com/user/cj_ia_costo_usd\" resource.type=\"cloud_run_revision\" resource.label.\"service_name\"=\"canasta-justa\"",
+          "aggregation": {
+           "alignmentPeriod": "3600s",
+           "perSeriesAligner": "ALIGN_DELTA",
+           "crossSeriesReducer": "REDUCE_MEAN",
+           "groupByFields": [
+            "metric.label.evento"
+           ]
+          }
+         }
+        },
+        "plotType": "LINE"
+       }
+      ],
+      "yAxis": {
+       "label": "US$",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "xPos": 6,
+    "yPos": 8,
+    "width": 6,
+    "height": 4,
+    "widget": {
+     "title": "Tokens medios por llamada (entrada / salida)",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"logging.googleapis.com/user/cj_ia_tokens_entrada\" resource.type=\"cloud_run_revision\" resource.label.\"service_name\"=\"canasta-justa\"",
+          "aggregation": {
+           "alignmentPeriod": "3600s",
+           "perSeriesAligner": "ALIGN_DELTA",
+           "crossSeriesReducer": "REDUCE_MEAN",
+           "groupByFields": [
+            "metric.label.evento"
+           ]
+          }
+         }
+        },
+        "plotType": "LINE",
+        "legendTemplate": "entrada ${metric.label.evento}"
+       },
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"logging.googleapis.com/user/cj_ia_tokens_salida\" resource.type=\"cloud_run_revision\" resource.label.\"service_name\"=\"canasta-justa\"",
+          "aggregation": {
+           "alignmentPeriod": "3600s",
+           "perSeriesAligner": "ALIGN_DELTA",
+           "crossSeriesReducer": "REDUCE_MEAN",
+           "groupByFields": [
+            "metric.label.evento"
+           ]
+          }
+         }
+        },
+        "plotType": "LINE",
+        "legendTemplate": "salida ${metric.label.evento}"
+       }
+      ],
+      "yAxis": {
+       "label": "tokens",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "xPos": 0,
+    "yPos": 12,
+    "width": 6,
+    "height": 4,
+    "widget": {
+     "title": "Errores de la IA (modelo caído o tope diario)",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"logging.googleapis.com/user/cj_ia_errores\" resource.type=\"cloud_run_revision\" resource.label.\"service_name\"=\"canasta-justa\"",
+          "aggregation": {
+           "alignmentPeriod": "3600s",
+           "perSeriesAligner": "ALIGN_SUM",
+           "crossSeriesReducer": "REDUCE_SUM",
+           "groupByFields": [
+            "metric.label.tipo"
+           ]
+          }
+         }
+        },
+        "plotType": "STACKED_BAR"
+       }
+      ],
+      "yAxis": {
+       "label": "errores/h",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "xPos": 6,
+    "yPos": 12,
+    "width": 6,
+    "height": 4,
+    "widget": {
+     "title": "Instancias activas (min 0, max 2)",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"run.googleapis.com/container/instance_count\" resource.type=\"cloud_run_revision\" resource.label.\"service_name\"=\"canasta-justa\"",
+          "aggregation": {
+           "alignmentPeriod": "300s",
+           "perSeriesAligner": "ALIGN_MAX",
+           "crossSeriesReducer": "REDUCE_SUM",
+           "groupByFields": [
+            "metric.label.state"
+           ]
+          }
+         }
+        },
+        "plotType": "LINE"
+       }
+      ],
+      "yAxis": {
+       "label": "instancias",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   }
+  ]
+ }
+}
