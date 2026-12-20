@@ -43,3 +43,22 @@ def test_producto_fuera_del_catalogo_no_inventa():
 
 def test_lista_vacia():
     assert cliente.post("/api/cotizar", json={"lista": "   \n  "}).status_code == 422
+
+
+def test_cotizar_en_streaming():
+    import json
+    with cliente.stream("POST", "/api/cotizar/stream", json={"lista": "aceite maravilla 1 L\nketchup"}) as r:
+        assert r.status_code == 200
+        eventos = [json.loads(x) for x in r.iter_lines() if x]
+    tipos = [e["tipo"] for e in eventos]
+    assert tipos == ["inicio", "linea", "linea", "resumen", "fin"]
+    assert eventos[0]["total"] == 2
+    assert eventos[3]["recomendacion"]["tienda"]
+
+
+def test_ajustes_tiendas_y_jumbo_prime():
+    r = cliente.post("/api/cotizar", json={"lista": "aceite maravilla 1 L", "tiendas": ["jumbo", "tottus"],
+                                           "jumbo_prime": True}).json()
+    assert set(r["lineas"][0]["tiendas"]) == {"jumbo", "tottus"}
+    jumbo = next(t for t in r["resumen"] if t["tienda"] == "jumbo")
+    assert jumbo["despacho"]["costo"] == 0

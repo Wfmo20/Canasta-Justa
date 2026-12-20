@@ -115,7 +115,10 @@ def leer_acuenta(html: str, maximo: int = 10):
         if o.get("sku") in vistos or o.get("isAvailable") is False:
             continue
         vistos.add(o.get("sku"))
-        cantidad, unidad = normalizar_unidad(o.get("subQty"), o.get("subUnit"))
+        # Si el nombre trae el tamaño ("620 g") manda el nombre: el dato propio de aCuenta a veces dice "1 un"
+        cantidad, unidad = tamano_desde_nombre(o["name"])
+        if cantidad is None:
+            cantidad, unidad = normalizar_unidad(o.get("subQty"), o.get("subUnit"))
         url = f"https://www.acuenta.cl/p/{o['slug']}" if o.get("slug") else None
         productos.append(_producto("acuenta", o["name"], o.get("brand"), o["price"], url,
                                    o.get("previousPrice"), cantidad, unidad, sku=o.get("sku")))

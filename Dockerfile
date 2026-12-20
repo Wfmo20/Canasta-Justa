@@ -1,7 +1,16 @@
-# Canasta Justa: backend FastAPI para Cloud Run.
+# Canasta Justa: web React (PWA) + backend FastAPI en un solo contenedor para Cloud Run.
 # Construir:  docker build -t canasta-justa .
-# Correr:     docker run -p 8080:8080 canasta-justa   ->  http://localhost:8080/api/health
+# Correr:     docker run -p 8080:8080 canasta-justa   ->  http://localhost:8080  y  /api/health
 
+# ---------- Etapa 1: compilar la web ----------
+FROM node:22-slim AS web
+WORKDIR /web
+COPY frontend/package.json frontend/package-lock.json ./
+RUN npm ci
+COPY frontend/ ./
+RUN npm run build
+
+# ---------- Etapa 2: backend que también sirve la web ----------
 FROM python:3.12-slim
 
 # uv instala las dependencias exactamente como en uv.lock (imagen reproducible)
@@ -24,6 +33,7 @@ RUN uv sync --frozen --no-dev --no-install-project
 COPY backend/canasta ./canasta
 COPY config /app/config
 COPY data/catalogo /app/data/catalogo
+COPY --from=web /web/dist /app/frontend/dist
 
 # Usuario sin privilegios
 RUN useradd --create-home canasta && chown -R canasta /app
