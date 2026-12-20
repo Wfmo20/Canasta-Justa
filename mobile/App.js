@@ -1,6 +1,6 @@
 import { StatusBar } from 'expo-status-bar'
 import { useEffect, useRef, useState } from 'react'
-import { BackHandler, Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native'
+import { BackHandler, Image, KeyboardAvoidingView, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native'
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context'
 import { borrarTodo, cotizar, guardar, leerGuardado, olvidar } from './src/api'
 import Ajustes from './src/pantallas/Ajustes'
@@ -78,7 +78,9 @@ function Pantallas() {
           <Text style={s.lema}>Tu lista, al mejor precio de Santiago</Text>
         </View>
       </View>
-      <ScrollView ref={scroll} contentContainerStyle={{ padding: espacio[4], paddingBottom: 72 + bordes.bottom }} keyboardShouldPersistTaps="handled">
+      {/* Android dibuja de borde a borde: sin esto, el teclado tapa lo que se escribe */}
+      <KeyboardAvoidingView style={{ flex: 1 }} behavior="padding">
+      <ScrollView ref={scroll} contentContainerStyle={{ padding: espacio[4], paddingBottom: 72 + bordes.bottom }} keyboardShouldPersistTaps="handled" nestedScrollEnabled>
         {pantalla === 'lista' && <MiLista texto={texto} setTexto={setTexto} onCotizar={onCotizar} cotizando={cotizacion.estado === 'cargando'} />}
         {pantalla === 'resultado' && <Resultado cotizacion={cotizacion} onReintentar={onCotizar} onIrALista={() => ir('lista')}
           onVerDetalle={(i) => { setSeleccion(i); ir('detalle') }} />}
@@ -87,6 +89,7 @@ function Pantallas() {
         {pantalla === 'ajustes' && <Ajustes ajustes={ajustes} setAjustes={setAjustes}
           onBorrar={async () => { await olvidar().catch(() => {}); await borrarTodo(); setTexto(''); setAjustes(AJUSTES) }} />}
       </ScrollView>
+      </KeyboardAvoidingView>
       <View style={[s.pestanas, { paddingBottom: bordes.bottom }]} accessibilityRole="tablist">
         {PESTANAS.map(([id, nombre]) => (
           <Pressable key={id} accessibilityRole="tab" accessibilityState={{ selected: pantalla === id }} onPress={() => ir(id)} style={s.pestana}>
