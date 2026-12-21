@@ -11,8 +11,8 @@ Tarea final individual · Certificado AI Context & Vibe Engineering 2026 (UAI).
 |---|---|
 | Web pública (PWA instalable) | https://canasta-justa-111149739894.us-east1.run.app |
 | Salud del backend | https://canasta-justa-111149739894.us-east1.run.app/api/health |
-| App Android (APK) | https://expo.dev/artifacts/eas/7CoriKToKMtEwEMw5ld3lctvkmN23C735kGtuEUSctY.apk |
-| Build en Expo | https://expo.dev/accounts/wfmo/projects/canasta-justa/builds/0093c51d-88af-4e48-a769-df001c73f87c |
+| App Android (APK) | https://expo.dev/artifacts/eas/57wjQej1vHBibhtQss13mnetaF89w93P-UHJIByy4MQ.apk |
+| Build en Expo | https://expo.dev/accounts/wfmo/projects/canasta-justa/builds/a22ed693-edc6-42c7-a5f2-838dbaf55df5 |
 | Hoja para probar (QR del APK y de la web + tareas) | `docs/hoja_prueba.pdf` |
 | Panel de operación | Cloud Monitoring → Paneles → "Canasta Justa · operación" (definición en `ops/dashboard.json`) |
 | Informe (PDF, 4 páginas) | `docs/informe.pdf` |
