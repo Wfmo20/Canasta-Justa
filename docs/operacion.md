@@ -32,7 +32,7 @@ Creados en Cloud Monitoring → Servicios → "Canasta Justa (Cloud Run)":
 | Latencia | **95 %** de peticiones bajo **1 s** | 28 días | `request_latencies` entre 0 y 1.000 ms |
 | Agente (en el panel) | p95 de un mensaje **< 15 s** | — | `cj_ia_latencia_s` con evento `agente` |
 
-Medido el 20-12-2026: cotizar tarda 0,2 s; el agente, 5 a 7,5 s por mensaje (mediana 5,7 s en los 12 casos); una
+Medido el 20-12-2026: cotizar tarda 0,2 s; el agente, 5 a 7,5 s por mensaje (mediana 6,8 s en los 12 casos tras ampliar el catálogo); una
 pregunta a la base de conocimiento, 1,7 s; leer una foto, 2,8 s. **Ojo:** el SLO de 1 s cuenta todas las peticiones,
 incluidas las del agente, que tardan más. Se cumple mientras las llamadas a la IA sean menos del 5 % del tráfico; si
 no, conviene separar el SLO por ruta.
@@ -61,22 +61,23 @@ Costos **medidos** con las pruebas de `eval/`:
 
 | Acción | Modelo | Costo medido | Fuente |
 |---|---|---|---|
-| Un mensaje al agente (con herramientas y evaluador) | gpt-6-luna | US$0,00052 | `eval/resultados_agente.json` (14 mensajes) |
-| Una pregunta a la base de conocimiento | gpt-6-luna + text-embedding-3-small | US$0,00015 | `eval/resultados_rag.json` |
+| Un mensaje al agente (con herramientas y evaluador) | gpt-6-luna | US$0,00055 | `eval/resultados_agente.json` (14 mensajes) |
+| Una pregunta a la base de conocimiento | gpt-6-luna + text-embedding-3-small | US$0,00019 | `eval/resultados_rag.json` |
 | Leer una foto | gpt-6-luna | US$0,00014 | `eval/resultados_fotos_none.json` |
 | Cotizar | sin IA | US$0 | — |
-| Reconstruir el índice del RAG (20 fichas) | text-embedding-3-small | US$0,0003 | `scripts/construir_indice.py` |
+| Reconstruir el índice del RAG (22 fichas) | text-embedding-3-small | US$0,0008 | `scripts/construir_indice.py` |
 | 3 imágenes de identidad (una vez) | gpt-image-2 | US$0,148 | `assets/imagenes.json` |
 
 **Costo por conversación** (supuesto: 4 mensajes al agente + 1 foto + 1 pregunta):
-4 × 0,00052 + 0,00014 + 0,00015 ≈ **US$0,0024**, es decir, unas 420 conversaciones por dólar.
+4 × 0,00055 + 0,00014 + 0,00019 ≈ **US$0,0025**, es decir, unas 390 conversaciones por dólar
+(medido de nuevo tras ampliar el catálogo a 150 productos; antes era US$0,0024).
 
 **Costo por mes:**
 
 | Escenario | Conversaciones/mes | IA | Cloud Run | Redis (Upstash) | Total |
 |---|---|---|---|---|---|
-| Curso y demo | 100 | US$0,24 | ≈ US$0 (min 0, se apaga sin tráfico) | plan gratuito | **≈ US$0,25** |
-| 30 familias, 2 compras por semana, 4 conversaciones cada una | 1.000 | US$2,40 | ≈ US$0–1 | plan gratuito | **≈ US$3** |
+| Curso y demo | 100 | US$0,25 | ≈ US$0 (min 0, se apaga sin tráfico) | plan gratuito | **≈ US$0,25** |
+| 30 familias, 2 compras por semana, 4 conversaciones cada una | 1.000 | US$2,54 | ≈ US$0–1 | plan gratuito | **≈ US$3** |
 | Máximo posible de IA por el tope diario | — | US$0,50 × 30 = **US$15** | | | tope duro |
 
 Cloud Run cobra solo mientras atiende (CPU asignada durante la petición, 512 MiB, máximo 2 instancias).

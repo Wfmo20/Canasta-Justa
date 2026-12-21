@@ -7,6 +7,8 @@ import { Boton, e, Tarjeta } from '../componentes'
 import { LISTA_EJEMPLO } from '../ejemplo'
 import { color, espacio, radio } from '../tema'
 
+const MAXIMO = 4000
+
 // Achica la foto a 1280 px de ancho como máximo y la devuelve en base64 (JPEG)
 async function prepararFoto(asset) {
   const ctx = ImageManipulator.manipulate(asset.uri)
@@ -19,6 +21,9 @@ async function prepararFoto(asset) {
 export default function MiLista({ texto, setTexto, onCotizar, cotizando }) {
   const [foto, setFoto] = useState({ estado: 'inicio' }) // inicio | leyendo | revisar | error
   const productos = texto.split('\n').filter((l) => l.trim()).length
+  // Mismo límite que el servidor (backend/canasta/api.py): 4.000 caracteres, unos 150 a 250 productos
+  const largo = texto.length
+  const demasiado = largo > MAXIMO
 
   async function sacarFoto(desdeGaleria) {
     const permiso = desdeGaleria ? await ImagePicker.requestMediaLibraryPermissionsAsync()
@@ -89,9 +94,15 @@ export default function MiLista({ texto, setTexto, onCotizar, cotizando }) {
           <Text style={[e.texto, { textAlign: 'center', marginVertical: espacio[2] }]}>Tu lista está vacía. Escríbela, sácale una foto o prueba con una de ejemplo.</Text>
           <Boton titulo="Cargar lista de ejemplo (40 productos)" tipo="secundario" onPress={() => setTexto(LISTA_EJEMPLO)} />
         </Tarjeta>
-      ) : <Text style={e.suave}>{productos} {productos === 1 ? 'producto' : 'productos'}</Text>}
+      ) : (
+        <Text style={demasiado ? e.error : e.suave} accessibilityLiveRegion="polite">
+          {productos} {productos === 1 ? 'producto' : 'productos'}
+          {largo > MAXIMO * 0.75 ? ` · ${largo.toLocaleString('es-CL')} de ${MAXIMO.toLocaleString('es-CL')} caracteres` : ''}
+          {demasiado ? '. La lista es demasiado larga: divídela en dos cotizaciones.' : ''}
+        </Text>
+      )}
 
-      <Boton titulo={cotizando ? 'Cotizando…' : 'Cotizar'} cargando={cotizando} deshabilitado={productos === 0} onPress={onCotizar} />
+      <Boton titulo={cotizando ? 'Cotizando…' : 'Cotizar'} cargando={cotizando} deshabilitado={productos === 0 || demasiado} onPress={onCotizar} />
       {productos > 0 && <Boton titulo="Borrar lista" tipo="texto" onPress={() => setTexto('')} />}
     </View>
   )

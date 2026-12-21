@@ -76,6 +76,7 @@ label { display: block; font-size: var(--texto-s); margin-bottom: var(--espacio-
 .opcion { display: flex; align-items: center; gap: var(--espacio-2); font-size: var(--texto-m); padding: var(--espacio-1) 0; }
 .opcion input { width: 1.2rem; height: 1.2rem; accent-color: var(--color-marca); }
 .contador { color: var(--color-texto-suave); font-size: var(--texto-s); }
+.contador.error { color: var(--color-error); font-weight: 600; }
 
 /* Botones */
 .acciones { display: flex; flex-wrap: wrap; gap: var(--espacio-3); align-items: center; margin: var(--espacio-4) 0; }

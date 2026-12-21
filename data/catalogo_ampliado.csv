@@ -1,0 +1,111 @@
+producto,cantidad,categoria
+yogur frutilla,1,lacteos y huevos
+yogur natural,1,lacteos y huevos
+leche descremada 1 L,1,lacteos y huevos
+leche sin lactosa 1 L,1,lacteos y huevos
+mantequilla 250 g,1,lacteos y huevos
+margarina,1,lacteos y huevos
+crema de leche,1,lacteos y huevos
+leche condensada,1,lacteos y huevos
+manjar 1 kg,1,lacteos y huevos
+queso crema,1,lacteos y huevos
+quesillo,1,lacteos y huevos
+huevos 12 unidades,1,lacteos y huevos
+arroz grado 1 1 kg,1,despensa
+arroz integral,1,despensa
+fideos spaghetti 400 g,1,despensa
+fideos corbata,1,despensa
+harina 1 kg,1,despensa
+azucar 1 kg,1,despensa
+sal de mesa 1 kg,1,despensa
+aceite de oliva,1,despensa
+aceite vegetal 1 L,1,despensa
+cafe instantaneo,1,despensa
+te en bolsitas,1,despensa
+cacao en polvo,1,despensa
+avena,1,despensa
+cereal de desayuno,1,despensa
+mermelada,1,despensa
+miel,1,despensa
+atun en lata,1,despensa
+jurel en lata,1,despensa
+porotos,1,despensa
+lentejas,1,despensa
+garbanzos,1,despensa
+pure de tomate,1,despensa
+salsa de tomate,1,despensa
+choclo en lata,1,despensa
+arvejas congeladas,1,despensa
+mostaza,1,despensa
+vinagre,1,despensa
+oregano,1,despensa
+comino,1,despensa
+caldo en cubos,1,despensa
+sopa instantanea,1,despensa
+galletas de agua,1,despensa
+galletas de soda,1,despensa
+chocolate en barra,1,despensa
+mani salado,1,despensa
+pure instantaneo,1,despensa
+polvo de hornear,1,despensa
+crema chantilly,1,despensa
+gelatina,1,despensa
+flan,1,despensa
+carne molida,1,fiambres y carnes
+pechuga de pollo,1,fiambres y carnes
+trutro de pollo,1,fiambres y carnes
+lomo vetado,1,fiambres y carnes
+posta negra,1,fiambres y carnes
+chuleta de cerdo,1,fiambres y carnes
+longaniza,1,fiambres y carnes
+vienesas,1,fiambres y carnes
+hamburguesas,1,fiambres y carnes
+jamon de pavo,1,fiambres y carnes
+pescado congelado,1,fiambres y carnes
+manzana,1,verduras
+platano,1,verduras
+naranja,1,verduras
+limon,1,verduras
+palta,1,verduras
+zanahoria,1,verduras
+cebolla,1,verduras
+zapallo italiano,1,verduras
+pepino,1,verduras
+brocoli,1,verduras
+espinaca,1,verduras
+choclo,1,verduras
+pera,1,verduras
+uva,1,verduras
+frutilla,1,verduras
+agua mineral 1.5 L,1,bebidas
+agua con gas,1,bebidas
+bebida cola 3 L,1,bebidas
+bebida zero 1.5 L,1,bebidas
+jugo en polvo,1,bebidas
+nectar durazno,1,bebidas
+cerveza lata,1,bebidas
+vino tinto,1,bebidas
+energetica,1,bebidas
+detergente liquido 3 L,1,hogar
+lavalozas,1,hogar
+cloro,1,hogar
+limpiador de piso,1,hogar
+suavizante,1,hogar
+esponjas,1,hogar
+bolsas de basura,1,hogar
+servilletas,1,hogar
+papel aluminio,1,hogar
+film plastico,1,hogar
+desodorante ambiental,1,hogar
+shampoo,1,cuidado personal
+acondicionador,1,cuidado personal
+jabon,1,cuidado personal
+pasta de dientes,1,cuidado personal
+cepillo de dientes,1,cuidado personal
+desodorante,1,cuidado personal
+panales,1,cuidado personal
+toallas humedas,1,cuidado personal
+toallas higienicas,1,cuidado personal
+alimento para perro,1,mascotas
+alimento para gato,1,mascotas
+arena para gato,1,mascotas

@@ -78,7 +78,7 @@ def diagrama():
                                                              "agente: 5 herramientas", "evaluador + 1 corrección",
                                                              "RAG con citas", "foto → lista", "logs JSON → métricas"],
          fondo=colors.white)
-    derecha = [("OpenAI gpt-6-luna", ["texto, herramientas, visión"]), ("Catálogo + RAG", ["4 tiendas · 20 fichas"]),
+    derecha = [("OpenAI gpt-6-luna", ["texto, herramientas, visión"]), ("Catálogo + RAG", ["150 productos · 22 fichas"]),
                ("Redis (Upstash)", ["memoria · tope diario"]), ("Secret Manager", ["clave · URL de Redis"])]
     for i, (t, det) in enumerate(derecha):
         y = 140 - i * 42
@@ -137,7 +137,7 @@ def construir():
          f"{bench['gpt-6-luna']['latencia_mediana_s']} s, "
          f"US${bench['gpt-6-luna']['costo_por_lista_usd']:.5f} por lista; "
          "gpt-6.1-terra también 20/20 pero 6,6 veces más caro; nano 13/20; 4o-mini 10/20"],
-        ["S2 · RAG", "20 fichas propias (9 escritas, 11 desde el catálogo), trozos por sección, búsqueda por coseno + "
+        ["S2 · RAG", "22 fichas propias (9 escritas, 13 desde el catálogo), trozos por sección, búsqueda por coseno + "
          "bono léxico; se borran las citas a trozos no recuperados",
          f"{rag['correctas']}/{rag['total']} preguntas correctas con cita, mediana {rag['latencia_mediana_s']} s"],
         ["S3 · Multimodal", "Foto de la lista escrita (visión) con <b>revisión antes de usarla</b>; identidad con "
@@ -167,8 +167,8 @@ def construir():
         ["Foto de la lista (3 fotos sintéticas)", "3/3", "una modalidad extra"],
         ["Prueba de carga: 300 cotizaciones, 20 a la vez", "300/300 OK · p50 0,88 s · p95 1,06 s", "SLO p95 &lt; 1 s: "
          "justo encima con carga"],
-        ["Costo por conversación (4 mensajes + 1 foto + 1 pregunta)", "≈ US$0,0024", "—"],
-        ["Costo mensual (1.000 conversaciones)", "≈ US$3 (IA US$2,40 + Cloud Run en capa gratuita)", "—"],
+        ["Costo por conversación (4 mensajes + 1 foto + 1 pregunta)", "≈ US$0,0025", "—"],
+        ["Costo mensual (1.000 conversaciones)", "≈ US$3 (IA US$2,54 + Cloud Run en capa gratuita)", "—"],
         ["Tope duro de IA", "US$0,50/día → máximo US$15/mes", "tope de gasto definido"],
     ], [6.6, 6.0, 4.9]))
 
@@ -192,7 +192,7 @@ def construir():
     h.append(KeepTogether([Paragraph("6. Pendientes declarados", h2), Paragraph(
         "• <b>Prueba con 3 usuarios:</b> el protocolo está listo (docs/prueba_usuarios.md); sus resultados se suman al "
         "hacerla. Los hallazgos corregidos hasta ahora vienen de la revisión propia. "
-        "• <b>Precios:</b> catálogo del 20-12-2026, no en vivo; despacho estimado. "
+        "• <b>Precios:</b> catálogo del 20-12-2026 con 150 productos comunes, no en vivo ni completo; despacho estimado. "
         "• <b>Jugo vs néctar</b> aún se comparan como el mismo producto. "
         "• <b>Retiro en tienda y compra repartida</b> entre tiendas: no implementados. "
         "• <b>iOS:</b> sin build (solo APK de Android). "

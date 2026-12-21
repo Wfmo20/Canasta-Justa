@@ -1,10 +1,15 @@
 import { LISTA_EJEMPLO } from '../ejemplo.js'
 import FotoLista from './FotoLista.jsx'
 
+const MAXIMO = 4000
+
 // Pantalla 1: el usuario escribe su lista como habla, un producto por línea.
 export default function MiLista({ texto, setTexto, onCotizar, cotizando }) {
   const productos = texto.split('\n').filter((l) => l.trim()).length
   const vacia = productos === 0
+  // Mismo límite que el servidor (backend/canasta/api.py): 4.000 caracteres, unos 150 a 250 productos
+  const largo = texto.length
+  const demasiado = largo > MAXIMO
 
   return (
     <section aria-labelledby="titulo-lista">
@@ -24,6 +29,8 @@ export default function MiLista({ texto, setTexto, onCotizar, cotizando }) {
         placeholder={'aceite maravilla 1 L\n6 leche entera 1 L\npapa malla 2 kg\nketchup'}
         value={texto}
         onChange={(e) => setTexto(e.target.value)}
+        aria-describedby="contador-lista"
+        aria-invalid={demasiado}
       />
 
       {vacia ? (
@@ -33,11 +40,15 @@ export default function MiLista({ texto, setTexto, onCotizar, cotizando }) {
           <button className="boton secundario" onClick={() => setTexto(LISTA_EJEMPLO)}>Cargar lista de ejemplo (40 productos)</button>
         </div>
       ) : (
-        <p className="contador">{productos} {productos === 1 ? 'producto' : 'productos'}</p>
+        <p id="contador-lista" className={demasiado ? 'contador error' : 'contador'} aria-live="polite">
+          {productos} {productos === 1 ? 'producto' : 'productos'}
+          {largo > MAXIMO * 0.75 && ` · ${largo.toLocaleString('es-CL')} de ${MAXIMO.toLocaleString('es-CL')} caracteres`}
+          {demasiado && '. La lista es demasiado larga: divídela en dos cotizaciones.'}
+        </p>
       )}
 
       <div className="acciones">
-        <button className="boton principal" onClick={onCotizar} disabled={vacia || cotizando}>
+        <button className="boton principal" onClick={onCotizar} disabled={vacia || demasiado || cotizando}>
           {cotizando ? 'Cotizando…' : 'Cotizar'}
         </button>
         {!vacia && <button className="boton texto" onClick={() => setTexto('')}>Borrar lista</button>}

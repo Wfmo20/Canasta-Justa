@@ -2,15 +2,15 @@
  "fecha": "2026-12-20",
  "correctas": 10,
  "total": 10,
- "latencia_mediana_s": 1.65,
- "costo_total_usd": 0.001451,
+ "latencia_mediana_s": 1.63,
+ "costo_total_usd": 0.00193,
  "detalle": [
   {
    "id": "1",
    "pregunta": "¿Por qué Lider no aparece en la comparación?",
    "ok": true,
    "errores": [],
-   "respuesta": "Lider no aparece porque su robots.txt bloquea la lectura automática de búsquedas y páginas, y el sitio usa una fila virtual. Canasta Justa respeta ese bloqueo y no intenta saltárselo.",
+   "respuesta": "Lider no aparece porque su robots.txt bloquea la lectura automática de búsquedas y páginas, y el sitio usa una fila virtual. Canasta Justa respeta esa restricción y no intenta saltársela.",
    "citas": [
     {
      "documento": "tiendas-incluidas-y-excluidas",
@@ -23,7 +23,7 @@
     {
      "documento": "tiendas-incluidas-y-excluidas",
      "seccion": "Lider no está incluido",
-     "puntaje": 0.631
+     "puntaje": 0.63
     },
     {
      "documento": "confianza-y-no-encontrado",
@@ -46,15 +46,15 @@
      "puntaje": 0.371
     }
    ],
-   "latencia_s": 1.446,
-   "costo_usd": 8.324000000000001e-05
+   "latencia_s": 2.265,
+   "costo_usd": 0.00021236000000000003
   },
   {
    "id": "2",
    "pregunta": "¿Cuánto cobra de despacho la app para cada tienda?",
    "ok": true,
    "errores": [],
-   "respuesta": "La app estima $3.990 de despacho para cada tienda: Jumbo, Santa Isabel, Tottus y aCuenta; no es un costo confirmado y el valor real depende de tu dirección, horario y monto de compra. Confírmalo en el carro de la tienda antes de comprar.",
+   "respuesta": "La app suma un despacho estimado de $3.990 para Jumbo, Santa Isabel, Tottus y aCuenta. Es un valor de referencia: el costo real depende de tu dirección, horario y monto de compra; confírmalo en el carro de la tienda antes de comprar.",
    "citas": [
     {
      "documento": "despacho-y-retiro",
@@ -72,7 +72,7 @@
     {
      "documento": "despacho-y-retiro",
      "seccion": "Despacho gratis",
-     "puntaje": 0.768
+     "puntaje": 0.767
     },
     {
      "documento": "catalogo-tienda-acuenta",
@@ -90,15 +90,15 @@
      "puntaje": 0.662
     }
    ],
-   "latencia_s": 1.918,
-   "costo_usd": 0.00010469
+   "latencia_s": 1.864,
+   "costo_usd": 0.00021132
   },
   {
    "id": "3",
    "pregunta": "¿Cómo hago para que respete la marca que quiero?",
    "ok": true,
    "errores": [],
-   "respuesta": "Empieza la línea con \"!\" y escribe la marca, por ejemplo: \"!queso chanco colun\"; así la app solo acepta Colun.",
+   "respuesta": "Empieza la línea con \"!\" y escribe la marca que quieres; por ejemplo, \"!queso chanco colun\" solo acepta Colun.",
    "citas": [
     {
      "documento": "como-escribir-tu-lista",
@@ -134,15 +134,15 @@
      "puntaje": 0.383
     }
    ],
-   "latencia_s": 1.57,
-   "costo_usd": 8.287000000000001e-05
+   "latencia_s": 1.754,
+   "costo_usd": 0.00019098000000000002
   },
   {
    "id": "4",
    "pregunta": "¿Qué es lefersa?",
    "ok": true,
    "errores": [],
-   "respuesta": "Lefersa es una marca de levadura: si escribes \"un sobre de lefersa\", la app busca levadura.",
+   "respuesta": "Lefersa es una marca de levadura; “un sobre de lefersa” significa levadura.",
    "citas": [
     {
      "documento": "sinonimos-chilenos",
@@ -178,15 +178,15 @@
      "puntaje": 0.307
     }
    ],
-   "latencia_s": 1.475,
-   "costo_usd": 0.00022724000000000003
+   "latencia_s": 1.661,
+   "costo_usd": 0.00020774000000000004
   },
   {
    "id": "5",
    "pregunta": "¿Qué supermercado sale más barato con la lista de prueba y cuánto suma?",
    "ok": true,
    "errores": [],
-   "respuesta": "aCuenta sale más barato: la lista comparable de 30 productos suma $76.193, antes de despacho.",
+   "respuesta": "aCuenta sale más barato: suma $76.193 en los 30 productos comparables, antes del despacho.",
    "citas": [
     {
      "documento": "catalogo-tienda-acuenta",
@@ -222,8 +222,8 @@
      "puntaje": 0.621
     }
    ],
-   "latencia_s": 1.577,
-   "costo_usd": 0.0001878
+   "latencia_s": 1.607,
+   "costo_usd": 0.00019180000000000003
   },
   {
    "id": "6",
@@ -246,6 +246,16 @@
      "puntaje": 0.757
     },
     {
+     "documento": "catalogo-categoria-despensa",
+     "seccion": "aceite de oliva",
+     "puntaje": 0.611
+    },
+    {
+     "documento": "catalogo-categoria-despensa",
+     "seccion": "aceite vegetal 1 L",
+     "puntaje": 0.602
+    },
+    {
      "documento": "catalogo-tienda-tottus",
      "seccion": "Total comparable",
      "puntaje": 0.57
@@ -254,20 +264,10 @@
      "documento": "catalogo-tienda-tottus",
      "seccion": "Despacho",
      "puntaje": 0.523
-    },
-    {
-     "documento": "catalogo-tienda-tottus",
-     "seccion": "Productos donde es la más barata",
-     "puntaje": 0.512
-    },
-    {
-     "documento": "catalogo-categoria-lacteos-y-huevos",
-     "seccion": "queso romano 80 g",
-     "puntaje": 0.508
     }
    ],
-   "latencia_s": 1.863,
-   "costo_usd": 0.00022404
+   "latencia_s": 1.543,
+   "costo_usd": 0.00024914
   },
   {
    "id": "7",
@@ -310,15 +310,15 @@
      "puntaje": 0.7
     }
    ],
-   "latencia_s": 1.65,
-   "costo_usd": 0.00016224000000000002
+   "latencia_s": 1.471,
+   "costo_usd": 0.00016624
   },
   {
    "id": "8",
    "pregunta": "¿Dónde se guarda mi dirección?",
    "ok": true,
    "errores": [],
-   "respuesta": "Tu dirección se guarda solo en tu navegador, no en el servidor.",
+   "respuesta": "Tu dirección se guarda solo en tu navegador (localStorage), no en el servidor.",
    "citas": [
     {
      "documento": "privacidad-y-datos",
@@ -354,15 +354,15 @@
      "puntaje": 0.386
     }
    ],
-   "latencia_s": 1.652,
-   "costo_usd": 8.010000000000001e-05
+   "latencia_s": 1.459,
+   "costo_usd": 0.00017167999999999998
   },
   {
    "id": "9",
    "pregunta": "¿Guardas mi lista habitual sin preguntarme?",
    "ok": true,
    "errores": [],
-   "respuesta": "No. Te muestra la lista exacta y pregunta «¿La guardo?», y solo la guarda si confirmas que sí con el botón.",
+   "respuesta": "No; siempre te muestro la lista exacta y te pregunto si la guardo. Solo se guarda si confirmas con el botón.",
    "citas": [
     {
      "documento": "lista-habitual",
@@ -398,15 +398,15 @@
      "puntaje": 0.445
     }
    ],
-   "latencia_s": 1.737,
-   "costo_usd": 9.983999999999999e-05
+   "latencia_s": 1.674,
+   "costo_usd": 0.00017821999999999998
   },
   {
    "id": "10",
    "pregunta": "¿A qué hora abre el Jumbo de Maipú?",
    "ok": true,
    "errores": [],
-   "respuesta": "No tengo el horario de apertura del Jumbo de Maipú; verifícalo en la página de Jumbo.",
+   "respuesta": "No tengo el horario de apertura del Jumbo de Maipú; verifícalo en la página de Jumbo o en la ficha de la tienda.",
    "citas": [],
    "recuperados": [
     {
@@ -417,7 +417,12 @@
     {
      "documento": "catalogo-tienda-jumbo",
      "seccion": "Despacho",
-     "puntaje": 0.503
+     "puntaje": 0.504
+    },
+    {
+     "documento": "catalogo-categoria-despensa",
+     "seccion": "cereal de desayuno",
+     "puntaje": 0.48
     },
     {
      "documento": "tiendas-incluidas-y-excluidas",
@@ -425,18 +430,13 @@
      "puntaje": 0.477
     },
     {
-     "documento": "despacho-y-retiro",
-     "seccion": "Costo de despacho que usa la app",
-     "puntaje": 0.461
-    },
-    {
-     "documento": "despacho-y-retiro",
-     "seccion": "Retiro en tienda",
-     "puntaje": 0.437
+     "documento": "catalogo-categoria-lacteos-y-huevos",
+     "seccion": "yogur frutilla",
+     "puntaje": 0.467
     }
    ],
-   "latencia_s": 2.011,
-   "costo_usd": 0.00019926
+   "latencia_s": 1.451,
+   "costo_usd": 0.00015046
   }
  ]
 }
