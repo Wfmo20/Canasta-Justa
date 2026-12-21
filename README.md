@@ -15,7 +15,7 @@ Tarea final individual · Certificado AI Context & Vibe Engineering 2026 (UAI).
 | Build en Expo | https://expo.dev/accounts/wfmo/projects/canasta-justa/builds/a22ed693-edc6-42c7-a5f2-838dbaf55df5 |
 | Hoja para probar (QR del APK y de la web + tareas) | `docs/hoja_prueba.pdf` |
 | Panel de operación | Cloud Monitoring → Paneles → "Canasta Justa · operación" (definición en `ops/dashboard.json`) |
-| Informe (PDF, 4 páginas) | `docs/informe.pdf` |
+| Informe (PDF, 2 páginas; máximo 4) | `docs/informe.pdf` |
 | Video demo (3 min) | _por agregar después de grabarlo_ (guion en `docs/guion_video.md`) |
 
 <img src="docs/qr-apk.png" alt="QR para descargar el APK" width="160"> <img src="docs/qr-web.png" alt="QR de la web" width="160">
