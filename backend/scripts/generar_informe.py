@@ -78,7 +78,8 @@ def diagrama():
                                                              "agente: 5 herramientas", "evaluador + 1 corrección",
                                                              "RAG con citas", "foto → lista", "logs JSON → métricas"],
          fondo=colors.white)
-    derecha = [("OpenAI gpt-6-luna", ["texto, herramientas, visión"]), ("Catálogo + RAG", ["150 productos · 22 fichas"]),
+    derecha = [("OpenAI gpt-6-luna", ["texto, herramientas, visión"]),
+               ("Catálogo + RAG", ["150 productos · 22 fichas"]),
                ("Redis (Upstash)", ["memoria · tope diario"]), ("Secret Manager", ["clave · URL de Redis"])]
     for i, (t, det) in enumerate(derecha):
         y = 140 - i * 42
@@ -192,7 +193,8 @@ def construir():
     h.append(KeepTogether([Paragraph("6. Pendientes declarados", h2), Paragraph(
         "• <b>Prueba con 3 usuarios:</b> el protocolo está listo (docs/prueba_usuarios.md); sus resultados se suman al "
         "hacerla. Los hallazgos corregidos hasta ahora vienen de la revisión propia. "
-        "• <b>Precios:</b> catálogo del 20-12-2026 con 150 productos comunes, no en vivo ni completo; despacho estimado. "
+        "• <b>Precios:</b> catálogo del 20-12-2026 con 150 productos comunes, no en vivo ni completo; "
+        "despacho estimado. "
         "• <b>Jugo vs néctar</b> aún se comparan como el mismo producto. "
         "• <b>Retiro en tienda y compra repartida</b> entre tiendas: no implementados. "
         "• <b>iOS:</b> sin build (solo APK de Android). "
