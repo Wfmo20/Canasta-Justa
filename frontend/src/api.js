@@ -40,6 +40,7 @@ export async function cotizarEnStreaming({ lista, tiendas, jumboPrime }, onEvent
     try {
       const cuerpo = await respuesta.json()
       if (typeof cuerpo.detail === 'string') detalle = cuerpo.detail
+      else if (respuesta.status === 422) detalle = 'La lista no se pudo leer: revisa que tenga productos y no pase de 4.000 caracteres.'
     } catch { /* respuesta sin JSON */ }
     throw new Error(detalle)
   }

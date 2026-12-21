@@ -3,6 +3,9 @@
 Uso (desde la carpeta backend):  uv run python scripts/armar_catalogo.py
 Resultado: ../data/catalogo/catalogo_AAAA-MM-DD.json
 
+Para sumar productos al último catálogo sin volver a leer los que ya tiene:
+  uv run python scripts/armar_catalogo.py --agregar ../data/catalogo_ampliado.csv
+
 Cada tienda se lee en su propio hilo, con su propia pausa de 2 segundos entre peticiones.
 """
 import csv
@@ -22,8 +25,8 @@ CONFIG = json.loads((RAIZ / "config" / "tiendas.json").read_text(encoding="utf-8
 SANTIAGO = ZoneInfo("America/Santiago")
 
 
-def leer_lista():
-    with open(RAIZ / "data" / "lista_prueba.csv", encoding="utf-8") as f:
+def leer_lista(ruta=RAIZ / "data" / "lista_prueba.csv"):
+    with open(ruta, encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
 
@@ -56,7 +59,15 @@ def leer_tienda(tienda, consultas, pausa, maximo):
 
 
 def main():
-    lista = leer_lista()
+    agregar = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == "--agregar" else None
+    anterior, ruta_anterior = None, None
+    if agregar:
+        ruta_anterior = sorted((RAIZ / "data" / "catalogo").glob("catalogo_*.json"))[-1]
+        anterior = json.loads(ruta_anterior.read_text(encoding="utf-8"))
+        ya = {p["producto"].lower() for p in anterior["productos"]}
+        lista = [f for f in leer_lista(Path(agregar)) if f["producto"].lower() not in ya]
+    else:
+        lista = leer_lista()
     consultas = [fila["producto"] for fila in lista]
     activas = [t["id"] for t in CONFIG["tiendas"] if t.get("activa")]
     pausa = CONFIG["lectura"]["segundos_entre_peticiones"]
@@ -82,6 +93,16 @@ def main():
         ],
     }
     salida = RAIZ / "data" / "catalogo" / f"catalogo_{inicio:%Y-%m-%d}.json"
+    if anterior:  # se suman los productos nuevos al catálogo anterior y se deja constancia de ambas lecturas
+        for t in activas:
+            e, n = anterior["tiendas"][t], catalogo["tiendas"][t]
+            anterior["tiendas"][t] = {**e, "ok": e["ok"] + n["ok"],
+                                      "sin_resultados": e["sin_resultados"] + n["sin_resultados"],
+                                      "errores": e["errores"] + n["errores"]}
+        anterior["productos"] += catalogo["productos"]
+        anterior["ampliado_en"] = catalogo["leido_en"]
+        anterior["aviso"] += f" {len(catalogo['productos'])} productos agregados el {inicio:%d-%m-%Y}."
+        catalogo, salida = anterior, ruta_anterior
     salida.write_text(json.dumps(catalogo, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"\nListo en {time.monotonic() - t0:.0f} s. Guardado en {salida}")
     for t in activas:

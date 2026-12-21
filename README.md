@@ -23,7 +23,7 @@ Tarea final individual · Certificado AI Context & Vibe Engineering 2026 (UAI).
 ## Cómo funciona
 ```
  Web (React + PWA) ─┐                          ┌─ catálogo de precios (JSON leído el 20-12-2026)
-                    ├─► API FastAPI en Cloud Run ┼─ RAG: 20 fichas → 90 trozos con embeddings
+                    ├─► API FastAPI en Cloud Run ┼─ RAG: 22 fichas → 202 trozos con embeddings
  App Expo (Android) ┘     (min 0 · max 2)       ├─ OpenAI gpt-6-luna (texto, herramientas, visión)
                                                 ├─ Redis (Upstash): memoria, gasto diario, límites
                                                 └─ Secret Manager: clave del modelo y URL de Redis
@@ -43,7 +43,7 @@ lectura el 19-12-2026). No se usan proxies ni se evitan captchas.
 | Carpeta | Qué hay |
 |---|---|
 | `prompts/` | 7 prompts versionados con front matter, esquemas JSON y `CHANGELOG.md` |
-| `rag/` | 20 fichas (`documentos/`), índice de embeddings y cómo se construye |
+| `rag/` | 22 fichas (`documentos/`), índice de embeddings y cómo se construye |
 | `backend/` | API, agente, RAG, foto, cotizador; 53 pruebas (`uv run pytest`) y scripts de evaluación |
 | `frontend/` | Web React 19 + Vite + PWA: Mi lista, Resultado, Detalle, Asistente, Ajustes |
 | `mobile/` | App Expo SDK 58 con las mismas pantallas y el mismo backend |
@@ -57,10 +57,10 @@ lectura el 19-12-2026). No se usan proxies ni se evitan captchas.
 |---|---|---|
 | Elección de modelo (20 listas × 4 modelos) | gpt-6-luna 20/20, 2,3 s, US$0,00014 por lista | `eval/benchmark_modelos.json` |
 | RAG (10 preguntas) | **10/10** con citas, 1,65 s | `eval/resultados_rag.json` |
-| Agente (12 casos) | **12/12**; el evaluador aprobó 11 y corrigió 1 | `eval/resultados_agente.json` |
+| Agente (12 casos) | **12/12**; el evaluador aprobó 9 y corrigió 3 | `eval/resultados_agente.json` |
 | Foto de la lista (3 fotos sintéticas) | 3/3, 2,8 s, US$0,00014 por foto | `eval/resultados_fotos_none.json` |
 | Pruebas automáticas | 53 pasan; ruff limpio; CI en cada pull request | `.github/workflows/ci.yml` |
-| Costo | ≈ US$0,0024 por conversación; ≈ US$3/mes con 1.000 conversaciones | `docs/operacion.md` |
+| Costo | ≈ US$0,0025 por conversación; ≈ US$3/mes con 1.000 conversaciones | `docs/operacion.md` |
 
 ## Correrlo en local
 ```bash
@@ -98,7 +98,7 @@ Construido con **Claude Code** (Claude Opus 5.5), una rama y un pull request por
   se pasa a privado manteniendo la protección.
 - **Prueba con usuarios:** protocolo listo en `docs/prueba_usuarios.md`; los resultados de las 3 personas se
   agregan al hacerla.
-- **Precios:** el catálogo es una foto del 20-12-2026, no precios en vivo; el despacho es estimado.
+- **Catálogo:** el catálogo es una foto del 20-12-2026 (no precios en vivo) con **150 productos comunes** (los 40 de la lista de prueba + 110 de `data/catalogo_ampliado.csv`), no el supermercado completo; algunos emparejamientos fuera de esos 40 son flojos (ej. "plátano" → plátano frito) y se muestran con confianza baja; el despacho es estimado.
 - **Jugo vs néctar** todavía se comparan como el mismo producto.
 - **Retiro en tienda y compra repartida entre tiendas:** no implementados (la comuna aún no se usa).
 - **iPhone:** no hay build de iOS (solo APK de Android).

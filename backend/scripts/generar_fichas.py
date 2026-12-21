@@ -1,6 +1,6 @@
 """Genera fichas de la base de conocimiento (RAG) con la cotización de la lista de prueba sobre el catálogo vigente.
 
-Crea rag/documentos/catalogo-tienda-<tienda>.md (4) y rag/documentos/catalogo-categoria-<categoria>.md (7),
+Crea rag/documentos/catalogo-tienda-<tienda>.md (4) y rag/documentos/catalogo-categoria-<categoria>.md (9),
 con el formato del prompt 03_contenido (parte B): front matter con título, tienda, fuente y fecha de lectura.
 Usa el mismo cotizador que la app, así las cifras de las fichas coinciden con las de la pantalla Resultado.
 Uso: uv run python scripts/generar_fichas.py
@@ -25,7 +25,8 @@ CATEGORIA_FIJA = {"leche entera 1 L": "lacteos y huevos", "detergente": "hogar y
                   "papel higienico": "hogar y limpieza", "toalla de papel": "hogar y limpieza"}
 TITULOS = {"bebidas": "bebidas", "despensa": "despensa", "fiambres y carnes": "fiambres y carnes",
            "lacteos y huevos": "lácteos y huevos", "panaderia": "panadería", "verduras": "verduras",
-           "hogar y limpieza": "hogar y limpieza"}
+           "hogar y limpieza": "hogar y limpieza", "cuidado personal": "cuidado personal",
+           "mascotas": "mascotas"}
 
 
 def clp(n: float) -> str:
@@ -66,6 +67,16 @@ def main():
         con_precio = {t: d for t, d in linea["tiendas"].items() if d}
         if len(con_precio) == len(NOMBRES):
             gana[min(con_precio, key=lambda t: con_precio[t]["costo_comparable"])].append(linea["producto"])
+
+    # Productos agregados al catálogo (data/catalogo_ampliado.csv): van a las fichas por categoría, pero no a los
+    # totales por tienda, que siguen siendo los de la lista de prueba
+    ampliado = RAIZ / "data" / "catalogo_ampliado.csv"
+    if ampliado.exists():
+        with open(ampliado, encoding="utf-8") as f:
+            extra = list(csv.DictReader(f))
+        cat_extra = {e["producto"]: "hogar y limpieza" if e["categoria"] == "hogar" else e["categoria"] for e in extra}
+        for linea in cotizar("\n".join(cat_extra), None, False)["lineas"]:
+            por_categoria[cat_extra.get(linea["producto"], "despensa")].append(linea)
 
     for cat, items in por_categoria.items():
         texto = encabezado(f"Precios de {TITULOS[cat]} por tienda", "todas", fuente_cat, fecha)

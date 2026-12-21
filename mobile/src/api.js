@@ -26,7 +26,10 @@ async function post(ruta, cuerpo, ms = 90000) {
     })
     let datos = null
     try { datos = await r.json() } catch { /* sin cuerpo */ }
-    if (!r.ok) throw new Error(typeof datos?.detail === 'string' ? datos.detail : `El servidor respondió ${r.status}`)
+    if (!r.ok) {
+      if (typeof datos?.detail === 'string') throw new Error(datos.detail)
+      throw new Error(r.status === 422 ? 'La lista no se pudo leer: revisa que tenga productos y no pase de 4.000 caracteres.' : `El servidor respondió ${r.status}`)
+    }
     return datos
   } catch (e) {
     if (e.name === 'AbortError') throw new Error('El servidor tardó demasiado. Revisa tu conexión e inténtalo de nuevo.')

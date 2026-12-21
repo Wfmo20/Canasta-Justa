@@ -69,3 +69,85 @@ Precios leídos el 2026-12-20 en las páginas públicas de búsqueda de cada tie
 - Tottus: Leche Entera Natural Soprole 1 lt (1 L) a $1.090, $1.090 por L. https://www.tottus.cl/tottus-cl/articulo/112737942/leche-entera-uht-c-tapa-soprole-1-lt
 - aCuenta: Leche Natural Entera Caja 1 L Lider (1 L) a $1.000, $1.000 por L. https://www.acuenta.cl/p/leche-natural-entera-caja-1-l-lider-3091
 - Más barato por unidad de medida: Jumbo.
+
+## yogur frutilla
+- Jumbo: no encontrado.
+- Santa Isabel: no encontrado.
+- Tottus: no encontrado.
+- aCuenta: no encontrado.
+
+## yogur natural
+- Jumbo: no encontrado.
+- Santa Isabel: no encontrado.
+- Tottus: no encontrado.
+- aCuenta: no encontrado.
+
+## leche descremada 1 L
+- Jumbo: Leche Colun Descremada 1 L (1 L) a $990, $990 por L. https://www.jumbo.cl/leche-descremada-colun-1-l-2/p
+- Santa Isabel: Leche Cuisine & Co Sin Lactosa Descremada 1 L (1 L) a $990, $990 por L. https://www.santaisabel.cl/leche-sin-lactosa-descremada-1-l-cuisine-and-co-1858324/p
+- Tottus: Leche Descremada Natural Soprole 1 lt (1 L) a $1.090, $1.090 por L. https://www.tottus.cl/tottus-cl/articulo/112737871/leche-descremada-uht-c-tapa-soprole-1-lt
+- aCuenta: Leche Blanca Descremada Caja 1 l 1 L Lider (1 L) a $1.000, $1.000 por L. https://www.acuenta.cl/p/leche-blanca-descremada-caja-1-l-1-l-lider-3095
+- Más barato por unidad de medida: Jumbo.
+
+## leche sin lactosa 1 L
+- Jumbo: Leche Cuisine & Co Sin Lactosa Descremada 1 L (1 L) a $1.000, $1.000 por L. https://www.jumbo.cl/leche-sin-lactosa-descremada-1-l-cuisine-and-co-1858324/p
+- Santa Isabel: Leche Cuisine & Co Sin Lactosa Semidescremada 1 L (1 L) a $990, $990 por L. https://www.santaisabel.cl/leche-sin-lactosa-semidescremada-1-l-cuisine-and-co-1858325/p
+- Tottus: Leche Descremada Sin Lactosa Loncoleche 1 lt (1 L) a $1.390, $1.390 por L. https://www.tottus.cl/tottus-cl/articulo/112781857/leche-descremada-sin-lactosa-1-lt
+- aCuenta: Leche Semidescremada Sin Lactosa 1 L Surlat (1 L) a $1.000, $1.000 por L. https://www.acuenta.cl/p/leche-semidescremada-sin-lactosa-1-l-surlat-4672395
+- Más barato por unidad de medida: Santa Isabel.
+
+## mantequilla 250 g
+- Jumbo: Mantequilla Cuisine & Co con Sal 250 g (250 g) a $2.590, $10.360 por kg. https://www.jumbo.cl/mantequilla-c-s-250g-cuisine-and-co-nbe-mp-1995545/p
+- Santa Isabel: Mantequilla Cuisine & Co con Sal 250 g (250 g) a $2.490, $9.960 por kg. https://www.santaisabel.cl/mantequilla-c-s-250g-cuisine-and-co-nbe-mp-1995545/p
+- Tottus: Mantequilla con Sal Pan Soprole 250 gr (250 g) a $2.490, $9.960 por kg. https://www.tottus.cl/tottus-cl/articulo/110613755/mantequilla-soprole-cs-pan-250-grs
+- aCuenta: Mantequilla Con Sal Tradicional 250 g Lider (250 g) a $2.490, $9.960 por kg. https://www.acuenta.cl/p/mantequilla-con-sal-tradicional-250-g-lider-702135
+- Más barato por unidad de medida: Santa Isabel.
+
+## margarina
+- Jumbo: Margarina Cuisine & Co Cremosa 500 g (500 g) a $1.890, $3.780 por kg. https://www.jumbo.cl/margarina-crem-500gr-cuisine-and-co-nbe-mp-1955857/p
+- Santa Isabel: Margarina Cuisine & Co Cremosa 500 g (500 g) a $1.890, $3.780 por kg. https://www.santaisabel.cl/margarina-cremosa-500-g-1955857/p
+- Tottus: Margarina Cremosa Qualy Pote 500 gr (500 g) a $2.090, $4.180 por kg. https://www.tottus.cl/tottus-cl/articulo/110622811/margarina-cremosa-qualy-pote-500-grs
+- aCuenta: Margarina Tradicional 500 g Deline (500 g) a $1.890, $3.780 por kg. https://www.acuenta.cl/p/margarina-tradicional-500-g-deline-440382
+- Más barato por unidad de medida: Jumbo.
+
+## crema de leche
+- Jumbo: Crema de Leche 1 L (1 L) a $3.690, $3.690 por L. https://www.jumbo.cl/crema-de-leche-surlat-1l/p
+- Santa Isabel: Crema de Leche Cuisine & Co 1 L (1 L) a $3.990, $3.990 por L. https://www.santaisabel.cl/crema-de-leche-1-l-cuisine-and-co-1806083/p
+- Tottus: Crema de Leche Natural Surlat 1 lt (1 L) a $4.890, $4.890 por L. https://www.tottus.cl/tottus-cl/articulo/110623008/crema-surlat-1-lt
+- aCuenta: Crema de Leche Para Batir y Cocinar 1 L Lider (1 L) a $4.690, $4.690 por L. https://www.acuenta.cl/p/crema-de-leche-para-batir-y-cocinar-1-l-lider-538212
+- Más barato por unidad de medida: Jumbo.
+
+## leche condensada
+- Jumbo: Condensada Leche Sur Tarro 397 g (397 g) a $1.890, $4.761 por kg. https://www.jumbo.cl/leche-condensada-sur-sucedaneo-397gr-1959490/p
+- Santa Isabel: Condensada Leche Sur Tarro 397 g (397 g) a $1.650, $4.156 por kg. https://www.santaisabel.cl/leche-condensada-sur-sucedaneo-397gr-1959490/p
+- Tottus: Leche Condensada Azucarada Tottus 397 gr (397 g) a $1.590, $4.005 por kg. https://www.tottus.cl/tottus-cl/articulo/110606898/leche-condensada-azucarada-tottus-397-g
+- aCuenta: Leche Condensada Tarro 395 g Lider (395 g) a $1.590, $4.025 por kg. https://www.acuenta.cl/p/leche-condensada-tarro-395-g-lider-828681
+- Más barato por unidad de medida: Tottus.
+
+## manjar 1 kg
+- Jumbo: Manjar Nestlé El Manjar Clásico Bolsa 1 kg (1 kg) a $3.790, $3.790 por kg. https://www.jumbo.cl/manjar-nestle-bolsa-1-kg/p
+- Santa Isabel: Manjar Tradicional 1 kg (1 kg) a $2.950, $2.950 por kg. https://www.santaisabel.cl/manjar-tradicional-1-kg-1802163/p
+- Tottus: Manjar Bolsa Nestle 1 Kg (1 kg) a $3.990, $3.990 por kg. https://www.tottus.cl/tottus-cl/articulo/110622206/manjar-nestle-bolsa-1-kl
+- aCuenta: Manjar Bolsa 1 kg Acuenta (1 kg) a $2.390, $2.390 por kg. https://www.acuenta.cl/p/manjar-bolsa-1-kg-acuenta-3119
+- Más barato por unidad de medida: aCuenta.
+
+## queso crema
+- Jumbo: Queso Crema Colun Envasado 200 g (200 g) a $1.650, $8.250 por kg. https://www.jumbo.cl/queso-crema-colun-200-g/p
+- Santa Isabel: Queso Crema Soprole Sabor Natural 200 g (200 g) a $1.390, $6.950 por kg. https://www.santaisabel.cl/queso-crema-dos-alamos-soprole-200-g/p
+- Tottus: Queso Crema Tradicional Tottus 226 g (226 g) a $2.290, $10.133 por kg. https://www.tottus.cl/tottus-cl/articulo/110610899/queso-crema-226-grs-tottus
+- aCuenta: Queso Crema Light Untable 226 g Lider (226 g) a $2.850, $12.611 por kg. https://www.acuenta.cl/p/queso-crema-light-untable-226-g-lider-387160
+- Más barato por unidad de medida: Santa Isabel.
+
+## quesillo
+- Jumbo: Quesillo Pote 320 g (320 g) a $2.290, $7.156 por kg. https://www.jumbo.cl/quesillo-colun-pack-2-unidades-potes-de-160-g-c-u/p
+- Santa Isabel: Quesillo Pote 320 g (320 g) a $2.290, $7.156 por kg. https://www.santaisabel.cl/quesillo-colun-pack-2-unidades-potes-de-160-g-c-u/p
+- Tottus: Quesillo Fresco Natural Quillayes 150 g (150 g) a $1.320, $8.800 por kg. https://www.tottus.cl/tottus-cl/articulo/144978904/quesillo-fresco-natural-quillayes-150-gr
+- aCuenta: Quesillo Fresco Light Bolsa 320 g Colun (320 g) a $2.250, $7.031 por kg. https://www.acuenta.cl/p/quesillo-fresco-light-bolsa-320-g-colun-4227
+- Más barato por unidad de medida: aCuenta.
+
+## huevos 12 unidades
+- Jumbo: Huevos Cintazul Grandes Blancos 12 un. (12 un) a $3.190, $266 por un. https://www.jumbo.cl/huevos-grandes-blancos-cintazul-bandeja-12-unid/p
+- Santa Isabel: Huevos Cuisine & Co Gallinas Libres Color 12 un. (12 un) a $4.790, $399 por un. https://www.santaisabel.cl/huevos-color-gallina-libre-12-un-cuisine-and-co-1729738/p
+- Tottus: Huevos Blanco Grande Tottus 12 Un (12 un) a $2.990, $249 por un. https://www.tottus.cl/tottus-cl/articulo/110609973/huevo-blanco-grande-12-undids-tottus
+- aCuenta: Huevos Grande Blanco 12 Un Lider (12 un) a $3.050, $254 por un. https://www.acuenta.cl/p/huevos-grande-blanco-12-un-lider-344583
+- Más barato por unidad de medida: Tottus.
